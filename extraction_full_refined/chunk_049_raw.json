@@ -1,0 +1,402 @@
+[
+  {
+    "url": "http://www.readwriteweb.com/archives/how_does_facebooks_mobile_usage_breakdown_by_platf.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=5d5111c685-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Lima Police\": \"arrested four people in 'Operation'\",\n    \"ReadWrite\": \"a secure and trusted space for gamblers\",\n    \"City of Lima government\": \"Facebook livestream\",\n    \"Ohio\": \"location of City of Lima government\"\n  },\n  \"RELATIONSHIPS\": [\n    \"ReadWrite -> PROVIDES -> Gambling News\",\n    \"ReadWrite -> PROVIDES -> Expert Reviews\",\n    \"ReadWrite -> PROVIDES -> Strategy Guides\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"Activities related to casinos, betting, slots, and poker.\",\n    \"Law Enforcement\": \"Actions taken by police to disrupt illegal activities.\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 150,
+    "timestamp": "2026-01-24T01:52:03.581298"
+  },
+  {
+    "url": "https://www.outsideonline.com/outdoor-adventure/water-activities/lifes-swell/",
+    "title": "The Outside Article That Inspired ‘Blue Crush’",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Elise Garrigue\": \"Lives the Hana fantasy.\",\n    \"Gloria Madden\": \"Maui surfer girl with thick red corkscrews striped orange and silver from the sun.\",\n    \"Theresa McGregor\": \"One of the best surfers in Hana.\",\n    \"Angie McGregor\": \"Theresa McGregor's mother.\",\n    \"Lilia Boerner\": \"A 12-year-old surfer girl from Hana, sponsored by a surf shop and Kazuma surfboards.\",\n    \"Matt Kinoshita\": \"Coach who owns and designs Kazuma Surfboards.\",\n    \"Joyce Hoffman\": \"One of the first female surf aces.\",\n    \"Rell Sunn\": \"Female surf ace in the seventies.\",\n    \"Jericho Poppler\": \"Female surf ace in the seventies.\",\n    \"Frieda Zamba\": \"Female surf ace in the eighties.\",\n    \"Lisa Andersen\": \"Female surf ace in the nineties.\",\n    \"Hana\": \"Little town at the end of the Hana Highway, a fraying thread of a road that winds from Kahului, Maui’s primary city.\",\n    \"Maui\": \"Island where the surfer girls live.\",\n    \"Hana Highway\": \"Road winding from Kahului, Maui to the village of Hana.\",\n    \"Kahului\": \"Maui’s primary city.\",\n    \"Haleakala Crater\": \"Crater near Hana.\",\n    \"Kaahumanu Center\": \"Mall in Haiku.\",\n    \"Ko’ki beach\": \"Beach in Hana where Angie and Theresa McGregor were found.\",\n    \"Honolua Surf Company\": \"Sponsors Theresa McGregor with clothes.\",\n    \"Da Kine Hawaii\": \"Sponsors Theresa McGregor with board leashes and bags.\",\n    \"Flexdex\": \"Sponsors Theresa McGregor with skateboards.\",\n    \"Baby-G watch\": \"Item desired by one of the surfer girls.\",\n    \"Sprint\": \"Advertiser with a Hawaiian-themed ad.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Gloria Madden -> HAS_ATTRIBUTE -> thick red corkscrews\",\n    \"Theresa McGregor -> LIVES_IN -> Hana\",\n    \"Angie McGregor -> IS_MOTHER_OF -> Theresa McGregor\",\n    \"Lilia Boerner -> LIVES_IN -> Hana\",\n    \"Lilia Boerner -> USES_TOOL -> Kazuma surfboards\",\n    \"Matt Kinoshita -> FOUNDED -> Kazuma Surfboards\",\n    \"Theresa McGregor -> USES_TOOL -> Kazuma Surfboards\",\n    \"Matt Kinoshita -> COACHES -> Theresa McGregor\",\n    \"Theresa McGregor -> SPONSORED_BY -> Honolua Surf Company\",\n    \"Theresa McGregor -> SPONSORED_BY -> Da Kine Hawaii\",\n    \"Theresa McGregor -> SPONSORED_BY -> Flexdex\",\n    \"Ko’ki beach -> PART_OF -> Hana\",\n    \"Hana -> PART_OF -> Maui\",\n    \"Kahului -> PART_OF -> Maui\",\n    \"Hana Highway -> CONNECTS -> Kahului\",\n    \"Hana Highway -> CONNECTS -> Hana\",\n    \"Haleakala Crater -> NEAR -> Hana\"\n  ],\n  \"THEMES\": {\n    \"Surfing\": \"The main activity and lifestyle of the girls in Hana, Maui.\",\n    \"Sponsorship\": \"Financial and material support given to surfers, enabling them to pursue their sport.\",\n    \"Home-schooling\": \"The educational system used by some of the surfer girls to allow them to surf more often.\",\n    \"Hawaiian Culture\": \"The culture of Hawaii, including surfing history, food, and lifestyle.\"\n  }\n}\n```",
+    "input_tokens": 3982,
+    "output_tokens": 709,
+    "timestamp": "2026-01-24T01:52:03.700697"
+  },
+  {
+    "url": "https://smalltridesign.com/Trimaran-Articles/design/reverse-bow.html",
+    "title": "Reverse Bows &mdash; Pros &amp; Cons",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Mike Waters\": \"Naval architect and boatbuilder.\",\n    \"VW Beetle\": \"Mentioned in the context of beauty being defined by function.\",\n    \"DS Citröen\": \"Mentioned in the context of beauty being defined by function.\",\n    \"Torvar Mirsky\": \"Australian sailor who flipped a Formula 40.\",\n    \"Oracle\": \"Americas Cup boat that pitchpoled.\",\n    \"Artemis\": \"Americas Cup boat that pitchpoled.\",\n    \"Ulstein\": \"Company designing oil-rig supply ships.\",\n    \"Morrelli and Melvin\": \"Designers of large catamarans with AXE bows.\",\n    \"Thomas Coville\": \"Did a spectacular nose dive on Sodebo.\",\n    \"Sodebo\": \"Boat used by Thomas Coville.\",\n    \"AC72\": \"Mentioned with use of lifting foils for New Zealand, Italy and the USA\",\n    \"Holmatro\": \"Boat shown in a video that pitched the bow under, but did not stop the motion to prevent the pitchpole\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Mike Waters -> RESEARCHES -> Reverse Bows\",\n    \"Torvar Mirsky -> DRIVES -> Formula 40\",\n    \"Oracle -> PART_OF -> Americas Cup\",\n    \"Artemis -> PART_OF -> Americas Cup\",\n    \"Morrelli and Melvin -> DESIGNED -> Catamaran\",\n    \"Thomas Coville -> DRIVES -> Sodebo\"\n  ],\n  \"THEMES\": {\n    \"Reverse Bows\": \"Bows that reduce pitching but are wet and potentially dangerous.\",\n    \"Pitching\": \"The up-and-down motion of a boat's bow.\",\n    \"Freeboard\": \"The height of a boat's side above the waterline.\",\n    \"Axe Bow\": \"A bow that is less prone to nosediving compared to reverse bows.\",\n    \"Hydrodynamic Forces\": \"Forces that cause the bow to drive deeper into the water.\",\n    \"Lifting Foils\": \"Used in AC72's to allow for an early lift to get the bow up, reducing concern of the reverse bow shape.\",\n    \"Windage\": \"The effect of the wind on a surface.\"\n  }\n}\n```",
+    "input_tokens": 3893,
+    "output_tokens": 441,
+    "timestamp": "2026-01-24T01:52:04.257303"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/google_experimenting_with_voice_search_on_googleco.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=833c1fd835-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"a secure and trusted space for gamblers\",\n    \"Lima Police\": \"arrested four people as part of what officials are calling “Operation...\",\n    \"Ohio\": \"City of Lima government in Ohio\",\n    \"Facebook\": \"In a Facebook livestream by the City of Lima government in Ohio\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"iGaming\": \"gambling news, expert reviews, and strategy guides for casino, betting, slots, and poker\",\n    \"Gambling\": \"secure and trusted space for gamblers\",\n    \"Drug Operation\": \"illegal drug operation\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 154,
+    "timestamp": "2026-01-24T01:52:04.263531"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/rootstech_genealogy_gets_wired_to_the_gills.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=9e237b35e0-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted guide for smarter play.\",\n    \"Lima Police\": \"arrest four and disrupt illegal drug and gambling operation\",\n    \"City of Lima government\": \"Facebook livestream by the City of Lima government in Ohio\",\n    \"Ohio\": \"In a Facebook livestream by the City of Lima government in Ohio\",\n    \"Operation\": \"part of what officials are calling Operation\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima government\"\n  ],\n  \"THEMES\": {\n    \"iGaming\": \"News, Reviews & Strategy Guides\",\n    \"Gambling\": \"news, expert reviews, and strategy guides for casino, betting, slots, and poker\",\n    \"Casino\": \"casino operators, table games, progressive slots\",\n    \"Poker\": \"poker rakeback reviews\",\n    \"Sports Betting\": \"sports betting advice, special offers and rollover terms\",\n    \"Drug Operation\": \"disrupt illegal drug operation\",\n    \"Law Enforcement\": \"multi-agency law-enforcement update\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 244,
+    "timestamp": "2026-01-24T01:52:04.294047"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/hipgeo_tech_veterans_tackle_geo_20.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=9e237b35e0-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted space for gamblers\",\n    \"Lima Police\": \"arrest four and disrupt illegal drug and gambling operation\",\n    \"Ohio\": \"City of Lima government in Ohio\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"Gambling News\": \"News related to casino, betting, slots, and poker\",\n    \"Expert Reviews\": \"Reviews of casino operators, table games, progressive slots, and poker rakeback\",\n    \"Strategy Guides\": \"Guides for smarter play in casino, betting, slots, and poker\",\n    \"Law Enforcement\": \"Police operation against illegal drug and gambling\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 162,
+    "timestamp": "2026-01-24T01:52:04.466794"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/google_places_expands_to_offer_recommendations_for.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=5d5111c685-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted space for gamblers.\",\n    \"Lima Police\": \"Arrested four people in 'Operation'\",\n    \"Ohio\": \"Location of Lima.\",\n    \"Facebook\": \"Platform for City of Lima government livestream.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> Ohio\",\n    \"ReadWrite -> ADVOCATES -> Smarter Play\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"News, reviews, and strategy guides for casino, betting, slots, and poker.\",\n    \"Law Enforcement\": \"Disrupting illegal activities.\",\n    \"Online Gambling\": \"Best practices and reviews.\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 147,
+    "timestamp": "2026-01-24T01:52:04.501721"
+  },
+  {
+    "url": "https://hintofhelen.com/oven-bottom-muffins/",
+    "title": "Oven Bottom Muffins Recipe | Lancashire Bread Bun | Hint Of Helen",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Helen\": \"Author of the recipe and blog post.\",\n    \"Tom\": \"Commenter who used the recipe to avoid palm oil.\",\n    \"Peter\": \"Commenter who found the recipe to work well.\",\n    \"Paul\": \"Commenter who experienced a yeasty taste and received advice.\",\n    \"Kate\": \"Commenter who enjoyed the recipe and froze some muffins.\",\n    \"Jean\": \"Commenter asking about using multigrain flour.\",\n    \"Hilda\": \"Commenter asking about fresh yeast conversion.\",\n    \"John\": \"Commenter inquiring about a softer crust and commenter making bread for 57 years.\",\n    \"Oldham\": \"Location where traditional oven bottoms are bought.\",\n    \"Graham\": \"Commenter who had success despite adding too much milk.\",\n    \"Jeanette\": \"Commenter who reminisces about Glodwick bakers and Declerks in Tommyfield.\",\n    \"Glodwick\": \"Mentioned for its bakeries in the 50s.\",\n    \"Declerc\": \"Bakery mentioned in Tommyfield.\",\n    \"Tommyfield\": \"Location of the indoor market with Declerc bakery.\",\n    \"Pitt Street East\": \"Location mentioned in comment from Glodwick.\",\n    \"Hyde\": \"Location where the commenter had traditional oven bottom muffins.\",\n    \"Susan\": \"Commenter who made dough balls from the rest of the dough\",\n    \"Yorkshire\": \"A commenter is exiled from Lancashire where the recipe saved him.\",\n    \"Mike\": \"Commenter who uses extra virgin olive oil and a vegan alternative.\",\n    \"Maccies\": \"A commenter makes the recipe due to dairy and soya intolerances for a Maccies breakfast.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Helen -> AUTHORED -> Oven bottom muffins recipe\",\n    \"Tom -> USES_TOOL -> Oven bottom muffins recipe\",\n    \"Peter -> USES_TOOL -> Oven bottom muffins recipe\",\n    \"Oven bottom muffins -> FABRICATED_FROM -> Flour\",\n    \"Oven bottom muffins -> FABRICATED_FROM -> Yeast\",\n    \"Oven bottom muffins -> FABRICATED_FROM -> Sugar\",\n    \"Oven bottom muffins -> FABRICATED_FROM -> Salt\",\n    \"Oven bottom muffins -> FABRICATED_FROM -> Butter\",\n    \"Oven bottom muffins -> FABRICATED_FROM -> Oil\",\n    \"Oven bottom muffins -> FABRICATED_FROM -> Milk\",\n    \"Oven bottom muffins -> FABRICATED_FROM -> Water\",\n    \"Peter -> ADVOCATES -> Oven bottom muffins\"\n  ],\n  \"THEMES\": {\n    \"Lancashire Cuisine\": \"The recipe focuses on a traditional Lancashire bread bun known as the oven bottom muffin.\",\n    \"Baking\": \"The blog post details the process of baking oven bottom muffins at home, including ingredients, instructions, and tips.\",\n    \"Bread Making\": \"The recipe and comments discuss various aspects of bread making, such as dough preparation, kneading, rising, and baking techniques.\",\n    \"Regional Food\": \"The text highlights the regional variations in bread buns and the unique characteristics of oven bottom muffins compared to other types of bread rolls.\",\n     \"Vegan Alternative\": \"Extra virgin olive oil used to replace the butter with great results\"\n  }\n}\n```",
+    "input_tokens": 3812,
+    "output_tokens": 720,
+    "timestamp": "2026-01-24T01:52:04.525836"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/every_site_on_the_web_will_consider_google_bing_ya.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=479543cae6-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted space for gamblers\",\n    \"Lima Police\": \"arrest four and disrupt illegal drug and gambling operation\",\n    \"City of Lima government\": \"Facebook livestream by the City of Lima government in Ohio\",\n    \"Ohio\": \"City of Lima government in Ohio\",\n    \"Operation\": \"police arrested four people as part of what officials are calling Operation\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima government\",\n    \"City of Lima government -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"online gambling\",\n    \"Casino\": \"casino operators, table games\",\n    \"Poker\": \"poker rakeback reviews\",\n    \"Sports betting\": \"sports betting advice\",\n    \"Slots\": \"progressive slots\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 192,
+    "timestamp": "2026-01-24T01:52:05.120878"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/ichromy_bookmarking_service_diigo_releases_a_chrom.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=52511ce324-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"trusted guide to smarter play\",\n    \"Lima Police\": \"arrest four and disrupt illegal drug and gambling operation\",\n    \"City of Lima\": \"government in Ohio\",\n    \"Ohio\": \"location of City of Lima\",\n    \"Facebook\": \"platform for livestream by City of Lima government\",\n    \"Operation\": \"police operation\",\n    \"Gamblers\": \"enthusiasts\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima\",\n    \"City of Lima -> PART_OF -> Ohio\",\n    \"Lima Police -> RESULTED_IN -> Operation\",\n    \"ReadWrite -> REPRESENTS -> Gamblers\"\n  ],\n  \"THEMES\": {\n    \"iGaming\": \"News, Reviews & Strategy Guides for casino, betting, slots, and poker\",\n    \"Law Enforcement\": \"arresting individuals and disrupting illegal operations\",\n    \"Online Gambling\": \"Rewarding online gambling\",\n    \"Reviews\": \"casino operators, table games, progressive slots and poker rakeback reviews\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 231,
+    "timestamp": "2026-01-24T01:52:05.265078"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/rootstech_the_history_of_your_family_is_in_the_fut.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=4285bacfa6-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted guide for smarter play.\",\n    \"Lima Police\": \"Arrested four people and disrupted illegal drug and gambling operation.\",\n    \"City of Lima government\": \"Announced the arrests via Facebook livestream.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima government\"\n  ],\n  \"THEMES\": {\n    \"iGaming\": \"News, reviews, and strategy guides for casino, betting, slots, and poker.\",\n    \"Law Enforcement\": \"Multi-agency operation disrupting illegal activities.\",\n    \"Online Gambling\": \"Best practices and advice for rewarding online gambling.\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 158,
+    "timestamp": "2026-01-24T01:52:06.093219"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/facebooks_subscribe_button_public_social_networking.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=8b6fd4a822-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"a secure and trusted space for gamblers\",\n    \"Lima Police\": \"arrested four people as part of what officials are calling “Operation...\"\n  },\n  \"RELATIONSHIPS\": [\n    \"ReadWrite -> PROVIDES -> gambling news\",\n    \"ReadWrite -> PROVIDES -> expert reviews\",\n    \"ReadWrite -> PROVIDES -> strategy guides\"\n  ],\n  \"THEMES\": {\n    \"Online Gambling\": \"Practices and reviews related to casinos, slots, poker, and sports betting.\",\n    \"Law Enforcement\": \"Actions taken by police to disrupt illegal activities such as drug and gambling operations.\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 149,
+    "timestamp": "2026-01-24T01:52:06.093933"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/new_android_trojan_has_the_ability_to_record_phone.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=5d5111c685-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted guide for smarter play.\",\n    \"Lima Police\": \"arrested four people as part of Operation.\",\n    \"Ohio\": \"City of Lima government in Ohio\",\n    \"Facebook\": \"livestream by the City of Lima government in Ohio\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> Ohio\",\n    \"Lima Police -> USES_TOOL -> Facebook\",\n    \"ReadWrite -> ADVOCATES -> Smarter Play\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"News, reviews, and strategy guides for casino, betting, slots, and poker.\",\n    \"Online Gambling\": \"Best practices to rewarding online gambling.\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 154,
+    "timestamp": "2026-01-24T01:52:06.094481"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/how_to_use_the_new_facebook_lists.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=8b6fd4a822-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"a secure and trusted space for gamblers\",\n    \"Lima Police\": \"arrest four and disrupt illegal drug and gambling operation\",\n    \"City of Lima government\": \"Facebook livestream\",\n    \"Ohio\": \"location of the City of Lima government\",\n    \"Operation\": \"a multi-agency law-enforcement update\",\n    \"Facebook\": \"platform for livestream\",\n    \"Casino Operators\": \"subject of reviews\",\n    \"Poker Rakeback\": \"subject of reviews\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima government\",\n    \"City of Lima government -> LOCATED_IN -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"News, reviews and strategy guides\",\n    \"Online Gambling\": \"Best practices to rewarding online gambling\",\n    \"Law Enforcement\": \"Disrupting illegal activities\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 203,
+    "timestamp": "2026-01-24T01:52:06.113409"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/droiddream_malware_was_going_to_install_more_apps_on_your_phone.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=fd097b7527-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Lima Police\": \"arrested four people\",\n    \"ReadWrite\": \"secure and trusted space for gamblers\",\n    \"Facebook\": \"livestream by the City of Lima government in Ohio\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> RESULTED_IN -> Arrest\",\n    \"ReadWrite -> ADVOCATES -> Smarter Play\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"News, reviews, and strategy guides related to casino, betting, slots, and poker.\",\n    \"Law Enforcement\": \"Disrupting illegal operations and making arrests.\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 129,
+    "timestamp": "2026-01-24T01:52:06.114545"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/older_people_not_using_smartphones_or_digital_media.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=3277eb4d49-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"trusted guide to smarter play\",\n    \"Lima Police\": \"arrested four people as part of Operation...\",\n    \"Ohio\": \"City of Lima government in Ohio\",\n    \"Facebook\": \"Facebook livestream by the City of Lima government in Ohio\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"news, expert reviews, and strategy guides for casino, betting, slots, and poker\",\n    \"Online Gambling\": \"best practices to rewarding online gambling\",\n    \"Casino\": \"casino operators, table games\",\n    \"Poker\": \"poker rakeback reviews\",\n    \"Sports Betting\": \"sports betting advice\",\n    \"Law Enforcement\": \"multi-agency law-enforcement update\",\n    \"Illegal Activities\": \"illegal drug and gambling operation\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 197,
+    "timestamp": "2026-01-24T01:52:06.217709"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/wikipedias_goal_1_billion_monthly_visitors_by_2015.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=7fad6287da-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"a secure and trusted space for gamblers\",\n    \"Lima Police\": \"arrest four and disrupt illegal drug and gambling operation\",\n    \"City of Lima government\": \"Facebook livestream\",\n    \"Ohio\": \"location of Lima\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima government\",\n    \"City of Lima government -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"Gambling News\": \"News related to casino, betting, slots, and poker\",\n    \"Expert Reviews\": \"Reviews of casino operators, table games, progressive slots, and poker rakeback\",\n    \"Strategy Guides\": \"Guides offering sports betting advice, special offers, and rollover terms\",\n    \"Illegal Gambling\": \"police disrupt illegal drug and gambling operation\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 193,
+    "timestamp": "2026-01-24T01:52:06.486766"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/the_verbalizer_a_fun_hack_on_top_of_google_voice_s.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=a26b8ffc48-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"secure and trusted space for gamblers...\",\n    \"Lima Police\": \"arrested four and disrupt illegal drug and gambling operation\",\n    \"Facebook\": \"livestream by the City of Lima government in Ohio\",\n    \"Ohio\": \"City of Lima government\",\n    \"Operation\": \"illegal drug and gambling operation\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"iGaming\": \"News, Reviews & Strategy Guides\",\n    \"Gambling\": \"expert reviews, and strategy guides for casino, betting, slots, and poker\",\n    \"Online Gambling\": \"best practices to rewarding online gambling\",\n    \"Casino\": \"casino operators, table games\",\n    \"Poker\": \"poker rakeback reviews\",\n    \"Sports Betting\": \"advice, special offers and rollover terms\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 198,
+    "timestamp": "2026-01-24T01:52:06.535380"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/how_facebook_screwed_with_everyones_privacy_and_what_its_doing_about_that.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=4ae2f449a1-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted space for gamblers\",\n    \"Lima Police\": \"arrested four people as part of what officials are calling 'Operation'\",\n    \"City of Lima government\": \"Facebook livestream\",\n    \"Ohio\": \"Location of the City of Lima government\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima government\",\n    \"City of Lima government -> PART_OF -> Ohio\",\n    \"ReadWrite -> ADVOCATES -> Smarter Play\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"News, reviews, and strategy guides for casino, betting, slots, and poker\",\n    \"Online Gambling\": \"Best practices to rewarding online gambling\",\n    \"Law Enforcement\": \"Disrupting illegal drug and gambling operation\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 182,
+    "timestamp": "2026-01-24T01:52:06.588988"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/YouTube_sees_3_billion_views_per_day.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=68eb7e20b5-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted guide for smarter play\",\n    \"Lima Police\": \"arrest four and disrupt illegal drug and gambling operation\",\n    \"City of Lima government\": \"Facebook livestream announcing arrests\",\n    \"Ohio\": \"Location of Lima\",\n    \"Operation\": \"Law enforcement operation regarding drugs and gambling\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima government\",\n    \"City of Lima government -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"iGaming\": \"Gambling news, expert reviews, and strategy guides for casino, betting, slots, and poker.\",\n    \"Gambling\": \"Practices related to casino operators, table games, progressive slots and poker rakeback reviews, to sports betting advice, special offers and rollover terms.\",\n    \"Law Enforcement\": \"Disrupting illegal activities\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 214,
+    "timestamp": "2026-01-24T01:52:06.646806"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/belgian_museum_offers_real_guides_online.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=479543cae6-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted guide for smarter play...\",\n    \"Lima Police\": \"arrest four and disrupt illegal drug and gambling operation\",\n    \"Ohio\": \"City of Lima government in Ohio\",\n    \"Facebook\": \"In a Facebook livestream...\",\n    \"Operation\": \"part of what officials are calling 'Operation...'\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"News, expert reviews, and strategy guides for casino, betting, slots, and poker.\",\n    \"Online Gambling\": \"Best practices to rewarding online gambling.\",\n    \"Law Enforcement\": \"Disrupt illegal drug and gambling operation.\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 168,
+    "timestamp": "2026-01-24T01:52:06.705895"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/e-book_library_lending_growth.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=72bdd9379a-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"A secure and trusted space for gamblers.\",\n    \"Lima Police\": \"Arrested four people as part of what officials are calling Operation...\",\n    \"Facebook\": \"Livestream platform for City of Lima government in Ohio.\",\n    \"Ohio\": \"Location of City of Lima government and police operation.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> RESULTED_IN -> Operation...\",\n    \"City of Lima government -> USES_TOOL -> Facebook\"\n  ],\n  \"THEMES\": {\n    \"Gambling\": \"News, reviews, and strategy guides for casino, betting, slots, and poker.\",\n    \"Law Enforcement\": \"Disrupting illegal activities through operations and arrests.\",\n    \"Online Gambling\": \"Best practices to rewarding online gambling. Reviews of casino operators, table games, progressive slots and poker rakeback.\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 205,
+    "timestamp": "2026-01-24T01:52:06.707239"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/google_acquires_postrank_a_fork_in_the_road_for_th.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=6fe75ccc9b-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"a secure and trusted space for gamblers\",\n    \"Lima Police\": \"arrested four people as part of what officials are calling Operation...\",\n    \"Ohio\": \"City of Lima government in Ohio\",\n    \"Facebook\": \"In a Facebook livestream by the City of Lima government in Ohio\",\n    \"City of Lima government\": \"In a Facebook livestream by the City of Lima government in Ohio\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima government\",\n    \"City of Lima government -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"iGaming\": \"News, Reviews & Strategy Guides\",\n    \"Gambling\": \"News, expert reviews, and strategy guides for casino, betting, slots, and poker\",\n    \"Online Gambling\": \"best practices to rewarding online gambling\",\n    \"Law Enforcement\": \"Lima Police arrest four and disrupt illegal drug and gambling operation\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 221,
+    "timestamp": "2026-01-24T01:52:07.178213"
+  },
+  {
+    "url": "http://www.freewebs.com/samsimillia/vehicles.htm",
+    "title": "Webs.com has been shut down: Find out more",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Webs.com\": \"website builder that has been shut down\",\n    \"VistaPrint\": \"specializes in understanding what small businesses need to thrive online\",\n    \"Wix\": \"easy-to-use, professional website builder\"\n  },\n  \"RELATIONSHIPS\": [\n    \"VistaPrint -> USES_TOOL -> Wix\",\n    \"VistaPrint -> PART_OF -> Small Businesses\"\n  ],\n  \"THEMES\": {\n    \"Website Building\": \"The process of creating and maintaining a website for individuals or businesses.\",\n    \"Small Business\": \"Privately owned corporations, partnerships, or sole proprietorships that have fewer employees and/or less annual revenue than larger-sized businesses or corporations.\"\n  }\n}\n```",
+    "input_tokens": 818,
+    "output_tokens": 169,
+    "timestamp": "2026-01-24T01:52:07.817114"
+  },
+  {
+    "url": "http://www.readwriteweb.com/archives/15_tools_to_help_speed_up_your_website.php?utm_source=ReadWriteWeb+Newsletters&utm_campaign=8c650a2f1a-RWWDailyNewsletter&utm_medium=email",
+    "title": "ReadWrite - iGaming News, Reviews &amp; Strategy Guides",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ReadWrite\": \"a secure and trusted space for gamblers\",\n    \"Lima Police\": \"arrested four people as part of Operation\",\n    \"City of Lima government\": \"Facebook livestream by the City of Lima government in Ohio\",\n    \"Ohio\": \"City of Lima government in Ohio\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lima Police -> PART_OF -> City of Lima government\",\n    \"City of Lima government -> PART_OF -> Ohio\"\n  ],\n  \"THEMES\": {\n    \"iGaming\": \"News, Reviews & Strategy Guides\",\n    \"Gambling\": \"News, expert reviews, and strategy guides for casino, betting, slots, and poker\",\n    \"Law Enforcement\": \"Multi-agency operation disrupting illegal activities\"\n  }\n}\n```",
+    "input_tokens": 711,
+    "output_tokens": 170,
+    "timestamp": "2026-01-24T01:52:07.843303"
+  },
+  {
+    "url": "http://developer.mindtouch.com/en/docs/mindtouch_setup/010Installation/Installing_on_VirtualBox/Importing_MindTouch_VM_into_VirtualBox#Download_the_VMware_image",
+    "title": "AI Knowledge Management for Customer Service | NiCE",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"NiCE\": \"The world's best brands trust NiCE to power 15B+ interactions a year.\",\n    \"AI\": \"Achieve better outcomes via AI-driven knowledge management, knowledge automation, and self-service.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"AI -> CONTRIBUTED_TO -> Knowledge Management\",\n    \"AI -> CONTRIBUTED_TO -> Knowledge Automation\"\n  ],\n  \"THEMES\": {\n    \"Customer Service\": \"Using AI Knowledge Management to improve customer service and agent productivity.\",\n    \"Knowledge Management\": \"Centralized knowledge base and agent support tools to provide information to customers and agents.\",\n    \"AI-Driven Solutions\": \"Leveraging AI to automate knowledge management, improve self-service, and provide instant answers.\"\n  }\n}\n```",
+    "input_tokens": 841,
+    "output_tokens": 187,
+    "timestamp": "2026-01-24T01:52:07.852250"
+  },
+  {
+    "url": "http://developer.mindtouch.com/en/docs/mindtouch_setup/010Installation/050Installing_on_Ubuntu",
+    "title": "AI Knowledge Management for Customer Service | NiCE",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"NiCE\": \"The world’s best brands trust NiCE to power 15B+ interactions a year\"\n  },\n  \"RELATIONSHIPS\": [\n    \"AI Knowledge Management -> CONTRIBUTED_TO -> Customer Service\",\n    \"AI Knowledge Management -> CONTRIBUTED_TO -> Happy Customers\",\n    \"AI Knowledge Management -> CONTRIBUTED_TO -> Productive Agents\",\n    \"AI Knowledge Management -> RESULTED_IN -> Knowledge Automation\",\n    \"AI Knowledge Management -> RESULTED_IN -> Self-Service\"\n  ],\n  \"THEMES\": {\n    \"AI-Driven Knowledge Management\": \"Achieve better outcomes via AI-driven knowledge management\",\n    \"Customer Service\": \"AI Knowledge Management for Customer Service\",\n    \"Knowledge Automation\": \"Achieve better outcomes via ...knowledge automation\",\n    \"Self-Service\": \"Achieve better outcomes via ...self-service\"\n  }\n}\n```",
+    "input_tokens": 841,
+    "output_tokens": 206,
+    "timestamp": "2026-01-24T01:52:07.956758"
+  },
+  {
+    "url": "http://www.officekitten.co.uk/products/5-star-whiteboard-drywipe-magnetic-with-pen-tray-and-aluminium-trim-w1800xh1200mm.html",
+    "title": "Cheap Printer Cartridges at Cartridge Save",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Cartridge Save\": \"provider of printer cartridges\",\n    \"Printer Ink Cartridges\": \"genuine and compatible cartridges offered by Cartridge Save\",\n    \"Own Brand Cartridge\": \"compatible cartridge option offered by Cartridge Save\",\n    \"0161 968 5994\": \"Cartridge Save's phone number\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Own Brand Cartridge -> PART_OF -> Printer Ink Cartridges\",\n    \"Cartridge Save -> USES_TOOL -> Printer Ink Cartridges\"\n  ],\n  \"THEMES\": {\n    \"Printer Cartridges\": \"The sale of both original and compatible printer cartridges, with an emphasis on quality and value.\",\n    \"Customer Service\": \"Emphasis on prompt and professional customer service through phone and email.\"\n  }\n}\n```",
+    "input_tokens": 782,
+    "output_tokens": 181,
+    "timestamp": "2026-01-24T01:52:08.232790"
+  },
+  {
+    "url": "https://senyatisafaricampbotswana.com/index.html",
+    "title": "Senyati Safari Camp | Chobe | Botswana",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Senyati Safari Camp\": \"Safari camp in Chobe, Botswana, featuring a waterhole.\",\n    \"Chobe\": \"Location of Senyati Safari Camp in Botswana.\",\n    \"Botswana\": \"Country where Senyati Safari Camp and Chobe are located.\",\n    \"Lulu\": \"Part of the team that updated Senyati Safari Camp.\",\n    \"Victoria Falls\": \"A waterfall, trip to which was organized by Senyati.\",\n    \"Elephants\": \"Animals seen at Senyati.\",\n    \"Buffalo\": \"Animals seen at Senyati.\",\n    \"Wild Dogs\": \"Animals seen at Senyati.\",\n    \"Impala\": \"Animals seen at Senyati.\",\n    \"Mongoose\": \"Smallest animals seen at Senyati.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Senyati Safari Camp -> PART_OF -> Chobe\",\n    \"Senyati Safari Camp -> PART_OF -> Botswana\",\n    \"Senyati Safari Camp -> MANAGES -> Victoria Falls\",\n    \"Senyati Safari Camp -> ALLIES_WITH -> Lulu\"\n  ],\n  \"THEMES\": {\n    \"Safari\": \"Experiences involving observing wildlife in their natural habitat.\",\n    \"Wildlife Viewing\": \"Observing animals such as elephants, buffalo, wild dogs, impala, and mongoose in their natural environment.\",\n    \"Relaxation\": \"Enjoying a relaxing stay at Senyati Safari Camp, enjoying the waterhole frontage and the pool.\"\n  }\n}\n```",
+    "input_tokens": 1028,
+    "output_tokens": 303,
+    "timestamp": "2026-01-24T01:52:08.567985"
+  },
+  {
+    "url": "http://www.lohr-trade.com/",
+    "title": "Lohr Trade Insulation Construction",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Lohr Trade & Consulting Pts. Ltd.\": \"company founded in Pattaya in 1994 by Jürgen Lohr\",\n    \"Jürgen Lohr\": \"founder of Lohr Trade & Consulting Pts. Ltd.\",\n    \"Polyurethane\": \"solidifying foam used for insulation against water, heat, cold and sound\",\n    \"Thai Ministry Of Industry\": \"certifies Lohr to process ozone-friendly materials\",\n    \"Multilateral Fund Of United Nations\": \"certifies Lohr to process ozone-friendly materials\",\n    \"Tim Bryant\": \"customer from Mukdahan\",\n    \"Paul Hunt\": \"customer from Thailand Holiday Homes\",\n    \"Helge Holst\": \"customer from Jomtien Condo\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lohr Trade & Consulting Pts. Ltd. -> FOUNDED -> Jürgen Lohr\",\n    \"Lohr Trade & Consulting Pts. Ltd. -> USES_TOOL -> Polyurethane\",\n    \"Lohr Trade & Consulting Pts. Ltd. -> PART_OF -> Thailand\",\n    \"Thai Ministry Of Industry -> PART_OF -> Thailand\",\n    \"Lohr Trade & Consulting Pts. Ltd. -> PART_OF -> Thai Ministry Of Industry\",\n    \"Lohr Trade & Consulting Pts. Ltd. -> PART_OF -> Multilateral Fund Of United Nations\"\n  ],\n  \"THEMES\": {\n    \"Insulation\": \"Protection against Heat, Cold, Sound & Water using materials like Polyurethane foam.\",\n    \"Energy Conservation\": \"Lohr Trade's work is focused on saving energy through insulation.\",\n    \"Customer Satisfaction\": \"Focus on delivering high-quality work and positive experiences\"\n  }\n}\n```",
+    "input_tokens": 1154,
+    "output_tokens": 349,
+    "timestamp": "2026-01-24T01:52:09.224890"
+  },
+  {
+    "url": "http://www.treehugger.com/green-architecture/tower-london-big-its-brutalist-it-could-be-model-how-we-can-build-cheaper-and-greener-housing.html",
+    "title": "This Tower in London Is Big, It's Brutalist, but It Could Be a Model for How We Can Build Cheaper and Greener Housing",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Lloyd Alter\": \"Design Editor for Treehugger and teaches Sustainable Design at Ryerson University in Toronto.\",\n    \"London\": \"City in the UK facing a housing crisis.\",\n    \"Shard\": \"Tall and expensive high rise building in London.\",\n    \"Walkie Talkie\": \"Tall and expensive high rise building in London.\",\n    \"E2A\": \"Zurich architectural firm that designed the tower in London.\",\n    \"Julius Shulman\": \"Photographer whose work the tower design pays homage to.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lloyd Alter -> AUTHORED -> \\\"This Tower in London Is Big, It's Brutalist, but It Could Be a Model for How We Can Build Cheaper and Greener Housing\\\"\",\n    \"E2A -> DESIGNED -> \\\"Tower in London\\\"\",\n    \"Lloyd Alter -> CRITICIZES -> Shard\",\n    \"Lloyd Alter -> CRITICIZES -> Walkie Talkie\",\n    \"E2A -> ADVOCATES -> \\\"freedom to evolve\\\"\",\n    \"E2A -> ADVOCATES -> \\\"low-tech building\\\"\"\n  ],\n  \"THEMES\": {\n    \"Brutalism\": \"Architectural style of the tower.\",\n    \"Sustainable Design\": \"Emphasis on ecological and economical footprint.\",\n    \"Affordable Housing\": \"A goal that the tower's model potentially addresses.\",\n    \"Flexible Spatial Configurations\": \"The tower offers open space for individual owners to shape as they wish.\",\n    \"Low-Tech Building\": \"Design principle emphasizing natural ventilation and exposed finishes.\"\n  }\n}\n```",
+    "input_tokens": 1155,
+    "output_tokens": 342,
+    "timestamp": "2026-01-24T01:52:09.228511"
+  },
+  {
+    "url": "http://www.inkylittlefingers.co.uk/softback_books.php",
+    "title": "Book & Booklet Printing Services | Book Printing UK",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"BookPrintingUK\": \"specialise in short run digital book printing and booklet printing.\",\n    \"Novels\": \"Our Products\",\n    \"Autobiographies\": \"Our Products\",\n    \"Planners\": \"Our Products\",\n    \"Training Manuals\": \"Our Products\",\n    \"Recipe Books\": \"Our Products\",\n    \"Children's Books\": \"Our Products\",\n    \"School Yearbooks\": \"Our Products\",\n    \"Brochures\": \"Our Products\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Novels -> PART_OF -> BookPrintingUK\",\n    \"Autobiographies -> PART_OF -> BookPrintingUK\",\n    \"Planners -> PART_OF -> BookPrintingUK\",\n    \"Training Manuals -> PART_OF -> BookPrintingUK\",\n    \"Recipe Books -> PART_OF -> BookPrintingUK\",\n    \"Children's Books -> PART_OF -> BookPrintingUK\",\n    \"School Yearbooks -> PART_OF -> BookPrintingUK\",\n    \"Brochures -> PART_OF -> BookPrintingUK\"\n  ],\n  \"THEMES\": {\n    \"Book Printing\": \"Short run digital printing of books and booklets.\",\n    \"Customer Service\": \"Dedicated account manager to assist with the printing process.\"\n  }\n}\n```",
+    "input_tokens": 665,
+    "output_tokens": 255,
+    "timestamp": "2026-01-24T01:52:09.243890"
+  },
+  {
+    "url": "http://blog.neo4j.org/2009/09/social-networks-in-database-using-graph.html",
+    "title": "Social Networks in the Database: Using a Graph Database",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Lorenzo Alberton\": \"Gave a talk on Trees In The Database and wrote the article Graphs in the database: SQL meets social networks.\",\n    \"Neo4j\": \"A native graph database used to represent social networks and other graphs.\",\n    \"node1\": \"Node in the graph example.  The example follows all outgoing relationships from node1 to node3.\",\n    \"node3\": \"Node in the graph example.  node3 is the result of following all outgoing relationships from node1.\",\n    \"node5\": \"Node used in the \\\"You Might Also Know\\\" example. Searching for might-know nodes of node5.\",\n    \"node6\": \"Node used in the \\\"LinkedIn: Degrees of Separation\\\" example.  The possible paths are being looked for from node1 to node6\",\n    \"node7\": \"Node used in the \\\"LinkedIn: Degrees of Separation\\\" example.  Is not part of any path when looking for paths from node1 to node6 using undirected relationships.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lorenzo Alberton -> AUTHORED -> \\\"Graphs in the database: SQL meets social networks\\\"\",\n    \"Neo4j -> USES_TOOL -> Java\",\n    \"Neo4j -> USES_TOOL -> Neo4j API\"\n  ],\n  \"THEMES\": {\n    \"Graph Database\": \"A database that uses graph structures with nodes, edges, and properties to represent and store data.\",\n    \"Social Networks\": \"Networks of individuals or organizations connected through various relationships.\",\n    \"Relational Database\": \"A type of database that stores data in tables with rows and columns.\",\n    \"Transitive Closure\": \"Finding all nodes reachable from one node within a graph.\",\n    \"Adjacency List Model\": \"A way to represent graphs in a table-based database.\"\n  }\n}\n```",
+    "input_tokens": 4197,
+    "output_tokens": 408,
+    "timestamp": "2026-01-24T01:52:10.099733"
+  },
+  {
+    "url": "http://mil-vehicles.de/Seite-104",
+    "title": "I-E-A",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Pinzgauer 710K\": \"Pinzgauer 710K Bj 73...\",\n    \"Hardtop\": \"Rost im Bereich vom hardtop hinten\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Pinzgauer 710K -> PART_OF -> Hardtop\"\n  ],\n  \"THEMES\": {\n    \"Automotive\": \"Refers to vehicles and their parts.\"\n  }\n}\n```",
+    "input_tokens": 527,
+    "output_tokens": 71,
+    "timestamp": "2026-01-24T01:52:11.265503"
+  },
+  {
+    "url": "http://www.c20society.org.uk/books/100-buildings-100-years/",
+    "title": "100 Buildings 100 Years &#8211; The Twentieth Century Society",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"The Twentieth Century Society\": \"Marks 100 years from 1914, covering British architecture.\",\n    \"Royal Academy\": \"Location of an exhibition featuring 100 buildings opening on 11 October.\",\n    \"Batsford\": \"Publisher of a book in November featuring the 100 buildings.\",\n    \"Historic England\": \"Provides listing descriptions for buildings.\",\n    \"Firestone Factory\": \"Demolished building, a significant case for the Thirties Society.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"The Twentieth Century Society -> PROTECTS -> British architecture\",\n    \"Royal Academy -> PART_OF -> Exhibition\",\n    \"Batsford -> AUTHORED -> Book\"\n  ],\n  \"THEMES\": {\n    \"British Architecture\": \"Focus on buildings from 1914 onwards.\",\n    \"Building Preservation\": \"Efforts to protect 20th-century architectural heritage.\",\n    \"Vernacular Buildings\": \"Inclusion of everyday building types and structures.\"\n  }\n}\n```",
+    "input_tokens": 982,
+    "output_tokens": 229,
+    "timestamp": "2026-01-24T01:52:11.274992"
+  },
+  {
+    "url": "http://www.c20society.org.uk/2014/11/15/artangel-installation-plot-at-holborn-library/",
+    "title": "Artangel installation Plot at Holborn Library &#8211; The Twentieth Century Society",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Artangel\": \"Installation Plot by José Damasceno at Holborn Library.\",\n    \"José Damasceno\": \"Brazilian artist; created Artangel installation Plot at Holborn Library.\",\n    \"Holborn Library\": \"Location of the Artangel installation Plot.\",\n    \"Sydney Cook\": \"Architect of Holborn Library.\",\n    \"Gulliver's Travels\": \"Illustration from Swift's Gulliver's Travels used as inspiration.\",\n    \"Camden Library\": \"Entity that could bring the library auditorium back into use.\",\n    \"Gray's Inn\": \"Gardens near the library's terrace.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Artangel -> USES_TOOL -> José Damasceno\",\n    \"José Damasceno -> RESEARCHES -> Gulliver's Travels\",\n    \"Artangel -> PART_OF -> Holborn Library\",\n    \"Holborn Library -> CONSTRUCTED_WITH -> Sydney Cook\",\n    \"Camden Library -> MANAGES -> Holborn Library\"\n  ],\n  \"THEMES\": {\n    \"Installation Art\": \"The creation of Plot by José Damasceno.\",\n    \"Library Architecture\": \"The architecture of Holborn Library by Sydney Cook and the potential reopening of the auditorium.\",\n    \"Narrative Structure\": \"Exploration of narrative, stories and drama within the library's context.\"\n  }\n}\n```",
+    "input_tokens": 957,
+    "output_tokens": 294,
+    "timestamp": "2026-01-24T01:52:11.642804"
+  },
+  {
+    "url": "http://www.seeedstudio.com/depot/logic-shrimp-probe-cable-p-837.html?cPath=178_180",
+    "title": "Logic Shrimp probe cable - Seeed Studio",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Logic Shrimp\": \"Probe cable for logic analysis.\",\n    \"Seeed Studio\": \"Offers Logic Shrimp probe cable and other electronic modules.\",\n    \"PayPal\": \"Provides payment plans for purchases.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Logic Shrimp -> PART_OF -> Seeed Studio\",\n    \"Logic Shrimp -> USES_TOOL -> Logic Shrimp probe cable\",\n    \"Seeed Studio -> USES_TOOL -> PayPal\"\n  ],\n  \"THEMES\": {\n    \"Electronic Modules\": \"Wide selection of electronic modules for makers to DIY projects.\",\n    \"Payment Plans\": \"Options for splitting purchases into installments or financing over time.\",\n    \"Logistics\": \"Warehouse locations (CN, US, DE) and shipping information.\"\n  }\n}\n```",
+    "input_tokens": 822,
+    "output_tokens": 174,
+    "timestamp": "2026-01-24T01:52:12.061269"
+  },
+  {
+    "url": "https://www.seeedstudio.com/preorder-open-workbench-logic-sniffer-p-612.html",
+    "title": "Open Workbench Logic Sniffer - Seeed Studio",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Open Workbench Logic Sniffer\": \"Open source logic analyzer with a USB interface.\",\n    \"Seeed Studio\": \"Offers electronic modules for makers.\",\n    \"PayPal\": \"Provides Pay Later options for purchases.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Open Workbench Logic Sniffer -> PART_OF -> Seeed Studio\",\n    \"Open Workbench Logic Sniffer -> USES_TOOL -> USB interface\"\n  ],\n  \"THEMES\": {\n    \"Logic Analysis\": \"Capturing and analyzing digital signals.\",\n    \"Open Source Hardware\": \"Hardware designs available for modification and distribution.\",\n    \"Electronic Modules\": \"Components used in electronics projects.\"\n  }\n}\n```",
+    "input_tokens": 868,
+    "output_tokens": 161,
+    "timestamp": "2026-01-24T01:52:12.174898"
+  },
+  {
+    "url": "https://containerone.net/pages/how-to-buy-a-shipping-container-online",
+    "title": "How To Buy A Shipping Container Online",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Container One\": \"supplier of shipping containers that offers instant quotes and warranties...\",\n    \"COR-TEN steel\": \"special type of steel used to make shipping containers...\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Shipping Container -> FABRICATED_FROM -> COR-TEN steel\",\n    \"Container One -> SUPPLIES -> 10’ collapsible shipping containers\",\n    \"Container One -> SUPPLIES -> 53 ft Container\"\n  ],\n  \"THEMES\": {\n    \"Shipping Containers\": \"Units used for shipping and storage, available in various sizes and conditions...\",\n    \"Container Conditions\": \"Refers to the state of a shipping container (New/1Trip, WWT, As-Is) and their suitability for different uses...\",\n    \"Shipping Container Delivery\": \"Various methods for delivering shipping containers to a customer's location including Tilt Bed/Roll Off, Flat Bed, Customer Assist and Customer Pickup...\",\n    \"Shipping Container Warranties\": \"Guarantees that cover the structural integrity, doors, floors, and roof of shipping containers...\"\n  }\n}\n```",
+    "input_tokens": 2493,
+    "output_tokens": 258,
+    "timestamp": "2026-01-24T01:52:12.792457"
+  },
+  {
+    "url": "http://www.chroniclelive.co.uk/business/business-news/herb-kim-appointed-interim-head-10792379",
+    "title": "Herb Kim appointed interim head of Tech North following departure of Claire Braithwaite | Chronicle Live",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Herb Kim\": \"appointed interim head of Tech North\",\n    \"Claire Braithwaite\": \"departed from Tech North\",\n    \"Tech North\": \"Northern technology body\",\n    \"Tech City UK\": \"supports Tech North\",\n    \"Thinking Digital\": \"founder Herb Kim\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Herb Kim -> MANAGES -> Tech North\",\n    \"Claire Braithwaite -> MANAGES -> Tech North\",\n    \"Tech North -> PART_OF -> Tech City UK\",\n    \"Herb Kim -> FOUNDED -> Thinking Digital\"\n  ],\n  \"THEMES\": {\n    \"Digital Economy Development\": \"promotion and support of digital entrepreneurship in the North of England\",\n    \"Talent Attraction\": \"aims to attract talent, entrepreneurs and investment to the region\"\n  }\n}\n```",
+    "input_tokens": 1393,
+    "output_tokens": 178,
+    "timestamp": "2026-01-24T01:52:13.156196"
+  },
+  {
+    "url": "http://www.modernizr.com/",
+    "title": "Modernizr: the feature detection library for HTML5/CSS3",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Modernizr\": \"feature detection library for HTML5/CSS3\",\n    \"HTML5\": \"HTML markup language\",\n    \"CSS3\": \"CSS styling language\",\n    \"JavaScript\": \"scripting language\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Modernizr -> USES_TOOL -> HTML5\",\n    \"Modernizr -> USES_TOOL -> CSS3\",\n    \"Modernizr -> USES_TOOL -> JavaScript\"\n  ],\n  \"THEMES\": {\n    \"Feature Detection\": \"The ability to determine which HTML, CSS, and JavaScript features a user's browser supports.\",\n    \"Cross-Browser Compatibility\": \"Addressing the differences in feature sets across various browsers and devices.\",\n    \"Tiered Experiences\": \"Delivering tailored web experiences based on browser capabilities.\"\n  }\n}\n```",
+    "input_tokens": 704,
+    "output_tokens": 177,
+    "timestamp": "2026-01-24T01:52:13.225715"
+  },
+  {
+    "url": "https://www.alternativesteelco.co.uk/products/cold-formed-rectangular",
+    "title": "Cold Formed Rectangular Hollow Sections | The Alternative Steel Company",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Cold Formed Rectangular Hollow Sections\": \"Steel sections formed at room temperature using rollers.\",\n    \"Steel\": \"A metal alloy of iron and carbon.\",\n    \"British mills\": \"Mills located in Britain.\",\n    \"Western European mills\": \"Mills located in Western Europe.\",\n    \"EN 10219 S.355J2H\": \"Material grade specification for cold formed sections\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Cold Formed Rectangular Hollow Sections -> FABRICATED_FROM -> Steel\",\n    \"Cold Formed Rectangular Hollow Sections -> PART_OF -> British mills\",\n    \"Cold Formed Rectangular Hollow Sections -> PART_OF -> Western European mills\"\n  ],\n  \"THEMES\": {\n    \"Cold Forming\": \"A manufacturing process where steel is pressed with rollers at room temperature to improve surface finish and dimensional tolerances.\",\n    \"Material Certification\": \"Documentation that confirms the grade and quality of materials used in manufacturing.\"\n  }\n}\n```",
+    "input_tokens": 2237,
+    "output_tokens": 236,
+    "timestamp": "2026-01-24T01:52:13.604232"
+  },
+  {
+    "url": "https://www.kisscc0.com/clipart/number-circle-symbol-green-numerical-digit-numbers-vt5shr/",
+    "title": "KISSPNG - High Quality Exclusive PNG Images, Logos, Icons and Backgrounds.",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"KISSPNG\": \"vibrant community of creative people who share transparent PNG images\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {\n    \"PNG Images\": \"transparent PNG images shared on KISSPNG\",\n    \"Creative Community\": \"community of users sharing images\",\n    \"Free Downloads\": \"availability of free downloads for personal non-commercial or educational projects\",\n    \"Illustrations\": \"type of media available on KISSPNG\",\n    \"Logos\": \"type of media available on KISSPNG\",\n    \"Icons\": \"type of media available on KISSPNG\",\n    \"Vectors\": \"type of media available on KISSPNG\"\n  }\n}\n```",
+    "input_tokens": 588,
+    "output_tokens": 153,
+    "timestamp": "2026-01-24T01:52:13.816535"
+  },
+  {
+    "url": "http://healthland.time.com/2012/03/14/do-e-books-impair-memory/",
+    "title": "Do E-Books Make It Harder to Remember What You Just Read? | TIME.com",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Kindle\": \"E-reader mentioned in the article.\",\n    \"Larry Page\": \"Google's Larry Page had concerns about research showing that on-screen reading is measurably slower than reading on paper.\",\n    \"Kate Garland\": \"Lecturer in psychology at the University of Leicester in England, studied the impact of reading mediums on memory.\",\n    \"University of Leicester\": \"University where Kate Garland is a lecturer.\",\n    \"Mark Changizi\": \"Neuroscientist mentioned discussing the relationship between spatial awareness and memory.\",\n    \"Jakob Nielsen\": \"Web usability expert and principal of the Nielsen Norman Group, believes e-reading leads to a different type of recall.\",\n    \"Nielsen Norman Group\": \"Company Jakob Nielsen is the principal of.\",\n    \"Maia Szalavitz\": \"Health writer for TIME.com; author of the article.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Kate Garland -> RESEARCHES -> Memory\",\n    \"Kate Garland -> RESEARCHES -> Impact of reading mediums\",\n    \"Maia Szalavitz -> AUTHORED -> \\\"Do E-Books Make It Harder to Remember What You Just Read?\\\"\",\n    \"Jakob Nielsen -> PIONEERED -> Web usability\"\n  ],\n  \"THEMES\": {\n    \"E-books vs. Print Books\": \"The article explores the differences in memory recall between reading e-books and printed books.\",\n    \"Memory and Learning\": \"The article discusses how different reading mediums affect the ability to remember and learn information.\",\n    \"Spatial Context and Memory\": \"The article suggests that spatial context and landmarks may be important for recalling information from reading.\",\n    \"Digital Literacy\": \"Referenced as not replacing traditional literacy in further reading.\"\n  }\n}\n```",
+    "input_tokens": 2356,
+    "output_tokens": 418,
+    "timestamp": "2026-01-24T01:52:13.846987"
+  },
+  {
+    "url": "https://time.com/7011068/insomnia-best-treatment-sleep-schedule/",
+    "title": "The Best Way to Treat Insomnia | TIME",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Dr. Sairam Parthasarathy\": \"director of the University of Arizona Health Sciences Center for Sleep, Circadian and Neuroscience Research\",\n    \"Dr. Jing Wang\": \"clinical director of the Mount Sinai Integrative Sleep Center and an associate professor at the Icahn School of Medicine at Mount Sinai\",\n    \"Dr. Emerson Wickwire\": \"section head of sleep medicine at the University of Maryland Medical Center\",\n    \"COVID-19\": \"can trigger new insomnia\",\n    \"American Academy of Sleep Medicine\": \"Clinical practice guidelines from the American Academy of Sleep Medicine consistently recommend CBT-I as the first-line treatment for chronic insomnia\",\n    \"ZzzQuil\": \"over-the-counter sleep supplement\",\n    \"Benadryl\": \"over-the-counter sleep supplement\",\n    \"Advil PM\": \"over-the-counter sleep supplement\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Dr. Sairam Parthasarathy -> MANAGES -> University of Arizona Health Sciences Center for Sleep, Circadian and Neuroscience Research\",\n    \"Dr. Jing Wang -> MANAGES -> Mount Sinai Integrative Sleep Center\",\n    \"Dr. Jing Wang -> REPRESENTS -> Icahn School of Medicine at Mount Sinai\",\n    \"Dr. Emerson Wickwire -> MANAGES -> University of Maryland Medical Center\"\n  ],\n  \"THEMES\": {\n    \"Insomnia\": \"A sleep disorder affecting 10% to 15% of the U.S. population, often caused by biological and behavioral factors.\",\n    \"Cognitive Behavioral Therapy for Insomnia (CBT-I)\": \"A proven method to reset sleep schedules by targeting behaviors and habits perpetuating insomnia; involves sleep restriction therapy.\",\n    \"Sleep Restriction Therapy\": \"A CBT-I technique to consolidate sleep periods by temporarily restricting time in bed to increase sleep drive.\",\n    \"Sleep Hygiene\": \"Essential part of CBT-I that includes adopting new habits around screens to improve sleep.\",\n    \"Melatonin\": \"Hormone that helps prepare you for sleep.\",\n    \"Hypertension\": \"Increased risk associated with insomnia\",\n    \"Diabetes\": \"Increased risk associated with insomnia\",\n    \"Obesity\": \"Increased risk associated with insomnia\",\n    \"Depression\": \"Increased risk associated with insomnia\",\n    \"Heart Attack\": \"Increased risk associated with insomnia\",\n    \"Stroke\": \"Increased risk associated with insomnia\"\n  }\n}\n```",
+    "input_tokens": 3457,
+    "output_tokens": 567,
+    "timestamp": "2026-01-24T01:52:13.997930"
+  },
+  {
+    "url": "https://www.harrisonstrimsupplies.co.uk/Lining-Carpet/",
+    "title": "Lining Carpet",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Veltrim\": \"A thicker, stronger, longer lasting smooth vehicle lining carpet specially made to be used in the interior trim of all vehicles of all types.\",\n    \"Easyliner 4 way stretch\": \"Our superior, stretchier, more flexible, moldable and pliable lining carpet developed from the great quality of Veltrim!\",\n    \"CampaTrim\": \"Alternative budget stretch van lining carpet, this is a stretch lining carpet made from slightly different materials to make this a cheaper option\",\n    \"Harrison's Trim Supplies\": \"Shop for van lining from Easyliner at Harrison's Trim Supplies.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Easyliner 4 way stretch -> DEVELOPED_FROM -> Veltrim\",\n    \"CampaTrim -> FABRICATED_FROM -> Polyester\"\n  ],\n  \"THEMES\": {\n    \"Vehicle Interior Trim\": \"The use of lining carpets like Veltrim and Easyliner for interior trim of vehicles.\",\n    \"Flame Retardancy\": \"The flame retardancy of lining carpets tested to FMVSS302 and \\\"Type Approval\\\".\",\n    \"Carpet Composition\": \"The composition of different lining carpets, such as 100% polypropylene fibre or 100% Polyester.\"\n  }\n}\n```",
+    "input_tokens": 1150,
+    "output_tokens": 280,
+    "timestamp": "2026-01-24T01:52:14.432322"
+  },
+  {
+    "url": "https://time.com/7210400/why-is-alcohol-unhealthy/",
+    "title": "Why, Exactly, Is Alcohol So Bad for You? | TIME",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Alcohol\": \"toxic substance that can be created by fermenting grains, fruits, or vegetables.\",\n    \"Vivek Murthy\": \"outgoing Surgeon General, released advisory warning alcohol consumption raises cancer risk.\",\n    \"Eden Bernstein\": \"assistant professor and internal-medicine physician at the University of Colorado School of Medicine.\",\n    \"Sarah Wakeman\": \"senior medical director for substance-use disorder at Mass General Brigham.\",\n    \"Ethanol\": \"chemically known as alcohol\",\n    \"Acetaldehyde\": \"byproduct of ethanol metabolism; toxic to tissues and damages DNA.\",\n    \"William Kerr\": \"scientific director of the Alcohol Research Group at the Public Health Institute in California.\",\n    \"National Academies of Sciences, Engineering, and Medicine\": \"conducted a study, concluding moderate drinking is associated with lower risk of dying from cardiovascular disease.\",\n    \"World Heart Foundation\": \"wrote a policy brief claiming that alcohol is not good for the heart.\",\n    \"American Heart Association\": \"researchers have linked drinking in excess to high blood pressure, abnormal heart rhythms, and sometimes heart failure.\",\n    \"Jamie Ducharme\": \"author of the article\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Vivek Murthy -> REPRESENTS -> Surgeon General\",\n    \"Ethanol -> RESULTED_IN -> Acetaldehyde\",\n    \"Acetaldehyde -> CONTRIBUTED_TO -> DNA damage\",\n    \"Alcohol -> RESULTED_IN -> Inflammation\",\n    \"Eden Bernstein -> RESEARCHES -> Alcohol\",\n    \"Sarah Wakeman -> RESEARCHES -> Alcohol\",\n    \"William Kerr -> RESEARCHES -> Alcohol\",\n    \"American Heart Association -> RESEARCHES -> Heart Health\",\n    \"Jamie Ducharme -> AUTHORED -> Article\"\n  ],\n  \"THEMES\": {\n    \"Alcohol Health Risks\": \"Drinking alcohol, in any amount, may carry health risks, including increased cancer risk, inflammation, and hormone changes.\",\n    \"Acetaldehyde Toxicity\": \"Acetaldehyde, a byproduct of alcohol metabolism, is a toxic substance that damages tissues and DNA.\",\n    \"Moderate Drinking Debate\": \"There is an ongoing debate about the potential heart health benefits of moderate drinking, with some studies suggesting benefits, while others refute them.\",\n    \"Alcohol and Injuries\": \"Intoxication has direct effects on health through accidents and injuries.\"\n  }\n}\n```",
+    "input_tokens": 2391,
+    "output_tokens": 574,
+    "timestamp": "2026-01-24T01:52:14.706186"
+  },
+  {
+    "url": "http://justcreativedesign.com/2008/03/02/30-best-font-downloads-for-designers/",
+    "title": "30+ Timeless Fonts (Classic Fonts All Designers Should Own)",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Adobe Caslon\": \"a solid choice for most projects, a clever combination of geometric and modern elements...\",\n    \"Adobe Garamond\": \"a fan of contemporary-style fonts and want to add a timeless feel...\",\n    \"Bembo\": \"Endearing, warm, and expressive – this Monotype creation...\",\n    \"Bodoni\": \"Sturdy and a little mechanical, Bodoni is the answer to all your branding and professional needs.\",\n    \"Clarendon\": \"Looking for an iconic typeface that has proven its credibility throughout time?\",\n    \"Courier\": \"Keep things slick and smart with this timeless font by ParaType Studios.\",\n    \"Excelsior\": \"the designer took extra care in maintaining its legibility by consulting several optometrists...\",\n    \"Lucida\": \"define the timeless font foundry due to its commercial success\",\n    \"Minion\": \"primarily created for traditional texts but yet also adapts well to the current times\",\n    \"Perpetua\": \"another gentle serif font where readability is paramount\",\n    \"Sabon\": \"carefully crafted letters that helped us achieve a good reading pace and created a pleasant reading experience\",\n    \"Schneidler\": \"full of smooth edges, uniform shapes, and just the right dose of attitude\",\n    \"Times New Roman\": \"Commissioned by the Times in 1931, this workhorse has enjoyed popularity ever since its birth.\",\n    \"Trajan\": \"a font whose beauty and clarity come across in various projects?\",\n    \"Walbaum\": \"elegant, approachable serif to bring out the playfulness in your work\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Adobe Caslon -> PART_OF -> Adobe\",\n    \"Bembo -> PART_OF -> Monotype\",\n    \"Schneidler -> AUTHORED -> F. H. Ernst Schneidler\",\n    \"Times New Roman -> SUBSIDIZED -> The Times\",\n    \"Sabon -> PART_OF -> Linotype\"\n  ],\n  \"THEMES\": {\n    \"Timeless Fonts\": \"Classic typefaces considered useful and enduring for design projects across different times.\",\n    \"Serif Fonts\": \"Fonts characterized by serifs, small decorative strokes at the end of letter strokes.\",\n    \"Sans-Serif Fonts\": \"Fonts without serifs, known for their clean and modern appearance.\",\n    \"Font Legibility\": \"The ease with which a typeface can be read, crucial for various design applications.\",\n    \"Font Versatility\": \"The ability of a font to be effectively used in diverse design contexts and applications.\"\n  }\n}\n```",
+    "input_tokens": 4346,
+    "output_tokens": 581,
+    "timestamp": "2026-01-24T01:52:14.911859"
+  },
+  {
+    "url": "http://help.clarify-it.com/s/clarify/m/clarify/l/41246-How-to-configure-Clarify-to-share-via-Dropbox?utm_source=Clarify+Launch&utm_campaign=0d8762504a-clarify_dropbox_and_windows&utm_medium=email",
+    "title": "Clarify 2",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Clarify-it.com\": \"web sharing service\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Clarify-it.com -> IS_A -> web sharing service\"\n  ],\n  \"THEMES\": {\n    \"Service Discontinuation\": \"Announcement of the end of a web service.\"\n  }\n}\n```",
+    "input_tokens": 509,
+    "output_tokens": 63,
+    "timestamp": "2026-01-24T01:52:15.333833"
+  },
+  {
+    "url": "http://www.clarify-it.com/download/mac",
+    "title": "Thanks for downloading Clarify for Mac",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Clarify\": \"Screen instruction tool for Mac\",\n    \"Mac\": \"Operating system\",\n    \"Mashable\": \"Picks Clarify as one of the top 10 Mac Apps for 2011\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Clarify -> PART_OF -> Mac\"\n  ],\n  \"THEMES\": {\n    \"Screen Instructions\": \"Creating instructions from screenshots\",\n    \"Productivity\": \"Saving time and improving efficiency\"\n  }\n}\n```",
+    "input_tokens": 758,
+    "output_tokens": 99,
+    "timestamp": "2026-01-24T01:52:15.694501"
+  }
+]

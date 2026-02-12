@@ -1,0 +1,402 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=BRO4hT_RqNs",
+    "title": "Super Crispy Fried Pork Belly Recipe by CiCi Li - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"CiCi Li\": \"Creator of the Crispy Fried Pork Belly recipe.\",\n    \"Crispy Fried Pork Belly\": \"A pork belly recipe that is crispy and not greasy due to the rendering of pork fat during frying.\",\n    \"Google LLC\": \"Company owning YouTube.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"CiCi Li -> AUTHORED -> Crispy Fried Pork Belly\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Cooking\": \"The process of preparing food, specifically a recipe for Crispy Fried Pork Belly.\",\n    \"Food\": \"The specific dish being prepared is Crispy Fried Pork Belly.\"\n  }\n}\n```",
+    "input_tokens": 568,
+    "output_tokens": 148,
+    "timestamp": "2026-01-24T01:47:05.727671"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=MOi9T1yB5FM",
+    "title": "TRIQUIÑUELA olvidar - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"TRIQUIÑUELA\": \"new electronic project\",\n    \"mIRIAM eA7_dmZ\": \"member of TRIQUIÑUELA\",\n    \"LA JORDI FLEKO\": \"member of TRIQUIÑUELA\",\n    \"CRISTINA RATAS\": \"is comming with us in the next single\",\n    \"Google LLC\": \"owner of YouTube\"\n  },\n  \"RELATIONSHIPS\": [\n    \"mIRIAM eA7_dmZ -> PART_OF -> TRIQUIÑUELA\",\n    \"LA JORDI FLEKO -> PART_OF -> TRIQUIÑUELA\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Electronic Music\": \"Music produced using electronic instruments.\",\n    \"Trip-Hop\": \"A subgenre of electronic music characterized by downtempo beats and atmospheric soundscapes.\"\n  }\n}\n```",
+    "input_tokens": 560,
+    "output_tokens": 160,
+    "timestamp": "2026-01-24T01:47:05.816556"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=0CDXJ6bMkMY#t=1257",
+    "title": "David Heinemeier Hansson at Startup School 08 - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"David Heinemeier Hansson\": \"creator of the Ruby on Rails framework and Partner at 37Signals\",\n    \"Ruby on Rails\": \"framework created by David Heinemeier Hansson\",\n    \"37Signals\": \"company where David Heinemeier Hansson is a Partner\",\n    \"Startup School 08\": \"event where David Heinemeier Hansson spoke\"\n  },\n  \"RELATIONSHIPS\": [\n    \"David Heinemeier Hansson -> CREATED -> Ruby on Rails\",\n    \"David Heinemeier Hansson -> PART_OF -> 37Signals\",\n    \"David Heinemeier Hansson -> PRESENTED_AT -> Startup School 08\"\n  ],\n  \"THEMES\": {\n    \"Startup Companies\": \"creating a profitable startup company\"\n  }\n}\n```",
+    "input_tokens": 564,
+    "output_tokens": 161,
+    "timestamp": "2026-01-24T01:47:06.031312"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=V-vFtiDYiIw",
+    "title": "Converting devices to USB Type-C - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"USB Type-C\": \"great!\",\n    \"YouTube\": \"How YouTube works\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Google LLC -> MANAGES -> YouTube\"\n  ],\n  \"THEMES\": {}\n}\n```",
+    "input_tokens": 564,
+    "output_tokens": 55,
+    "timestamp": "2026-01-24T01:47:06.113151"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=-BWzt5fXCZI",
+    "title": "- YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"Enjoy the videos and music that you love, upload original content...\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {}\n}\n```",
+    "input_tokens": 548,
+    "output_tokens": 50,
+    "timestamp": "2026-01-24T01:47:06.196315"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=q8RdsRYxgN8",
+    "title": "The War to Live in London: Regeneration Game (Part 3/3) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"London\": \"a war is going on for the right to live in London.\",\n    \"Gentrification\": \"Rapid gentrification – praised as regeneration by local council.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Gentrification -> PART_OF -> London\"\n  ],\n  \"THEMES\": {\n    \"Urban Regeneration\": \"The process of redeveloping and improving urban areas.\",\n    \"Gentrification\": \"A process where wealthier people move into a poorer urban area, leading to changes in its character and demographics.\"\n  }\n}\n```",
+    "input_tokens": 572,
+    "output_tokens": 127,
+    "timestamp": "2026-01-24T01:47:06.394084"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=vAV5WsRQpy4",
+    "title": "Makera Carvera Air In-Depth Review: Testing with wood, aluminum, brass, steel, sound &amp; accuracy test - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Makera Carvera Air\": \"CNC machine tested with various materials.\",\n    \"YouTube\": \"Video platform hosting the review.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Makera Carvera Air -> USES_TOOL -> Wood\",\n    \"Makera Carvera Air -> USES_TOOL -> Aluminum\",\n    \"Makera Carvera Air -> USES_TOOL -> Brass\",\n    \"Makera Carvera Air -> USES_TOOL -> Steel\"\n  ],\n  \"THEMES\": {\n    \"CNC Machining\": \"Automated manufacturing process using computer-controlled machines.\",\n    \"Material Testing\": \"Evaluating the performance of a machine with different materials.\"\n  }\n}\n```",
+    "input_tokens": 582,
+    "output_tokens": 146,
+    "timestamp": "2026-01-24T01:47:06.408751"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=v7VTJhkJUUY",
+    "title": "What is Social Engineering in Cyber Security? Explained - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Social Engineering\": \"cyber security...\",\n    \"YouTube\": \"Contact us Creator Advertise Developers...\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Social Engineering -> PART_OF -> Cyber Security\",\n    \"YouTube -> AUTHORED -> Social Engineering\",\n    \"YouTube -> MANAGES -> Developers\",\n    \"YouTube -> MANAGES -> Creator\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Cyber Security\": \"Protecting computer systems and networks from information disclosure, theft of or damage to their hardware, software, or electronic data, as well as from the disruption or misdirection of the services they provide.\",\n    \"Social Engineering Attacks\": \"Psychological manipulation of people into performing actions or divulging confidential information.\"\n  }\n}\n```",
+    "input_tokens": 569,
+    "output_tokens": 206,
+    "timestamp": "2026-01-24T01:47:06.880115"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=kN1Czs0m1SU",
+    "title": "Build an Electron App in Under 60 Minutes - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Electron.js\": \"allows us to build desktop apps using only JavaScript\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Electron.js -> USES_TOOL -> JavaScript\"\n  ],\n  \"THEMES\": {\n    \"Desktop Application Development\": \"Building applications for desktop environments.\",\n    \"JavaScript Development\": \"Using JavaScript to develop software applications.\"\n  }\n}\n```",
+    "input_tokens": 566,
+    "output_tokens": 104,
+    "timestamp": "2026-01-24T01:47:07.027407"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=j14jwhwMWYs",
+    "title": "How To: Install Kazam Screencaster In Ubuntu 11.04 (Desktop Recorder) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Kazam Screencaster\": \"screen recorder\",\n    \"Ubuntu 11.04\": \"Operating System\",\n    \"YouTube\": \"video platform\",\n    \"Google LLC\": \"company\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Kazam Screencaster -> PART_OF -> Ubuntu 11.04\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Desktop Recording\": \"capturing screen activity for tutorials or demonstrations\",\n    \"Software Installation\": \"process of setting up a program on an operating system\"\n  }\n}\n```",
+    "input_tokens": 574,
+    "output_tokens": 123,
+    "timestamp": "2026-01-24T01:47:07.569633"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=VQqRHNR6lOw",
+    "title": "Do You Actually Understand What &#39;Socialism&#39; Is? - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Richard Wolff\": \"Economist, Professor Emeritus at the University of Massachusetts\",\n    \"University of Massachusetts\": \"Wolff is Professor Emeritus\",\n    \"Bernie Sanders\": \"Sanders' position is discussed\",\n    \"Socialism\": \"Reality of socialism is discussed\",\n    \"David\": \"Interviewer of Richard Wolff\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Richard Wolff -> RESEARCHES -> Socialism\",\n    \"Richard Wolff -> AUTHORED -> Discussion\",\n    \"Richard Wolff -> WORKS_AT -> University of Massachusetts\"\n  ],\n  \"THEMES\": {\n    \"Political Economy\": \"Discussion on socialism and its relevance in contemporary political discourse\",\n    \"Academic Expertise\": \"Role of academic economists like Richard Wolff in shaping public understanding of socialism\"\n  }\n}\n```",
+    "input_tokens": 569,
+    "output_tokens": 194,
+    "timestamp": "2026-01-24T01:47:07.647079"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=lelmXaSibrc&feature=player_embedded",
+    "title": "No Digital Facelifts: Thinking the Unthinkable About Open Educational Experiences - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Gardner Campbell\": \"Baylor University\",\n    \"Jim Groom\": \"University of Mary Washington\",\n    \"YouTube\": \"Digital Facelifts\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Gardner Campbell -> PART_OF -> Baylor University\",\n    \"Jim Groom -> PART_OF -> University of Mary Washington\"\n  ],\n  \"THEMES\": {\n    \"Open Educational Experiences\": \"Thinking the Unthinkable About Open Educational Experiences\"\n  }\n}\n```",
+    "input_tokens": 555,
+    "output_tokens": 107,
+    "timestamp": "2026-01-24T01:47:07.763546"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=qY_NoCWW8gU",
+    "title": "Chances Are, Labour Will Never Be In Power Again | Jolyon Maugham QC - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Jolyon Maugham QC\": \"\\\"Keir Starmer doesn't have the ability to make people feel anything\\\"\",\n    \"Keir Starmer\": \"Leader discussed in the context of Labour's potential future\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Jolyon Maugham QC -> CRITICIZES -> Keir Starmer\"\n  ],\n  \"THEMES\": {\n    \"UK Politics\": \"Discussion of the Labour Party's potential to regain power in the UK and critiques of its leadership.\",\n    \"Political Analysis\": \"Expert analysis and commentary on political figures and parties.\"\n  }\n}\n```",
+    "input_tokens": 576,
+    "output_tokens": 134,
+    "timestamp": "2026-01-24T01:47:08.209151"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=H5YPIu4DeTs",
+    "title": "Drifta - DSO tailgate kitchen - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Drifta\": \"Manufacturer of camping trailer kitchens\",\n    \"DSO tailgate kitchen\": \"Drifta's swing out camping trailer kitchen\",\n    \"Luke\": \"Drifta employee\"\n  },\n  \"RELATIONSHIPS\": [\n    \"DSO tailgate kitchen -> PART_OF -> Drifta\",\n    \"Luke -> REPRESENTS -> Drifta\"\n  ],\n  \"THEMES\": {\n    \"Camping\": \"Outdoor activity involving temporary residence in nature.\",\n    \"Trailer Kitchens\": \"Compact and portable kitchen setups designed for use with camping trailers.\"\n  }\n}\n```",
+    "input_tokens": 563,
+    "output_tokens": 127,
+    "timestamp": "2026-01-24T01:47:09.066334"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=XPeeCyJReZw",
+    "title": "Why mRNA Vaccines Were Insanely Difficult to Make (it took 50 years!) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"mRNA vaccines\": \"FDA approved two mRNA vaccines for COVID-19\",\n    \"COVID-19\": \"FDA approved two mRNA vaccines for COVID-19\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {\n    \"Vaccine Development\": \"Challenges and history of developing effective vaccines, particularly mRNA vaccines.\",\n    \"mRNA Technology\": \"The science and application of messenger RNA in vaccine development.\"\n  }\n}\n```",
+    "input_tokens": 573,
+    "output_tokens": 105,
+    "timestamp": "2026-01-24T01:47:09.125747"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=traOvK4lJ_M",
+    "title": "Figma for Edu: Figma Design 101 - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Figma\": \"Basics of working with Figma...\",\n    \"YouTube\": \"Platform for the Figma Design 101 workshop.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Figma -> PART_OF -> Figma Design 101\",\n    \"Figma Design 101 -> PART_OF -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Design Software\": \"Focuses on teaching the fundamentals of Figma.\",\n    \"Online Workshop\": \"A Figma for Edu basics workshop presented on YouTube.\"\n  }\n}\n```",
+    "input_tokens": 563,
+    "output_tokens": 108,
+    "timestamp": "2026-01-24T01:47:09.156421"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=8Pf-4-kMcQ0&feature=player_embedded",
+    "title": "San Francisco Agile User Group presents &quot;Retrospectives&quot; by Chris Sims and Steve Bockman - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"San Francisco Agile User Group\": \"Organization hosting an event.\",\n    \"Chris Sims\": \"Presenter on 'Retrospectives'.\",\n    \"Steve Bockman\": \"Presenter on 'Retrospectives'.\",\n    \"Retrospectives\": \"Topic of presentation by Chris Sims and Steve Bockman.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Chris Sims -> AUTHORED -> Retrospectives\",\n    \"Steve Bockman -> AUTHORED -> Retrospectives\",\n    \"San Francisco Agile User Group -> HOSTED -> Retrospectives\"\n  ],\n  \"THEMES\": {\n    \"Agile Development\": \"A software development methodology focused on iterative development and collaboration.\",\n    \"Software Development\": \"The process of creating and maintaining software applications.\"\n  }\n}\n```",
+    "input_tokens": 583,
+    "output_tokens": 178,
+    "timestamp": "2026-01-24T01:47:09.162327"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=hIXhnWUmMvw",
+    "title": "Shoshana Zuboff on surveillance capitalism | VPRO Documentary - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Shoshana Zuboff\": \"Harvard professor who wrote 'The Age of Surveillance Capitalism'\",\n    \"The Age of Surveillance Capitalism\": \"Book by Shoshana Zuboff about the new economic order\",\n    \"Google LLC\": \"Company mentioned in the YouTube copyright notice\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Shoshana Zuboff -> AUTHORED -> The Age of Surveillance Capitalism\"\n  ],\n  \"THEMES\": {\n    \"Surveillance Capitalism\": \"New economic order described in Zuboff's book, involving alarming data practices.\"\n  }\n}\n```",
+    "input_tokens": 573,
+    "output_tokens": 132,
+    "timestamp": "2026-01-24T01:47:11.095138"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=gReF5xOBrzI",
+    "title": "For mRNA Vaccines, COVID Was Just the Beginning - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"mRNA Vaccines\": \"For mRNA Vaccines, COVID Was Just the Beginning...\",\n    \"COVID\": \"For mRNA Vaccines, COVID Was Just the Beginning...\",\n    \"SciShow\": \"Visit https://brilliant.org/scishow/ to get started learning STEM for free.\",\n    \"YouTube\": \"For mRNA Vaccines, COVID Was Just the Beginning - YouTube\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [\n    \"mRNA Vaccines -> PART_OF -> YouTube\",\n    \"COVID -> PART_OF -> mRNA Vaccines\",\n    \"SciShow -> PART_OF -> YouTube\",\n    \"Google LLC -> PART_OF -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Vaccines\": \"Discussion of mRNA vaccine technology.\",\n    \"STEM Education\": \"Promotion of STEM learning through Brilliant.org and SciShow.\"\n  }\n}\n```",
+    "input_tokens": 567,
+    "output_tokens": 184,
+    "timestamp": "2026-01-24T01:47:11.126849"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=IEfJdtdtEoc",
+    "title": "REVEALED: Trump &amp; Elon Musk&#39;s BRUTAL Secret - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Donald Trump\": \"Former US President\",\n    \"Elon Musk\": \"Entrepreneur\",\n    \"YouTube\": \"Video sharing platform\",\n    \"DoubleDownNews\": \"News organization\"\n  },\n  \"RELATIONSHIPS\": [\n    \"DoubleDownNews -> USES_TOOL -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"News\": \"Dissemination of current events and information.\",\n    \"Journalism\": \"The activity of gathering, assessing, creating, and presenting news and information.\",\n    \"Politics\": \"Activities associated with the governance of a country or area\"\n  }\n}\n```",
+    "input_tokens": 568,
+    "output_tokens": 134,
+    "timestamp": "2026-01-24T01:47:11.264305"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_LxkSar_f88&feature=share",
+    "title": "School Bus Converted into Full Time Tiny House - Amazing custom RV! - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"School Bus\": \"Converted into a tiny house/motorhome\",\n    \"Jade\": \"Builder of the school bus tiny house\",\n    \"British Columbia\": \"Location where the builder Jade was met\",\n    \"Google LLC\": \"Copyright holder\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Jade -> CONSTRUCTED_WITH -> School Bus\"\n  ],\n  \"THEMES\": {\n    \"Tiny House Movement\": \"A social and architectural movement that advocates for living in small homes.\"\n  }\n}\n```",
+    "input_tokens": 572,
+    "output_tokens": 112,
+    "timestamp": "2026-01-24T01:47:11.973281"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=d4g3cdgoU78&feature=related",
+    "title": "How To Build a Multitouch Table - Part 1 - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Infrared light\": \"light source to light up fingers/objects...\",\n    \"Camera\": \"to track the blobs\",\n    \"Multitouch Table\": \"building a multitouch setup...\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Camera -> USES_TOOL -> Multitouch Table\",\n    \"Infrared light -> USES_TOOL -> Multitouch Table\"\n  ],\n  \"THEMES\": {\n    \"Multitouch Technology\": \"Using infrared light and a camera to create a multi-touch interactive surface.\"\n  }\n}\n```",
+    "input_tokens": 566,
+    "output_tokens": 114,
+    "timestamp": "2026-01-24T01:47:12.061960"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=IBgVVJMBCgY",
+    "title": "Licensing a House - Part 1 (You Want the Truth?!) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"Platform hosting the video.\",\n    \"Google LLC\": \"Owner of YouTube.\",\n    \"Portugal\": \"Country where the licensing process takes place.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Licensing a House\": \"Legal process of licensing a new construction, specifically in Portugal.\",\n    \"New Construction\": \"The type of building that requires licensing.\"\n  }\n}\n```",
+    "input_tokens": 568,
+    "output_tokens": 112,
+    "timestamp": "2026-01-24T01:47:12.063453"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=HOVVoKN5sms&t=331s",
+    "title": "Silent Pump for Diesel Heaters - test / review - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Silent Pump\": \"Nearly inaudible in operation.\",\n    \"Diesel Heaters\": \"For which the silent pump is used.\",\n    \"James Browning Smith\": \"Contact to purchase the silent pump - jamesbrowningsmith@yahoo.co.uk\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Silent Pump -> PART_OF -> Diesel Heaters\"\n  ],\n  \"THEMES\": {\n    \"Product Review\": \"A review of a silent pump for diesel heaters.\",\n    \"Contact Information\": \"Providing contact information for purchasing the reviewed product.\"\n  }\n}\n```",
+    "input_tokens": 565,
+    "output_tokens": 127,
+    "timestamp": "2026-01-24T01:47:12.116309"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=6s1n3eTl-0g&feature=channel",
+    "title": "Intel Core i5-655K &amp; Core i7-875K Overclocking Guide (NCIX Tech Tips #70) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Intel Core i5-655K\": \"New K Series Unlocked Processor from Intel...\",\n    \"Intel Core i7-875K\": \"New K Series Unlocked Processor from Intel...\",\n    \"Linus\": \"Host of NCIX Tech Tips demonstrating overclocking...\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Intel Core i5-655K -> PART_OF -> Intel\",\n    \"Intel Core i7-875K -> PART_OF -> Intel\"\n  ],\n  \"THEMES\": {\n    \"Overclocking\": \"Technique to increase processor clock speed beyond manufacturer's specification.\",\n    \"Processors\": \"Integrated circuit designed to execute instructions.\"\n  }\n}\n```",
+    "input_tokens": 575,
+    "output_tokens": 142,
+    "timestamp": "2026-01-24T01:47:12.540405"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=mWHdxN86n0Q",
+    "title": "Ruby on Rails +  Cygwin + Windows Vista - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Ruby on Rails\": \"RoR installation...\",\n    \"Cygwin\": \"\\\"Linux-like\\\" environment...\",\n    \"Windows Vista\": \"Operating System...\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Ruby on Rails -> USES_TOOL -> Cygwin\",\n    \"Ruby on Rails -> PART_OF -> Windows Vista\"\n  ],\n  \"THEMES\": {\n    \"Software Installation\": \"Demonstration of installing software packages\",\n    \"Cross-Platform Development\": \"Using Cygwin to facilitate RoR development on Windows.\"\n  }\n}\n```",
+    "input_tokens": 568,
+    "output_tokens": 119,
+    "timestamp": "2026-01-24T01:47:12.748224"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=qoPwPJhESA8&t=66s",
+    "title": "Eptaora - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Eptaora\": \"7 segment clock with a twist\",\n    \"Arduino\": \"#arduino\",\n    \"Hackaday\": \"details at:https://hackaday.io/p...\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Eptaora -> USES_TOOL -> Arduino\",\n    \"Eptaora -> PART_OF -> Hackaday\",\n    \"YouTube -> AUTHORED -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"DIY Clock\": \"A clock that is built by oneself.\",\n    \"Kinetic Art\": \"Art that contains moving parts.\"\n  }\n}\n```",
+    "input_tokens": 557,
+    "output_tokens": 118,
+    "timestamp": "2026-01-24T01:47:13.034625"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=zwbs4ej0gpc",
+    "title": "The Web, one huge database ... - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Web\": \"one huge database\",\n    \"Web developers\": \"Attempting to reach out to Web developers\",\n    \"YouTube\": \"How YouTube works\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {\n    \"Web Development\": \"Understanding the Web as a database for developers.\"\n  }\n}\n```",
+    "input_tokens": 563,
+    "output_tokens": 73,
+    "timestamp": "2026-01-24T01:47:13.115438"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2NLRoeq-0k0",
+    "title": "Makita Guide Rail Tips: Trimming Splinter-guard &amp; Bonus Tip - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Makita Guide Rail\": \"Guide rail system.\",\n    \"YouTube\": \"Video platform.\",\n    \"Google LLC\": \"Company mentioned in copyright.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Google LLC -> MANAGES -> YouTube\"\n  ],\n  \"THEMES\": {}\n}\n```",
+    "input_tokens": 572,
+    "output_tokens": 63,
+    "timestamp": "2026-01-24T01:47:13.116825"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=qoPwPJhESA8",
+    "title": "Eptaora - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Eptaora\": \"7 segment clock with a twist\",\n    \"YouTube\": \"A video sharing platform\",\n    \"Arduino\": \"Microcontroller used in the clock\",\n    \"Google LLC\": \"Copyright holder\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Eptaora -> USES_TOOL -> Arduino\"\n  ],\n  \"THEMES\": {\n    \"DIY Clock\": \"Construction of a clock as a do-it-yourself project.\",\n    \"Robotics\": \"Relating to robots, possibly referring to a robotic arm in the clock.\",\n    \"Kinetic Art\": \"Art that contains moving parts or depends on motion for its effect.\"\n  }\n}\n```",
+    "input_tokens": 557,
+    "output_tokens": 138,
+    "timestamp": "2026-01-24T01:47:13.240458"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=kI4YIYInou0&feature=player_embedded",
+    "title": "Facebook Edgerank Algorithm Explained - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Facebook\": \"Social media platform\",\n    \"Edgerank Algorithm\": \"Facebook's algorithm for determining posts to show in a user's News Feed\",\n    \"Google LLC\": \"Company mentioned in the footer\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Edgerank Algorithm -> PART_OF -> Facebook\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Social Media Algorithms\": \"Algorithms used by social media platforms to curate content for users.\"\n  }\n}\n```",
+    "input_tokens": 566,
+    "output_tokens": 117,
+    "timestamp": "2026-01-24T01:47:13.439697"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=1A4pYu7oCNM",
+    "title": "Mercedes SLK R170 front upper control arm and lower balljoints..replacement - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Mercedes SLK R170\": \"Chassis mentioned in the context of control arm and ball joint replacement.\",\n    \"YouTube\": \"Platform hosting the video.\",\n    \"Google LLC\": \"Copyright holder.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Mercedes SLK R170 -> PART_OF -> W202\",\n    \"Mercedes SLK R170 -> PART_OF -> W208\",\n    \"Mercedes SLK R170 -> PART_OF -> W210\"\n  ],\n  \"THEMES\": {\n    \"Automotive Repair\": \"The video demonstrates the replacement of upper control arms and lower ball joints.\"\n  }\n}\n```",
+    "input_tokens": 574,
+    "output_tokens": 128,
+    "timestamp": "2026-01-24T01:47:13.476079"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=tjHOLtouElA",
+    "title": "Start Using CSS Grid Layouts Today – Rachel Andrew | Render 2017 - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Rachel Andrew\": \"Presenter of CSS Grid Layout discussion.\",\n    \"CSS Grid Layout\": \"A CSS module offering a grid-based layout system.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Rachel Andrew -> AUTHORED -> CSS Grid Layout\"\n  ],\n  \"THEMES\": {\n    \"CSS Grid Layout\": \"A two-dimensional layout system for CSS.\"\n  }\n}\n```",
+    "input_tokens": 572,
+    "output_tokens": 85,
+    "timestamp": "2026-01-24T01:47:13.741205"
+  },
+  {
+    "url": "https://www.youtube.com/watch?time_continue=1&v=-W77154J0-w",
+    "title": "Danny Dyer calls David Cameron &#39;a twat&#39; over Brexit - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Danny Dyer\": \"calls David Cameron 'a twat'\",\n    \"David Cameron\": \"former prime minister\",\n    \"Brexit\": \"Dyer's topic of discussion\",\n    \"ITV\": \"Good Evening Britain's broadcaster\",\n    \"Good Evening Britain\": \"ITV's show where the discussion happened\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Danny Dyer -> CRITICIZES -> David Cameron\",\n    \"David Cameron -> RESULTED_IN -> Brexit\",\n    \"Danny Dyer -> APPEARED_ON -> Good Evening Britain\",\n    \"Good Evening Britain -> PART_OF -> ITV\"\n  ],\n  \"THEMES\": {\n    \"Political Commentary\": \"Public figures offering opinions on political matters.\",\n    \"Television Interview\": \"Discussion between interviewers and interviewees on a television program.\"\n  }\n}\n```",
+    "input_tokens": 574,
+    "output_tokens": 182,
+    "timestamp": "2026-01-24T01:47:13.745791"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=N8C9tw2ompo",
+    "title": "Drifta - camper kitchen setup, and new DOT factory - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Drifta\": \"camper kitchen setup, and new DOT factory\",\n    \"Drifta Offroad Tourer (DOT)\": \"camper\",\n    \"Luke\": \"the drifta\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Luke -> MANAGES -> Drifta\",\n    \"Drifta -> PART_OF -> Drifta Offroad Tourer (DOT)\"\n  ],\n  \"THEMES\": {\n    \"Camping\": \"Activities involving overnight stays away from home in a shelter, such as a tent or recreational vehicle.\",\n    \"Off-Road Touring\": \"Traveling over unpaved surfaces or trails.\"\n  }\n}\n```",
+    "input_tokens": 568,
+    "output_tokens": 123,
+    "timestamp": "2026-01-24T01:47:13.965418"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=nOEw9iiopwI&feature=player_embedded#!",
+    "title": "Google Chrome Developer Tools: 12 Tricks to Develop Quicker - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Paul Irish\": \"Chrome developer advocate\",\n    \"Google Chrome Developer Tools\": \"Tools for development\",\n    \"Google LLC\": \"Creator\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Paul Irish -> ADVOCATES -> Google Chrome Developer Tools\",\n    \"Google -> FOUNDED -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Web Development\": \"Using tools for debugging and optimization of web applications.\",\n    \"Developer Tools\": \"Software used by programmers to create, debug, maintain, or otherwise support other programs and applications.\"\n  }\n}\n```",
+    "input_tokens": 571,
+    "output_tokens": 136,
+    "timestamp": "2026-01-24T01:47:14.613810"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=sajo00L4xyg",
+    "title": "June Reveals The Secret Behind Homemade Chili Oil | Delish - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"June\": \"Expert demonstrating chili oil making.\",\n    \"Chili oil\": \"Homemade condiment.\",\n    \"Chili crisp\": \"Condiment trending with variations.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"June -> AUTHORED -> Chili oil\"\n  ],\n  \"THEMES\": {\n    \"Condiments\": \"Spices and flavors used as additions to food.\",\n    \"Cooking\": \"The process of preparing food by applying heat.\"\n  }\n}\n```",
+    "input_tokens": 570,
+    "output_tokens": 100,
+    "timestamp": "2026-01-24T01:47:14.628644"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=5w25oJ67C1I",
+    "title": "I Maybe Found a Unicorn Sharpening Stone - Sharpal Diamond Sharpening Stone Review - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Sharpal Diamond Sharpening Stone\": \"perfect diamond stone for beginners...\",\n    \"YouTube\": \"YouTube works Test new features © 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Sharpal Diamond Sharpening Stone -> PART_OF -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Sharpening Stones\": \"Tools used for sharpening knives and other blades.\",\n    \"Product Review\": \"An evaluation of a product, often including its features, pros, and cons.\"\n  }\n}\n```",
+    "input_tokens": 576,
+    "output_tokens": 117,
+    "timestamp": "2026-01-24T01:47:15.114429"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2Qef1m1N9r0",
+    "title": "Make Your Mercedes Ride, Handle &amp; Feel Brand New For Super Cheap. Game Changing Miracle Tool! - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Mercedes\": \"Make your Mercedes or any other car feel brand new again...\",\n    \"YouTube\": \"How YouTube works\",\n    \"Google LLC\": \"© 2026 Google LLC\",\n    \"Suspension bushings\": \"worn out suspension bushings\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Control arm bushings -> PART_OF -> Suspension bushings\",\n    \"Thrust arm bushings -> PART_OF -> Suspension bushings\"\n  ],\n  \"THEMES\": {\n    \"Automotive Repair\": \"Replacing worn suspension bushings to improve a car's ride and handling.\",\n    \"Do-It-Yourself (DIY)\": \"Implied theme of performing the repair oneself.\",\n    \"Automotive Suspension\": \"Focus on the suspension system of vehicles, particularly bushings.\"\n  }\n}\n```",
+    "input_tokens": 580,
+    "output_tokens": 174,
+    "timestamp": "2026-01-24T01:47:16.843207"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=eA5BM7CE5-8",
+    "title": "- YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {}\n}\n```",
+    "input_tokens": 548,
+    "output_tokens": 66,
+    "timestamp": "2026-01-24T01:47:17.477165"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=bNJn0q3po6Q",
+    "title": "How to make Lao Gan Ma Chili Crisp AT HOME | My Homemade CHILI CRISP Oil Recipe! | Marion&#39;s Kitchen - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Lao Gan Ma Chili Crisp\": \"homemade chili crisp...\",\n    \"Marion Grasby\": \"Marion Grasby's homemade chilli crisp oil recipe...\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Marion Grasby -> AUTHORED -> Lao Gan Ma Chili Crisp\"\n  ],\n  \"THEMES\": {\n    \"Cooking\": \"Preparation of food and recipes.\"\n  }\n}\n```",
+    "input_tokens": 583,
+    "output_tokens": 81,
+    "timestamp": "2026-01-24T01:47:17.565657"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=qiADDG6MeCc",
+    "title": "- YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {}\n}\n```",
+    "input_tokens": 548,
+    "output_tokens": 66,
+    "timestamp": "2026-01-24T01:47:17.578661"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=QxvbYraUDeM",
+    "title": "Solar Pv on a Slate Roof - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Solar PV System\": \"32 panel solar pv system\",\n    \"Slate Roof\": \"roof type for solar PV installation\",\n    \"Roof Flashing Kit\": \"genius roof flashing kit used in the installation\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Solar PV System -> INSTALLED_ON -> Slate Roof\",\n    \"Solar PV System -> CONSTRUCTED_WITH -> Roof Flashing Kit\"\n  ],\n  \"THEMES\": {\n    \"Solar Energy\": \"Harnessing sunlight for electricity generation using photovoltaic technology.\"\n  }\n}\n```",
+    "input_tokens": 546,
+    "output_tokens": 121,
+    "timestamp": "2026-01-24T01:47:17.692277"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=gcdX6pZc1mo",
+    "title": "First steps with LinuxCNC - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"LinuxCNC\": \"An introduction to LinuxCNC\",\n    \"Stepper Motor\": \"drive a stepper motor\",\n    \"Parallel Port\": \"using a parallel port\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Stepper Motor -> DRIVES -> Parallel Port\"\n  ],\n  \"THEMES\": {\n    \"CNC\": \"Computer Numerical Control, controlling machines with software.\",\n    \"Hardware Selection\": \"Selecting appropriate hardware components for CNC systems.\",\n    \"Software Installation\": \"Installing the LinuxCNC software.\"\n  }\n}\n```",
+    "input_tokens": 563,
+    "output_tokens": 125,
+    "timestamp": "2026-01-24T01:47:17.712579"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=f_A9t5RFxMY&feature=player_embedded#at=64",
+    "title": "Event Eye - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Event Eye\": \"brings together all the conversations, chat, tweets, blog posts & 'buzz' about an event.\",\n    \"YouTube\": \"Platform where Event Eye is present\",\n    \"Google LLC\": \"Organization associated with YouTube\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Event Eye -> PART_OF -> YouTube\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Event Aggregation\": \"Collecting conversations, chat, tweets, and blog posts related to an event.\",\n    \"Social Media Analysis\": \"Browsing or searching for event information based on user interests.\"\n  }\n}\n```",
+    "input_tokens": 561,
+    "output_tokens": 146,
+    "timestamp": "2026-01-24T01:47:17.824322"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_pvZFrOYNyY",
+    "title": "Driving The Best New Work Truck That Toyota Won’t Sell You - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Jonny Smith\": \"reviews the Land Cruiser\",\n    \"Toyota\": \"a manufacturer that doesn't sell a specific work truck\",\n    \"Land Cruiser 70 Series\": \"facelifted invincible old school model\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Jonny Smith -> DRIVES -> Land Cruiser 70 Series\"\n  ],\n  \"THEMES\": {\n    \"Vehicle Review\": \"assessment of a car model, specifically Land Cruiser 70 Series\",\n    \"Work Truck\": \"utility vehicles used for labor and industrial tasks\"\n  }\n}\n```",
+    "input_tokens": 570,
+    "output_tokens": 122,
+    "timestamp": "2026-01-24T01:47:17.914022"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=GFdEO2VYENs&feature=relmfu",
+    "title": "Boost Your Wireless Using An Old Router - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"Press Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC\",\n    \"Google LLC\": \"Press Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC\",\n    \"Ubuntu Live CD\": \"http://www.ubu...\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {\n    \"Wireless Repeater\": \"Using an old router as a wireless repeater to boost signal\",\n    \"Router Configuration\": \"Configuring an old router for a new purpose\"\n  }\n}\n```",
+    "input_tokens": 565,
+    "output_tokens": 150,
+    "timestamp": "2026-01-24T01:47:18.063894"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=yqedu_lxcv4",
+    "title": "Kazam Review - Linux Free Screen Recorder - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Kazam\": \"Linux Free Screen Recorder\",\n    \"Linux\": \"Operating system\",\n    \"YouTube\": \"Video sharing platform\",\n    \"Google LLC\": \"Company owning YouTube\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Kazam -> PART_OF -> Linux\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Screen Recording\": \"The process of capturing video output from a computer screen.\",\n    \"Software\": \"Programs used to operate computers and related devices.\"\n  }\n}\n```",
+    "input_tokens": 566,
+    "output_tokens": 119,
+    "timestamp": "2026-01-24T01:47:18.528474"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=GhABWQC3YDs",
+    "title": "DNA and RNA - Overview of DNA and RNA - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"DNA\": \"Deoxyribonucleic acid, a molecule that carries the genetic instructions used in the growth, development, functioning and reproduction of all known living organisms and many viruses.\",\n    \"RNA\": \"Ribonucleic acid, a polymeric molecule essential in various biological roles in coding, decoding, regulation and expression of genes.\",\n    \"YouTube\": \"A video-sharing platform.\",\n    \"Google LLC\": \"American multinational technology company focusing on search engine technology, online advertising, cloud computing, computer software, quantum computing, e-commerce, artificial intelligence, and consumer electronics.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"DNA -> PART_OF -> Living Organisms\",\n    \"DNA -> PART_OF -> Viruses\",\n    \"Google LLC -> MANAGES -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Genetics\": \"The study of genes, heredity, and variation in living organisms.\",\n    \"Molecular Biology\": \"The branch of biology that concerns the molecular basis of biological activity between biomolecules in the various systems of a cell, including the interactions between DNA, RNA and proteins and their biosynthesis, as well as the regulation of these interactions.\"\n  }\n}\n```",
+    "input_tokens": 565,
+    "output_tokens": 299,
+    "timestamp": "2026-01-24T01:47:18.867366"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=sIlWi05I-mo",
+    "title": "New Age Travellers - Seven Days At Stoney Cross - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {}\n}\n```",
+    "input_tokens": 560,
+    "output_tokens": 66,
+    "timestamp": "2026-01-24T01:47:19.121451"
+  }
+]

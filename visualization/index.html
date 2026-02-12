@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Graph Explorer</title>
+    <link rel="stylesheet" href="styles.css?v=5">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+    <!-- Hierarchy Explorer Overlay -->
+    <div id="ontology-overlay" class="overlay hidden">
+        <div class="overlay-content">
+            <header class="overlay-header">
+                <h2>Ontology Explorer</h2>
+                <button id="close-ontology" class="close-btn">&times;</button>
+            </header>
+            <div class="overlay-body">
+                <p class="instruction">Choose a theme to filter the graph below:</p>
+                <div id="ontology-tree-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Knowledge Graph Explorer</h1>
+            <p class="subtitle">Interactive visualization of your bookmark taxonomy</p>
+        </header>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="search">Search nodes:</label>
+                <input type="text" id="search" placeholder="Type to filter...">
+            </div>
+            <div class="control-group">
+                <label for="group-filter">Filter by group:</label>
+                <select id="group-filter">
+                    <option value="all">All Groups</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <button id="reset-btn">Reset View</button>
+            </div>
+            <div class="control-group">
+                <button id="ontology-btn" class="primary-btn">Explore Hierarchy</button>
+            </div>
+        </div>
+
+        <div class="graph-container">
+            <svg id="graph"></svg>
+            <div id="tooltip" class="tooltip"></div>
+        </div>
+
+        <div class="side-panels">
+            <div class="hover-panel" id="hover-panel">
+                <h4>Node Under Cursor</h4>
+                <div id="hover-info">
+                    <p class="placeholder">Hover over a node</p>
+                </div>
+            </div>
+
+            <div class="info-panel" id="info-panel">
+                <h3>Node Details</h3>
+                <div id="node-info">
+                    <p class="placeholder">Click on a node to see details</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="legend" id="legend"></div>
+    </div>
+
+    <script src="graph-data-gemini-consolidated-20260124_021657.js"></script>
+    <script src="graph-edges-gemini-consolidated-20260124_021657.js"></script>
+    <script src="graph-bookmarks-gemini-consolidated-20260124_021657.js"></script>
+    <script src="ontology-tree-20260124_021709.js"></script>
+    <script src="app.js?v=5"></script>
+</body>
+
+</html>

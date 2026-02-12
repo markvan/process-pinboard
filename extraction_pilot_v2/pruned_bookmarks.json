@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://github.com/rubys/feedvalidator/blob/master/testcases/rss/may/contains_dclanguage.xml",
+    "reason": "GEMINI_SKIP_UTILITY",
+    "timestamp": "2026-01-24T01:26:16.870384"
+  },
+  {
+    "url": "https://www.google.es/maps/place/Carrer+de+Rubio,+34,+07815+Sant+Joan+de+Labritja,+Illes+Balears/@39.061162,1.4264707,1453m/data=!3m1!1e3!4m2!3m1!1s0x1299395f3c433aa1:0x5e6bca367b4206d1",
+    "reason": "BANNED_TITLE: Before you continue",
+    "timestamp": "2026-01-24T01:26:25.167330"
+  },
+  {
+    "url": "http://vimeo.com/74344759",
+    "reason": "GEMINI_SKIP_UTILITY",
+    "timestamp": "2026-01-24T01:26:25.363884"
+  },
+  {
+    "url": "https://www.longsons.co.uk/property-for-sale-station-street-swaffham-pi-long3082.htm",
+    "reason": "GEMINI_SKIP_UTILITY",
+    "timestamp": "2026-01-24T01:26:26.005153"
+  }
+]

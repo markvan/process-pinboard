@@ -1,0 +1,402 @@
+[
+  {
+    "url": "https://www.auctionhouse.co.uk/eastanglia/auction/lot/139216",
+    "title": "Property for Auction in East Anglia - The Old School, Brandon Bank, Downham Market, Norfolk PE38 0PU",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"The Old School\": \"A three-bedroom semi-detached former school in Brandon Bank, Downham Market, Norfolk.\",\n    \"Brandon Bank\": \"Location of The Old School, situated on the River Ouse.\",\n    \"River Ouse\": \"A river near Brandon Bank and The Old School.\",\n    \"Southery\": \"A village near Brandon Bank where local facilities are found.\",\n    \"Littleport\": \"A village near Brandon Bank with a main line rail link.\",\n    \"Cambridge\": \"City accessible via rail link from Littleport.\",\n    \"London Kings Cross\": \"Destination accessible via rail link from Littleport.\",\n    \"Kings Lynn and West Norfolk Borough Council\": \"The local authority.\",\n    \"Bell Park Kerridge\": \"Solicitors handling the sale of The Old School.\",\n    \"Clifford Court\": \"Location of Bell Park Kerridge.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"The Old School -> PART_OF -> Brandon Bank\",\n    \"Brandon Bank -> PART_OF -> River Ouse\",\n    \"Brandon Bank -> PART_OF -> Southery\",\n    \"Brandon Bank -> PART_OF -> Littleport\",\n    \"Littleport -> PART_OF -> Cambridge\",\n    \"Littleport -> PART_OF -> London Kings Cross\",\n    \"The Old School -> MANAGES -> Bell Park Kerridge\",\n    \"The Old School -> PART_OF -> Kings Lynn and West Norfolk Borough Council\"\n  ],\n  \"THEMES\": {\n    \"Property Auction\": \"Sale of property via auction, involving legal packs, buyer's premium, and administration charges.\",\n    \"Real Estate\": \"Focuses on the description and location of a property for sale.\",\n    \"Location\": \"Importance of location with access to rail links and proximity to other towns and villages.\"\n  }\n}\n```",
+    "input_tokens": 1011,
+    "output_tokens": 396,
+    "timestamp": "2026-01-22T23:59:53.510565"
+  },
+  {
+    "url": "http://www.auctionhouse.co.uk/london/auction/lot/85304",
+    "title": "Property for Auction in London - Ground Floor Flat, 168 Grange Road, Plaistow, London",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"168 Grange Road, Plaistow, London\": \"Address of the ground floor flat being auctioned.\",\n    \"Ground Floor Flat\": \"The type of property being auctioned.\",\n    \"Plaistow\": \"Location of the property.\",\n    \"West Ham\": \"Location of an underground station near the property.\",\n    \"Hermit Road Recreation Ground\": \"Local open space near the property.\",\n    \"Jubilee Line\": \"A London Underground line providing transport links.\",\n    \"District Line\": \"A London Underground line providing transport links.\",\n    \"Hammersmith & City Line\": \"A London Underground line providing transport links.\"\n  },\n  \"RELATIONSHIPS\": [\n    {\n      \"SUBJECT\": \"168 Grange Road, Plaistow, London\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"Plaistow\"\n    },\n    {\n      \"SUBJECT\": \"Ground Floor Flat\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"168 Grange Road, Plaistow, London\"\n    },\n     {\n      \"SUBJECT\": \"Jubilee Line\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"West Ham\"\n    },\n    {\n      \"SUBJECT\": \"District Line\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"West Ham\"\n    },\n    {\n      \"SUBJECT\": \"Hammersmith & City Line\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"West Ham\"\n    }\n  ],\n  \"THEMES\": {\n    \"Property Auction\": \"The central theme of the article, focusing on the sale of a property through auction.\",\n    \"Real Estate\": \"The theme related to the ground floor flat for sale.\",\n    \"Leasehold\": \"The property tenure type.\"\n  }\n}\n```",
+    "input_tokens": 1014,
+    "output_tokens": 372,
+    "timestamp": "2026-01-22T23:59:53.766357"
+  },
+  {
+    "url": "https://www.auctionhouse.co.uk/eastanglia/auction/lot/123399",
+    "title": "Property for Auction in East Anglia - Riverside plot 16, Harmer lane, Norwich, Norfolk NR4 7RX",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"River Yare\": \"River with direct access from the riverside plot.\",\n    \"University of East Anglia\": \"Educational institution located near the property plot.\",\n    \"Norfolk and Norwich Hospital\": \"Hospital located near the property plot.\",\n    \"South Norfolk Council\": \"Local authority relevant to the property.\",\n    \"Ward Gethin Archer\": \"Solicitors handling the property sale.\",\n    \"Tracy Guest\": \"Contact person at Ward Gethin Archer.\",\n    \"Harmer Lane\": \"Location of the riverside plot.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Riverside amenity plot -> HAS_LOCATION -> Harmer Lane\",\n    \"Riverside amenity plot -> HAS_ACCESS_TO -> River Yare\",\n    \"Riverside amenity plot -> LOCATED_NEAR -> University of East Anglia\",\n    \"Riverside amenity plot -> LOCATED_NEAR -> Norfolk and Norwich Hospital\",\n    \"South Norfolk Council -> HAS_JURISDICTION_OVER -> Riverside amenity plot\",\n    \"Ward Gethin Archer -> REPRESENTS -> Riverside amenity plot\"\n  ],\n  \"THEMES\": {\n    \"Property Auction\": \"The central theme of the article is the auction of a riverside property plot.\",\n    \"Real Estate\": \"The article relates to real estate due to the description of land and its location.\",\n    \"Legal Conditions\": \"Important Notice to Prospective Buyers implies the existence of legal fees and conditions.\"\n  }\n}\n```",
+    "input_tokens": 947,
+    "output_tokens": 332,
+    "timestamp": "2026-01-22T23:59:54.370731"
+  },
+  {
+    "url": "http://www.auctionhouse.co.uk/eastanglia/auction/lot/85540",
+    "title": "Property for Auction in East Anglia - Workshop and land Adj Regency Court Lower Clarence Road, Norwich, Norfolk",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"East Anglia\": \"Region where the property auction is taking place.\",\n    \"Norwich\": \"City in Norfolk, UK, where the property is located.\",\n    \"Norfolk\": \"County in East Anglia, UK, where the property is located.\",\n    \"Norwich Railway Station\": \"Landmark near the auctioned property.\",\n    \"Ailwyn Hall\": \"Building adjacent to the auctioned property, with residential development permission.\",\n    \"Norwich City Council\": \"Local authority responsible for the area.\",\n    \"Keoghs\": \"Solicitors handling the legal aspects of the property sale.\",\n    \"Tom Bridge\": \"Contact person at Keoghs solicitors.\",\n    \"Regency Court Lower Clarence Road\": \"Address for the Auction property.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Workshop\" -> \"PART_OF\" -> \"Regency Court Lower Clarence Road\",\n    \"Workshop\" -> \"LOCATED_NEAR\" -> \"Norwich Railway Station\",\n    \"Property\" -> \"LOCATED_IN\" -> \"East Anglia\",\n    \"Property\" -> \"LOCATED_IN\" -> \"Norfolk\",\n    \"Property\" -> \"LOCATED_IN\" -> \"Norwich\",\n    \"Ailwyn Hall\" -> \"LOCATED_NEAR\" -> \"Workshop\",\n    \"Norwich City Council\" -> \"RESPONSIBLE_FOR\" -> \"Norwich\",\n    \"Keoghs\" -> \"REPRESENTS\" -> \"Seller\",\n    \"Tom Bridge\" -> \"REPRESENTS\" -> \"Keoghs\"\n  ],\n  \"THEMES\": {\n    \"Property Auction\": \"The central theme, involving the sale of a workshop/store and land.\",\n    \"Residential Development\": \"The approved residential development of the adjacent Ailwyn Hall, suggesting potential future use.\"\n  }\n}\n```",
+    "input_tokens": 950,
+    "output_tokens": 366,
+    "timestamp": "2026-01-22T23:59:54.730753"
+  },
+  {
+    "url": "http://www.auctionhouse.co.uk/eastanglia/auction/lot/85483",
+    "title": "Property for Auction in East Anglia - Garages adj. 24 Green Lane, Pudding Norton, Norfolk",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"Garages\": \"Eleven lock-up garages for sale as one lot in Pudding Norton, Norfolk.\",\n    \"Pudding Norton\": \"Location of the garages, on the fringe of Fakenham.\",\n    \"Fakenham\": \"Market town near Pudding Norton with a wide range of amenities.\",\n    \"North Norfolk District Council\": \"Local authority for the area.\",\n    \"Spire\": \"Solicitors handling the sale.\",\n    \"Mr. Ponder\": \"Contact at Spire solicitors.\",\n    \"Norwich\": \"Location of Spire solicitors.\"\n  },\n  \"RELATIONSHIPS\": [\n    {\n      \"SUBJECT\": \"Garages\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"Pudding Norton\"\n    },\n    {\n      \"SUBJECT\": \"Pudding Norton\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"Fakenham\"\n    },\n    {\n      \"SUBJECT\": \"Garages\",\n      \"PREDICATE\": \"LOCATED_IN\",\n      \"OBJECT\": \"Norfolk\"\n    },\n    {\n      \"SUBJECT\": \"North Norfolk District Council\",\n      \"PREDICATE\": \"MANAGES\",\n      \"OBJECT\": \"Pudding Norton\"\n    },\n    {\n      \"SUBJECT\": \"Spire\",\n      \"PREDICATE\": \"REPRESENTS\",\n      \"OBJECT\": \"Garages\"\n    },\n     {\n      \"SUBJECT\": \"Spire\",\n      \"PREDICATE\": \"LOCATED_IN\",\n      \"OBJECT\": \"Norwich\"\n    }\n  ],\n  \"THEMES\": {\n    \"Real Estate Auction\": \"The sale of property, specifically garages, through an auction process.\",\n    \"Property Investment\": \"The opportunity to purchase property with potential for improvement and rental income.\",\n    \"Legal Due Diligence\": \"The importance of reviewing the legal pack and conducting independent verification before bidding.\"\n  }\n}\n```",
+    "input_tokens": 963,
+    "output_tokens": 381,
+    "timestamp": "2026-01-22T23:59:55.530049"
+  },
+  {
+    "url": "https://www.auctionhouse.co.uk/eastanglia/auction/lot/115874",
+    "title": "Property for Auction in East Anglia - Havensfield Farm, Fressingfield Road, Laxfield, Woodbridge, Suffolk IP13 8EN",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"Havensfield Farm\": \"Property for auction in East Anglia.\",\n    \"Fressingfield Road\": \"Road near Havensfield Farm.\",\n    \"Laxfield\": \"Town near Havensfield Farm.\",\n    \"Woodbridge\": \"Town near Havensfield Farm.\",\n    \"Suffolk\": \"County in England where the property is located.\",\n    \"Mid Suffolk District Council\": \"Local Authority for the property.\",\n    \"Spire Solicitors LLP\": \"Solicitors handling the sale.\",\n    \"Carolyn Bunn\": \"Solicitor at Spire Solicitors LLP.\",\n    \"B1\": \"Refers to B1 office space\"\n  },\n  \"RELATIONSHIPS\": [\n    {\n      \"SUBJECT\": \"Havensfield Farm\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"Suffolk\"\n    },\n    {\n      \"SUBJECT\": \"Havensfield Farm\",\n      \"PREDICATE\": \"LOCATED_NEAR\",\n      \"OBJECT\": \"Fressingfield Road\"\n    },\n     {\n      \"SUBJECT\": \"Havensfield Farm\",\n      \"PREDICATE\": \"LOCATED_NEAR\",\n      \"OBJECT\": \"Laxfield\"\n    },\n   {\n      \"SUBJECT\": \"Havensfield Farm\",\n      \"PREDICATE\": \"LOCATED_NEAR\",\n      \"OBJECT\": \"Woodbridge\"\n    },\n    {\n      \"SUBJECT\": \"Havensfield Farm\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"Mid Suffolk District Council\"\n    },\n    {\n      \"SUBJECT\": \"Spire Solicitors LLP\",\n      \"PREDICATE\": \"REPRESENTS\",\n      \"OBJECT\": \"Havensfield Farm\"\n    },\n    {\n      \"SUBJECT\": \"Carolyn Bunn\",\n      \"PREDICATE\": \"REPRESENTS\",\n      \"OBJECT\": \"Spire Solicitors LLP\"\n    }\n  ],\n  \"THEMES\": {\n    \"Real Estate Auction\": \"The sale of a property through an auction process.\",\n    \"Property Redevelopment\": \"The potential to develop the property for different uses, including residential and office space.\"\n  }\n}\n```",
+    "input_tokens": 980,
+    "output_tokens": 407,
+    "timestamp": "2026-01-22T23:59:55.704547"
+  },
+  {
+    "url": "https://www.auctionhouse.co.uk/manchester/auction/lot/141005",
+    "title": "Property for Auction in Manchester - Land At Greenhill Garage, 109 Rochdale Road, Bacup",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Greenhill Garage\": \"Garage premises in Bacup being auctioned.\",\n    \"Bacup\": \"Location of the property being auctioned.\",\n    \"A671\": \"Road on which the property is located.\",\n    \"Rossendale Borough Council\": \"Local authority that granted planning permission.\",\n    \"2021/0452\": \"Planning reference number for the demolition and erection of dwellings.\",\n    \"Legal Pack\": \"Document containing the Special Conditions of Sale.\",\n    \"Manchester\": \"City where the auction is taking place (implied by article title).\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Greenhill Garage -> PART_OF -> Bacup\",\n    \"Greenhill Garage -> LOCATED_ON -> A671\",\n    \"Rossendale Borough Council -> GRANTED -> 2021/0452\",\n    \"2021/0452 -> FOR -> \\\"demolition of existing garage and the erection of 4 no. semi detached dwellings\\\"\",\n    \"Greenhill Garage -> REQUIRES -> \\\"Legal Pack\\\"\"\n  ],\n  \"THEMES\": {\n    \"Property Auction\": \"Sale of real estate through an auction process.\",\n    \"Planning Permission\": \"Approval granted by a local authority for construction or development.\",\n    \"Legal Due Diligence\": \"The necessity for prospective buyers to verify information independently before purchase.\"\n  }\n}\n```",
+    "input_tokens": 924,
+    "output_tokens": 302,
+    "timestamp": "2026-01-22T23:59:56.083175"
+  },
+  {
+    "url": "http://www.nwd.com.hk/",
+    "title": "Home",
+    "extraction": "**1. KEY ENTITIES**\n* NEW WORLD DEVELOPMENT COMPANY LIMITED: \"Hong Kong based company referred to as 'New World Development' or the 'Group' (Hong Kong Stock Code: 00017)\"\n* HONG KONG STOCK CODE: \"00017 - stock code for New World Development Company Limited\"\n\n**2. RELATIONSHIPS**\n* NEW WORLD DEVELOPMENT COMPANY LIMITED -> HAS_STANCE -> \"Actively pursuing development\"\n* NEW WORLD DEVELOPMENT COMPANY LIMITED -> REPORTS_ON -> \"January 2026\"\n* NEW WORLD DEVELOPMENT COMPANY LIMITED -> PART_OF -> \"Hong Kong\"\n* NEW WORLD DEVELOPMENT COMPANY LIMITED -> HAS_STANCE -> \"thanks to a su\"\n\n**3. THEMES**\n* Company Development: The article highlights New World Development Company Limited's activities related to development and its stock market presence.\n",
+    "input_tokens": 533,
+    "output_tokens": 186,
+    "timestamp": "2026-01-22T23:59:56.088588"
+  },
+  {
+    "url": "https://docs.anthropic.com/en/docs/agents-and-tools/mcp",
+    "title": "Not Found - Claude Docs",
+    "extraction": "Okay, I understand the extraction rules and format. Since the article text is just \"Loading...\" and cookie policy boilerplate, I can't extract any meaningful knowledge graph. There are no entities or relationships to identify.\n",
+    "input_tokens": 542,
+    "output_tokens": 56,
+    "timestamp": "2026-01-22T23:59:56.904860"
+  },
+  {
+    "url": "http://www.auctionhouse.co.uk/london/auction/lot/85887",
+    "title": "Property for Auction in London - 1 Honey Lodge, Hervey Close, Finchley Central, London",
+    "extraction": "```json\n{\n  \"ENTITIES\": {\n    \"1 Honey Lodge, Hervey Close, Finchley Central, London\": \"The address of the property being auctioned.\",\n    \"Finchley Central\": \"Location of the property with shops and amenities.\",\n    \"Victoria Park\": \"Open space near the property.\",\n    \"Northern line\": \"Underground line accessible from Finchley Central station.\",\n    \"020 7625 9007\": \"Phone number for more information\",\n\t\"Saturday 26th August\": \"Open house viewing day\",\n\t\"Wednesday 30th August\": \"Open house viewing day\",\n\t\"Saturday 2nd September\": \"Open house viewing day\",\n\t\"Wednesday 6th September\": \"Open house viewing day\",\n\t\"Saturday 9th September\": \"Open house viewing day\",\n    \"Invoice Number 17613\": \"Seller's Solicitor Invoice Number\",\n    \"Invoice Number 17614\": \"Purchaser Fee Invoice Number\"\n  },\n  \"RELATIONSHIPS\": [\n    {\n      \"SUBJECT\": \"1 Honey Lodge, Hervey Close, Finchley Central, London\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"Finchley Central\"\n    },\n    {\n      \"SUBJECT\": \"1 Honey Lodge, Hervey Close, Finchley Central, London\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"London\"\n    },\n    {\n      \"SUBJECT\": \"Victoria Park\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"Finchley Central\"\n    },\n    {\n      \"SUBJECT\": \"Finchley Central\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"London\"\n    },\n    {\n      \"SUBJECT\": \"Finchley Central\",\n      \"PREDICATE\": \"PART_OF\",\n      \"OBJECT\": \"Northern line\"\n    }\n  ],\n  \"THEMES\": {\n    \"Real Estate Auction\": \"The central topic of the article, focusing on a property being sold at auction.\",\n    \"Property Location\": \"The geographical setting of the property and its surroundings.\"\n  }\n}\n```",
+    "input_tokens": 979,
+    "output_tokens": 417,
+    "timestamp": "2026-01-22T23:59:57.328704"
+  },
+  {
+    "url": "http://www.wellho.net/resources/ex.php4?item=u114/ff2.lua",
+    "title": "Coffee on the go",
+    "extraction": "**KEY ENTITIES**\n* Well House Consultants: \"Company whose website is referenced in the article.\"\n* Wellho.net: \"Domain name associated with Well House Consultants.\"\n\n**RELATIONSHIPS**\n* Article -> REPORTS_ON -> Well House Consultants\n* Article -> REPORTS_ON -> Wellho.net\n\n**THEMES**\n* Website Redirection: Article discusses redirecting users from one URL to another.\n* Website Under Construction: Article mentions a website being under test.\n",
+    "input_tokens": 530,
+    "output_tokens": 110,
+    "timestamp": "2026-01-22T23:59:57.653833"
+  },
+  {
+    "url": "https://www.auctionhouse.co.uk/eastanglia/auction/lot/123745",
+    "title": "Property for Auction in East Anglia - 43 Market Row, Great Yarmouth, Norfolk NR30 1PB",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"43 Market Row, Great Yarmouth, Norfolk NR30 1PB\": \"The address of the property being auctioned.\",\n    \"Great Yarmouth\": \"A thriving coastal town in East Anglia benefiting from the Offshore Energy Sector.\",\n    \"Bretts Furniture Shop\": \"The former use of the Grade II listed building before conversion.\",\n    \"Great Yarmouth Borough Council\": \"The Local Authority responsible for planning and services.\",\n    \"Howes Percival (Norwich)\": \"The Solicitors handling the property sale.\",\n    \"Joanna Nicholls\": \"Solicitor at Howes Percival (Norwich)\",\n    \"Offshore Energy Sector\": \"Industry driving growth in Great Yarmouth\",\n    \"Grade II Listed\": \"Historical designation of the property\"\n  },\n  \"RELATIONSHIPS\": [\n    \"43 Market Row, Great Yarmouth, Norfolk NR30 1PB -> PART_OF -> Great Yarmouth\",\n    \"43 Market Row, Great Yarmouth, Norfolk NR30 1PB -> WAS -> Bretts Furniture Shop\",\n    \"43 Market Row, Great Yarmouth, Norfolk NR30 1PB -> HAS_ATTRIBUTE -> Grade II Listed\",\n    \"Great Yarmouth -> LOCATED_IN -> East Anglia\",\n    \"43 Market Row, Great Yarmouth, Norfolk NR30 1PB -> REQUIRES -> Planning\",\n    \"Great Yarmouth -> MANAGES -> Great Yarmouth Borough Council\",\n    \"Howes Percival (Norwich) -> REPRESENTS -> 43 Market Row, Great Yarmouth, Norfolk NR30 1PB\",\n    \"Joanna Nicholls -> REPRESENTS -> 43 Market Row, Great Yarmouth, Norfolk NR30 1PB\",\n    \"Great Yarmouth -> BENEFITS_FROM -> Offshore Energy Sector\",\n    \"43 Market Row, Great Yarmouth, Norfolk NR30 1PB -> REQUIRES -> Sign off by the local authority\"\n  ],\n  \"THEMES\": {\n    \"Property Development\": \"The potential conversion of a commercial property into residential dwellings and a retail area.\",\n    \"Real Estate Auction\": \"The process of selling a property through an auction.\",\n    \"Coastal Town Regeneration\": \"The economic growth and development of a coastal town through industries like Offshore Energy.\",\n    \"Planning Permission\": \"The regulatory process for obtaining approval for building or development projects.\"\n  }\n}\n```",
+    "input_tokens": 1159,
+    "output_tokens": 509,
+    "timestamp": "2026-01-22T23:59:57.659212"
+  },
+  {
+    "url": "https://www.anvilmag.com/smith/anvilres.htm",
+    "title": "Anvil Restoration",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"Robb Gunther\": \"Co-author of the article on anvil restoration.\",\n    \"Karl Schuler\": \"Co-author of the article on anvil restoration.\",\n    \"The Forgery School of Blacksmithing\": \"Publisher of the article in ANVIL Magazine.\",\n    \"ANVIL Magazine\": \"Magazine where the article was published.\",\n    \"Sandia National Laboratories\": \"Organization whose metallurgists and welding engineers helped develop the anvil restoration process.\",\n    \"Tempil Stick\": \"Crayon used to verify temperature during the preheating process.\",\n    \"NI rod\": \"High nickel welding rod used as a first layer when welding to a cast iron base anvil.\",\n    \"Stoody 2110\": \"Welding rod used to build a lip over the NI rod.\",\n    \"Stoody 1105\": \"Welding rod used for the last three passes/layers during the welding process.\",\n    \"Copper Sheet\": \"Material recommended for creating a chill/form when repairing areas around holes.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Robb Gunther -> AUTHORED -> Anvil Restoration\",\n    \"Karl Schuler -> AUTHORED -> Anvil Restoration\",\n    \"The Forgery School of Blacksmithing -> PUBLISHED -> Anvil Restoration\",\n    \"Anvil Restoration -> PUBLISHED_IN -> ANVIL Magazine\",\n    \"Anvil Restoration -> CONTRIBUTED_TO -> Sandia National Laboratories\",\n    \"Anvil Restoration -> USES_TOOL -> Tempil Stick\",\n    \"Cast Iron Base Anvil -> CONSTRUCTED_WITH -> NI rod\",\n    \"Anvil Restoration -> USES_TOOL -> NI rod\",\n    \"Anvil Restoration -> USES_TOOL -> Stoody 2110\",\n    \"Anvil Restoration -> USES_TOOL -> Stoody 1105\",\n    \"Hardy Hole -> CONSTRUCTED_WITH -> Copper Sheet\",\n    \"Pritchel Hole -> CONSTRUCTED_WITH -> Copper Sheet\"\n  ],\n  \"THEMES\": {\n    \"Anvil Restoration\": \"The process of repairing and restoring old anvils using specific welding techniques and materials.\",\n    \"Welding Techniques\": \"Specific welding processes involving preheating, layering different rods and post-heating to achieve the desired hardness and minimize stress cracking.\"\n  }\n}\n```",
+    "input_tokens": 1148,
+    "output_tokens": 496,
+    "timestamp": "2026-01-22T23:59:57.665501"
+  },
+  {
+    "url": "http://www.auctionhouse.co.uk/symondsandsampson/auction/lot/85741",
+    "title": "Auction House South West | Property Auctioneers in South West",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": [\n    {\n      \"Auction House South West\": \"Specialist Land and Property auctioneers in the South West region.\"\n    },\n    {\n      \"Plymouth\": \"Location of an Auction House South West office covering Devon.\"\n    },\n    {\n      \"Devon\": \"County covered by the Plymouth office of Auction House South West.\"\n    },\n    {\n      \"Barnstaple\": \"Town in Devon covered by the Plymouth office.\"\n    },\n    {\n      \"Bideford\": \"Town in Devon covered by the Plymouth office.\"\n    },\n    {\n      \"Exeter\": \"Town in Devon covered by the Plymouth office.\"\n    },\n    {\n      \"Paignton\": \"Town in Devon covered by the Plymouth office.\"\n    },\n    {\n      \"Newton Abbott\": \"Town in Devon covered by the Plymouth office.\"\n    },\n    {\n      \"Torquay\": \"Town in Devon covered by the Plymouth office.\"\n    },\n    {\n      \"Truro\": \"Location of an Auction House South West office covering Cornish properties.\"\n    },\n    {\n      \"Cornwall\": \"Area covered by the Truro office of Auction House South West.\"\n    },\n    {\n      \"Bude\": \"Town in Cornwall covered by the Truro office.\"\n    },\n    {\n      \"Newquay\": \"Town in Cornwall covered by the Truro office.\"\n    },\n    {\n      \"St Ives\": \"Town in Cornwall covered by the Truro office.\"\n    },\n    {\n      \"Penzance\": \"Town in Cornwall covered by the Truro office.\"\n    },\n    {\n      \"Falmouth\": \"Town in Cornwall covered by the Truro office.\"\n    },\n    {\n      \"St Austell\": \"Town in Cornwall covered by the Truro office.\"\n    },\n    {\n      \"Bristol\": \"Location of an Auction House South West team covering a wide area.\"\n    },\n    {\n      \"Bath\": \"City covered by the Bristol team.\"\n    },\n    {\n      \"Glastonbury\": \"Town covered by the Bristol team.\"\n    },\n    {\n      \"Minehead\": \"Town covered by the Bristol team.\"\n    },\n    {\n      \"Bridgwater\": \"Town covered by the Bristol team.\"\n    },\n    {\n      \"Frome\": \"Town covered by the Bristol team.\"\n    },\n    {\n      \"Warminster\": \"Town covered by the Bristol team.\"\n    },\n    {\n      \"Swindon\": \"Town covered by the Bristol team.\"\n    },\n    {\n      \"Gloucester\": \"City covered by the Bristol team.\"\n    },\n    {\n      \"Cheltenham\": \"Town covered by the Bristol team.\"\n    },\n    {\n      \"Livestream Auctions\": \"Auction format held by Auction House South West.\"\n    },\n    {\n      \"National Online Auctions\": \"Weekly online auctions held by Auction House South West.\"\n    },\n     {\n      \"Estate Agents\": \"Professional contacts who introduce properties to Auction House South West\"\n    },\n    {\n      \"Letting Agents\": \"Professional contacts who introduce properties to Auction House South West\"\n    },\n    {\n      \"Commercial Agents\": \"Professional contacts who introduce properties to Auction House South West\"\n    },\n    {\n      \"Land Agents\": \"Professional contacts who introduce properties to Auction House South West\"\n    }\n  ],\n  \"RELATIONSHIPS\": [\n    {\n      \"Auction House South West\": \"PART_OF\": \"South West\"\n    },\n    {\n      \"Auction House South West\": \"REPORTS_ON\": \"Livestream Auctions\"\n    },\n    {\n      \"Auction House South West\": \"REPORTS_ON\": \"National Online Auctions\"\n    },\n    {\n      \"Plymouth\": \"PART_OF\": \"Devon\"\n    },\n    {\n      \"Truro\": \"PART_OF\": \"Cornwall\"\n    },\n    {\n      \"Auction House South West\": \"ALLIES_WITH\": \"Estate Agents\"\n    },\n    {\n      \"Auction House South West\": \"ALLIES_WITH\": \"Letting Agents\"\n    },\n    {\n      \"Auction House South West\": \"ALLIES_WITH\": \"Commercial Agents\"\n    },\n    {\n      \"Auction House South West\": \"ALLIES_WITH\": \"Land Agents\"\n    }\n  ],\n  \"THEMES\": [\n    {\n      \"Property Auctions\": \"The central activity of Auction House South West.\"\n    },\n    {\n      \"Regional Expertise\": \"Auction House South West's focus on the South West region of England.\"\n    }\n  ]\n}\n```",
+    "input_tokens": 737,
+    "output_tokens": 940,
+    "timestamp": "2026-01-22T23:59:58.822986"
+  },
+  {
+    "url": "https://www.merrell.com/UK/en_GB/moab-2-gore-tex/27939M.html",
+    "title": "Sites-merrell_uk-Site",
+    "extraction": "Okay, I will analyze the provided article and extract a knowledge graph according to your specifications.\n\n**1. KEY ENTITIES**\n\n*   MERRELL_UK: \"Name of the site offering discounts.\"\n\n**2. RELATIONSHIPS**\n\n(None applicable, given the limited content of the article.)\n\n**3. THEMES**\n\n*   E-Commerce Promotions: \"The article discusses discounts and offers on a website.\"\n*   Customer Service: \"The article refers to contacting customer service for assistance.\"\n",
+    "input_tokens": 534,
+    "output_tokens": 114,
+    "timestamp": "2026-01-22T23:59:59.117971"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=c-tW0CkvdDI&feature=youtu.be",
+    "title": "Sergei Polunin, \"Take Me to Church\" by Hozier, Directed by David LaChapelle",
+    "extraction": "Okay, I'll analyze the provided article and extract a knowledge graph based on your specifications.\n\n**1. KEY ENTITIES**\n\n*   Sergei Polunin: \"A dancer featured in the video.\"\n*   \"Take Me to Church\": \"Song by Hozier.\"\n*   Hozier: \"The artist who sings 'Take Me to Church'.\"\n*   David LaChapelle: \"Director of the music video.\"\n*   Google LLC: \"Company owning YouTube\"\n\n**2. RELATIONSHIPS**\n\n*   Sergei Polunin -> PARTICIPATED_IN -> \"Take Me to Church\"\n*   \"Take Me to Church\" -> AUTHORED -> Hozier\n*   \"Take Me to Church\" -> DIRECTED_BY -> David LaChapelle\n*   YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n\n*   Music Video Production: The creation and direction of a music video.\n*   Copyright and Terms of Service: Legal aspects of content creation and distribution on platforms like YouTube.\n",
+    "input_tokens": 497,
+    "output_tokens": 199,
+    "timestamp": "2026-01-23T00:00:00.447317"
+  },
+  {
+    "url": "http://www.world4x4.be/listings.php?make=Autre&model=Unic-4X4-6cyl&id=2364",
+    "title": "a http://world4x4.be",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Bobcat\": \"Construction equipment manufacturer listed in the article\",\n    \"Caterpillar\": \"Construction equipment manufacturer listed in the article\",\n    \"Citroën\": \"Vehicle manufacturer listed in the article\",\n    \"Génie\": \"Equipment manufacturer listed in the article\",\n    \"JCB\": \"Construction equipment manufacturer listed in the article\",\n    \"Mercedes-Benz\": \"Vehicle manufacturer listed in the article\",\n    \"Renault\": \"Vehicle manufacturer listed in the article\",\n    \"Takeuchi\": \"Construction equipment manufacturer listed in the article\",\n    \"Volvo\": \"Vehicle manufacturer listed in the article\",\n    \"Yanmar\": \"Engine and equipment manufacturer listed in the article\",\n    \"World 4x4 sprl\": \"Company selling vehicles and equipment\"\n  },\n  \"RELATIONSHIPS\": [\n    \"World 4x4 sprl -> PART_OF -> Les Bons Villers\",\n    \"World 4x4 sprl -> PART_OF -> BELGIQUE\"\n  ],\n  \"THEMES\": {\n    \"Vehicle Sales\": \"The article lists different vehicle models and brands being sold by the company.\",\n    \"Construction Equipment\": \"The article lists various construction equipment brands.\",\n    \"Contact Information\": \"The article provides an address and phone number for the company.\"\n  }\n}\n```",
+    "input_tokens": 650,
+    "output_tokens": 305,
+    "timestamp": "2026-01-23T00:00:00.448965"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=MOi9T1yB5FM",
+    "title": "TRIQUIÑUELA olvidar",
+    "extraction": "Okay, I will create a knowledge graph based on the provided article and following all the given constraints and guidelines.\n\n**1. KEY ENTITIES**\n\n*   Google LLC: \"Entity holding copyright and managing YouTube\"\n*   YouTube: \"Platform mentioned in the copyright notice\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> MANAGES -> YouTube\n*   Google LLC -> HOLDS_COPYRIGHT_FOR -> YouTube\n\n**3. THEMES**\n\n*   Copyright: Legal protection of intellectual property, as indicated by the \"Copyright\" mention.\n*   Online Platforms: Refers to the nature of YouTube.\n*   Terms of Service: Standard agreements for platforms like YouTube.\n",
+    "input_tokens": 483,
+    "output_tokens": 154,
+    "timestamp": "2026-01-23T00:00:00.532802"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=nkTQTS2RSCU",
+    "title": "What is Lao Gan Ma, and can you make it at home?",
+    "extraction": "Okay, I will analyze the provided article and extract a knowledge graph based on the given rules and format.\n\n**1. KEY ENTITIES**\n\n*   Lao Gan Ma: \"A product being discussed in the context of its composition and potential home replication.\"\n*   Google LLC: \"The company that owns YouTube, as indicated by the copyright notice.\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> OWNS -> YouTube\n\n**3. THEMES**\n\n*   Food Culture: The article discusses a specific food product.\n*   DIY Culture: The article explores the possibility of replicating the food product at home.\n*   Copyright: The footer indicates content is protected by copyright law.\n",
+    "input_tokens": 490,
+    "output_tokens": 159,
+    "timestamp": "2026-01-23T00:00:00.702728"
+  },
+  {
+    "url": "http://dalpix.com/blog/connecting-your-arduino-wifi-esp-8266-module",
+    "title": "Connecting your Arduino to WiFi via an ESP-8266 module",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"ESP-8266\": \"A low-cost WiFi module used as an alternative to Arduino WiFi shields.\",\n    \"Arduino\": \"A microcontroller board used in conjunction with the ESP-8266 for WiFi connectivity.\",\n    \"ESP-01\": \"A common model of the ESP-8266 module.\",\n    \"AT commands\": \"Commands sent serially to the ESP-8266 module for WiFi communication.\",\n    \"CD4050\": \"A chip used for voltage level shifting between the Arduino and ESP-8266.\",\n    \"Mega\": \"The best Arduino model for this task is Mega, since it provides up to 4 serial ports.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"ESP-8266 -> SUBSIDIZED -> Arduino WiFi shields\",\n    \"ESP-01 -> PART_OF -> ESP-8266\",\n    \"ESP-8266 -> RUNS_ON -> 3.3V\",\n    \"Arduino -> RUNS_ON -> 5V\",\n    \"ESP-Rx -> CONNECTS_TO -> Arduino Tx\",\n    \"ESP-Tx -> CONNECTS_TO -> Arduino Rx\",\n    \"CD4050 -> USES_TOOL -> Voltage adjusting\",\n    \"Arduino -> USES_TOOL -> Serial ports\",\n    \"Arduino -> USES_TOOL -> AT commands\"\n  ],\n  \"THEMES\": {\n    \"WiFi Connectivity\": \"The process of connecting an Arduino to a WiFi network using an ESP-8266 module.\",\n    \"Voltage Level Shifting\": \"Adapting voltage levels between the Arduino (5V) and the ESP-8266 (3.3V).\",\n    \"Serial Communication\": \"Communicating with the ESP-8266 using AT commands via a serial port.\"\n  }\n}\n```",
+    "input_tokens": 1739,
+    "output_tokens": 327,
+    "timestamp": "2026-01-23T00:00:01.325588"
+  },
+  {
+    "url": "http://allthingsd.com/20120511/a-million-users-pshaw-what-are-todays-head-turning-metrics/",
+    "title": "A Million Users? Pshaw. What’s a Hit in Today’s Metrics?",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Angry Birds\": \"A highly successful mobile game franchise with over a billion downloads.\",\n    \"Rovio\": \"The company that created Angry Birds.\",\n    \"Google\": \"A technology company that has active users calculated by Google+ accounts and usage of their products.\",\n    \"Google+\": \"A Google product which is used to measure active user counts.\",\n    \"Instagram\": \"A photo-sharing service.\",\n    \"Facebook\": \"The company that bought Instagram.\",\n    \"Draw Something\": \"A mobile game that reached 50 million downloads quickly.\",\n    \"Apple\": \"A technology company that publishes app charts.\",\n    \"App Annie\": \"A metrics provider. Oliver Lo is an employee.\",\n    \"Oliver Lo\": \"An employee of App Annie who provides data on iPhone app downloads.\",\n    \"Flurry\": \"A mobile analytics provider. Peter Farago is an employee.\",\n    \"Peter Farago\": \"An employee of Flurry who defines a 'hit' app.\",\n    \"Jack Abraham\": \"Founder of Milo, now leads local at eBay, and early investor in Pinterest.\",\n    \"Milo\": \"A company founded by Jack Abraham.\",\n    \"eBay\": \"A company where Jack Abraham leads local.\",\n    \"Pinterest\": \"A company that Jack Abraham invested in early.\",\n    \"Suhail Doshi\": \"CEO of Mixpanel.\",\n    \"Mixpanel\": \"An analytics startup.\",\n    \"TaskRabbit\": \"A transactional service with potentially lower retention rates.\",\n    \"Airbnb\": \"A transactional service with potentially lower retention rates.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Angry Birds -> AUTHORED -> Rovio\",\n    \"Instagram -> PART_OF -> Facebook\",\n    \"Oliver Lo -> REPRESENTS -> App Annie\",\n    \"Peter Farago -> REPRESENTS -> Flurry\",\n    \"Jack Abraham -> FOUNDED -> Milo\",\n    \"Jack Abraham -> MANAGES -> eBay\",\n    \"Jack Abraham -> INVESTED_IN -> Pinterest\",\n    \"Suhail Doshi -> MANAGES -> Mixpanel\",\n    \"Mixpanel -> RESEARCHES -> Retention\"\n  ],\n  \"THEMES\": {\n    \"App Metrics\": \"Discussion of various metrics used to measure the success of mobile apps, including downloads, active users, and retention.\",\n    \"User Retention\": \"The percentage of users who return to an app the day after they first sign up, considered a critical metric.\",\n    \"Active Users\": \"A debated metric, with different companies using different definitions of what constitutes an active user.\"\n  }\n}\n```",
+    "input_tokens": 1482,
+    "output_tokens": 570,
+    "timestamp": "2026-01-23T00:00:02.008721"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=iYoAodq6-K4",
+    "title": "Obama BREAKS HIS SILENCE and TORCHES Trump",
+    "extraction": "Given the extremely limited content of the article provided, it's impossible to create a meaningful knowledge graph that adheres to the detailed extraction rules. The article consists only of YouTube boilerplate text. I can only extract minimal information.\n\n**1. KEY ENTITIES**\n* Barack Obama: \"Former U.S. President; implied to be criticizing Trump.\"\n* Donald Trump: \"Target of implied criticism by Obama.\"\n* Google LLC: \"Copyright holder of YouTube.\"\n\n**2. RELATIONSHIPS**\n* Barack Obama -> CRITICIZES -> Donald Trump (Implied)\n* YouTube -> PART_OF -> Google LLC\n* Google LLC -> COPYRIGHT_HOLDER -> YouTube\n\n**3. THEMES**\n* US Politics: Implied theme due to the presence of Obama and Trump.\n* Social Media: Implied theme due to the context of YouTube.\n",
+    "input_tokens": 489,
+    "output_tokens": 188,
+    "timestamp": "2026-01-23T00:00:02.288856"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2xxziIWmaSA",
+    "title": "The LangChain Cookbook - Beginner Guide To 7 Essential Concepts",
+    "extraction": "Okay, I will analyze the article and extract a knowledge graph according to your specifications.\n\n**1. KEY ENTITIES**\n\n*   LangChain: \"The subject of the cookbook and beginner guide, suggesting a tool or framework.\"\n*   Cookbook: \"Indicates a practical guide with recipes or examples for LangChain.\"\n*   YouTube: \"Platform mentioned in the boilerplate at the bottom of the article\"\n*   Google LLC: \"Company mentioned in the boilerplate at the bottom of the article\"\n\n**2. RELATIONSHIPS**\n\n*   LangChain -> SUB_CONCEPT_OF -> Tool\n*   LangChain -> SUB_CONCEPT_OF -> Framework\n\n**3. THEMES**\n\n*   AI Tools & Frameworks: Focus on software tools designed for artificial intelligence development.\n*   Beginner Guides: Resources designed to help newcomers learn about a specific subject.\n*   Software Development: The process of creating and maintaining software applications.\n",
+    "input_tokens": 494,
+    "output_tokens": 217,
+    "timestamp": "2026-01-23T00:00:02.407626"
+  },
+  {
+    "url": "https://tinyurl.com/y82c86or",
+    "title": "What is the row over Jeremy Corbyn and antisemitism about? | The Independent",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"Jeremy Corbyn\": \"Former leader of the Labour Party at the center of antisemitism allegations.\",\n    \"Labour Party\": \"The main British opposition party, subject to internal disputes over antisemitism.\",\n    \"Antisemitism\": \"Prejudice against, hatred of, or discrimination against Jews.\",\n    \"Jewish Community\": \"The Jewish population, particularly in the UK, concerned about antisemitism within the Labour Party.\",\n    \"Hezbollah\": \"Lebanese Shia Islamist political party and militant group.\",\n    \"Hamas\": \"Palestinian Sunni-Islamist fundamentalist organization.\",\n    \"Paul Eisen\": \"Holocaust denier\",\n    \"Raed Salah\": \"Cleric who claimed Jews drink the blood of children\",\n    \"Naz Shah\": \"Labour MP who made antisemitic comments and was later suspended and readmitted.\",\n    \"Ken Livingstone\": \"Former London mayor who made controversial comments about Hitler and Zionism.\",\n    \"Adolf Hitler\": \"Nazi leader.\",\n    \"Shami Chakrabarti\": \"Human rights campaigner who led an inquiry into antisemitism in the Labour Party.\",\n    \"Oxford University Labour Club\": \"Labour Club subject to allegations of antisemitism\",\n    \"Baroness Royall\": \"Labour peer who investigated antisemitism in the Oxford University Labour Club.\",\n    \"Jackie Walker\": \"Left-wing activist and vice chair of Momentum suspended by Labour over antisemitic remarks.\",\n    \"Board of Deputies\": \"Jewish community group that organized protests against antisemitism in Labour.\",\n    \"Jewish Leadership Council\": \"Jewish community group that organized protests against antisemitism in Labour.\",\n    \"John Mann\": \"Labour MP and chair of the All-Party Parliamentary Group Against Antisemitism.\",\n    \"Wes Streeting\": \"Labour MP and chair of the All-Party Parliamentary Group on British Jews.\",\n    \"Jewish Labour Movement\": \"Jewish organization affiliated with the Labour Party.\",\n    \"Len McCluskey\": \"General secretary of the Unite trade union and a supporter of Jeremy Corbyn.\",\n    \"Unite\": \"Trade Union. Len McCluskey is general secretary of Unite.\",\n    \"Diego Rivera\": \"Mexican Muralist.\",\n    \"Vladimir Lenin\": \"Russian communist revolutionary and head of the Soviet state\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Jeremy Corbyn -> REPRESENTS -> Labour Party\",\n    \"Jeremy Corbyn -> HAS_STANCE -> Antisemitism\",\n    \"Jewish Community -> CRITICIZES -> Jeremy Corbyn\",\n    \"Hezbollah -> ALLIES_WITH -> Jeremy Corbyn\",\n    \"Hamas -> ALLIES_WITH -> Jeremy Corbyn\",\n    \"Jeremy Corbyn -> ALLIES_WITH -> Paul Eisen\",\n    \"Jeremy Corbyn -> ALLIES_WITH -> Raed Salah\",\n    \"Naz Shah -> PART_OF -> Labour Party\",\n    \"Ken Livingstone -> PART_OF -> Labour Party\",\n    \"Shami Chakrabarti -> AUTHORED -> 'Inquiry into antisemitism in the Labour Party'\",\n    \"Jeremy Corbyn -> SUBSIDIZED -> Shami Chakrabarti\",\n    \"Oxford University Labour Club -> PART_OF -> Labour Party\",\n    \"Baroness Royall -> REPORTS_ON -> Oxford University Labour Club\",\n    \"Jackie Walker -> PART_OF -> Momentum\",\n    \"Jackie Walker -> PART_OF -> Labour Party\",\n    \"Board of Deputies -> ALLIES_WITH -> Jewish Leadership Council\",\n    \"John Mann -> PART_OF -> Labour Party\",\n    \"John Mann -> REPRESENTS -> All-Party Parliamentary Group Against Antisemitism\",\n    \"Wes Streeting -> PART_OF -> Labour Party\",\n    \"Wes Streeting -> REPRESENTS -> All-Party Parliamentary Group on British Jews\",\n    \"Jewish Labour Movement -> ALLIES_WITH -> Labour Party\",\n    \"Len McCluskey -> REPRESENTS -> Unite\",\n    \"Len McCluskey -> ALLIES_WITH -> Jeremy Corbyn\"\n  ],\n  \"THEMES\": {\n    \"Antisemitism in the Labour Party\": \"The central issue involving allegations of antisemitism within the Labour Party under Jeremy Corbyn's leadership.\",\n    \"Political Allegations and Disputes\": \"The dynamic of accusations and defenses surrounding the antisemitism issue, involving political opponents and allies.\",\n    \"Historical Context of Antisemitism\": \"References to historical figures and events related to antisemitism, used in the context of the ongoing debate.\"\n  }\n}\n```",
+    "input_tokens": 2827,
+    "output_tokens": 1003,
+    "timestamp": "2026-01-23T00:00:02.648277"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=P3EzKuNDpfc&feature=youtu.be",
+    "title": "Strip & Tin Wires Like a Pro",
+    "extraction": "Okay, I will analyze the provided article text and construct a knowledge graph according to your specifications.\n\n**1. KEY ENTITIES**\n\n*   YouTube: \"A video-sharing platform mentioned within the copyright notice\"\n*   Google LLC: \"The organization holding the copyright according to the copyright notice\"\n\n**2. RELATIONSHIPS**\n\n*   YouTube -> PART_OF -> Google LLC\n*   Google LLC -> HAS_STANCE -> Privacy Policy\n\n**3. THEMES**\n\n*   Copyright: \"Legal protection of intellectual property as claimed by Google LLC\"\n*   Terms of Service: \"Rules and guidelines for using the platform.\"\n*   Privacy: \"Data protection and user confidentiality\"\n",
+    "input_tokens": 485,
+    "output_tokens": 159,
+    "timestamp": "2026-01-23T00:00:02.952328"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=n5_B8yksQmo",
+    "title": "How-to: $35 DIY Teleprompter for LCD or iPad",
+    "extraction": "Okay, I will analyze the provided article and extract a knowledge graph according to the specified rules.\n\n**1. KEY ENTITIES**\n\n*   DIY Teleprompter: \"The central subject of the article, a homemade teleprompter.\"\n*   $35: \"The approximate cost of building the teleprompter.\"\n*   LCD: \"A type of display that the teleprompter can be used with.\"\n*   iPad: \"A type of display that the teleprompter can be used with.\"\n*   Google LLC: \"Copyright holder.\"\n*   YouTube: \"Platform where information is located.\"\n\n**2. RELATIONSHIPS**\n\n*   DIY Teleprompter -> FABRICATED_FROM -> $35\n*   DIY Teleprompter -> INTERFACES_WITH -> LCD\n*   DIY Teleprompter -> INTERFACES_WITH -> iPad\n*   Google LLC -> REPORTS_ON -> YouTube\n\n**3. THEMES**\n\n*   DIY Technology: \"The concept of creating technological tools and solutions oneself.\"\n*   Teleprompting: \"Using a device to display text to a speaker during a presentation.\"\n*   Cost-Effective Solutions: \"Finding ways to achieve a goal with minimal expense.\"\n",
+    "input_tokens": 489,
+    "output_tokens": 246,
+    "timestamp": "2026-01-23T00:00:03.069616"
+  },
+  {
+    "url": "https://www.youtube.com/c/StefanGotteswinter",
+    "title": "Before you continue to YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"A video-sharing platform that uses cookies and data.\",\n    \"Google\": \"The company that delivers and maintains services, including YouTube.\",\n    \"Cookies\": \"Small text files used to deliver services, track outages, measure audience engagement, develop new services, and personalize content and ads.\",\n    \"Data\": \"Information used by Google and YouTube for various purposes including service delivery, fraud prevention, audience measurement, and personalization.\",\n    \"g.co/privacytools\": \"A URL to a Google privacy settings page.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"YouTube -> USES_TOOL -> Cookies\",\n    \"YouTube -> USES_TOOL -> Data\",\n    \"Google -> MANAGES -> YouTube\",\n    \"Google -> IMPLEMENTS -> Cookies\",\n    \"Google -> IMPLEMENTS -> Data\",\n    \"Cookies -> CONTRIBUTED_TO -> Delivery of Google services\",\n    \"Cookies -> CONTRIBUTED_TO -> Maintenance of Google services\",\n    \"Cookies -> CONTRIBUTED_TO -> Tracking outages\",\n    \"Cookies -> CONTRIBUTED_TO -> Protection against spam\",\n    \"Cookies -> CONTRIBUTED_TO -> Protection against fraud\",\n    \"Cookies -> CONTRIBUTED_TO -> Protection against abuse\",\n    \"Cookies -> CONTRIBUTED_TO -> Measurement of audience engagement\",\n    \"Cookies -> CONTRIBUTED_TO -> Measurement of site statistics\",\n    \"Cookies -> CONTRIBUTED_TO -> Development of new services\",\n    \"Cookies -> CONTRIBUTED_TO -> Improvement of new services\",\n    \"Cookies -> CONTRIBUTED_TO -> Delivery of ads\",\n    \"Cookies -> CONTRIBUTED_TO -> Measurement of the effectiveness of ads\",\n    \"Cookies -> CONTRIBUTED_TO -> Showing personalized content\",\n    \"Cookies -> CONTRIBUTED_TO -> Showing personalized ads\",\n    \"Data -> CONTRIBUTED_TO -> Delivery of Google services\",\n    \"Data -> CONTRIBUTED_TO -> Maintenance of Google services\",\n    \"Data -> CONTRIBUTED_TO -> Tracking outages\",\n    \"Data -> CONTRIBUTED_TO -> Protection against spam\",\n    \"Data -> CONTRIBUTED_TO -> Protection against fraud\",\n    \"Data -> CONTRIBUTED_TO -> Protection against abuse\",\n    \"Data -> CONTRIBUTED_TO -> Measurement of audience engagement\",\n    \"Data -> CONTRIBUTED_TO -> Measurement of site statistics\",\n    \"Data -> CONTRIBUTED_TO -> Development of new services\",\n    \"Data -> CONTRIBUTED_TO -> Improvement of new services\",\n    \"Data -> CONTRIBUTED_TO -> Delivery of ads\",\n    \"Data -> CONTRIBUTED_TO -> Measurement of the effectiveness of ads\",\n    \"Data -> CONTRIBUTED_TO -> Showing personalized content\",\n    \"Data -> CONTRIBUTED_TO -> Showing personalized ads\"\n  ],\n  \"THEMES\": {\n    \"Data Privacy\": \"The use of cookies and data to personalize user experience and the options users have to control their privacy settings.\",\n    \"Audience Measurement\": \"The use of cookies and data to understand how services are used and enhance their quality.\"\n  }\n}\n```",
+    "input_tokens": 1247,
+    "output_tokens": 703,
+    "timestamp": "2026-01-23T00:00:03.256427"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=UJaqHnPR-XE&list=PLaCGYJSDl2G_NL3PCnu6B4_t3k4TNy8Bc&index=16",
+    "title": "- YouTube",
+    "extraction": "Okay, I will analyze the provided \"article\" (which is really just the YouTube footer) and attempt to construct a knowledge graph according to your instructions.\n\n**1. KEY ENTITIES**\n\n*   YOUTUBE: \"A video-sharing platform with various features and policies.\"\n*   GOOGLE LLC: \"The parent company of YouTube.\"\n\n**2. RELATIONSHIPS**\n\n*   YOUTUBE -> MANAGES -> Press\n*   YOUTUBE -> MANAGES -> Copyright\n*   YOUTUBE -> MANAGES -> Contact us\n*   YOUTUBE -> MANAGES -> Creator\n*   YOUTUBE -> MANAGES -> Advertise\n*   YOUTUBE -> MANAGES -> Developers\n*   YOUTUBE -> MANAGES -> Terms\n*   YOUTUBE -> MANAGES -> Privacy Policy\n*   YOUTUBE -> MANAGES -> Safety\n*   YOUTUBE -> MANAGES -> How YouTube works\n*   YOUTUBE -> MANAGES -> Test new features\n*   GOOGLE LLC -> FOUNDED -> YOUTUBE\n\n**3. THEMES**\n\n*   Online Video: \"The concept of sharing and consuming video content online.\"\n*   Legal Compliance: \"The need for platforms to adhere to terms, privacy policies, and safety guidelines.\"\n*   Content Creation: \"Enabling creators to produce and distribute content.\"\n*   Advertising: \"The integration of advertising within the platform.\"\n*   Platform Development: \"The continuous improvement and feature development of the YouTube platform.\"\n",
+    "input_tokens": 480,
+    "output_tokens": 307,
+    "timestamp": "2026-01-23T00:00:03.405553"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=0CDXJ6bMkMY#t=1257",
+    "title": "David Heinemeier Hansson at Startup School 08",
+    "extraction": "Okay, I will analyze the provided article and extract a knowledge graph based on the specified rules.\n\n**1. KEY ENTITIES**\n* David Heinemeier Hansson: \"Person presenting at Startup School 08\"\n* Startup School 08: \"A school or event where David Heinemeier Hansson presented.\"\n* Google LLC: \"Company with a copyright notice at the bottom\"\n\n**2. RELATIONSHIPS**\n* David Heinemeier Hansson -> PARTICIPATED_IN -> Startup School 08\n\n**3. THEMES**\n* Entrepreneurship: Event likely targeted at startups\n",
+    "input_tokens": 489,
+    "output_tokens": 123,
+    "timestamp": "2026-01-23T00:00:03.512992"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=BRO4hT_RqNs",
+    "title": "Super Crispy Fried Pork Belly Recipe by CiCi Li",
+    "extraction": "Okay, I've analyzed the provided \"article\" (which is extremely short and mostly boilerplate). Due to the very limited content, the knowledge graph will be quite sparse.\n\n**1. KEY ENTITIES**\n\n*   CiCi Li: \"Author of the Super Crispy Fried Pork Belly Recipe.\"\n*   Super Crispy Fried Pork Belly Recipe: \"The dish described by CiCi Li.\"\n*   YouTube: \"Platform where the content is hosted.\"\n*   Google LLC: \"Copyright holder.\"\n\n**2. RELATIONSHIPS**\n\n*   CiCi Li -> AUTHORED -> Super Crispy Fried Pork Belly Recipe\n*   Super Crispy Fried Pork Belly Recipe -> REPORTS_ON -> Fried Pork Belly\n*   YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n\n*   Food Recipes: The primary subject matter of the recipe.\n*   Copyright: The statement about copyright ownership.\n*   Online Platforms: The role of platforms like YouTube in content distribution.\n",
+    "input_tokens": 490,
+    "output_tokens": 208,
+    "timestamp": "2026-01-23T00:00:04.261982"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Jm7KygKbDsQ&list=PPSV",
+    "title": "Italian Property 2025 | How much it actually costs, the reality & LAND FINE to avoid.",
+    "extraction": "Okay, I will analyze the article and extract the knowledge graph according to your rules.\n\n**1. KEY ENTITIES**\n\n*   Italian Property: \"Subject of the article focusing on property costs, realities, and land fines\"\n*   2025: \"The year specified in the title, presumably concerning property matters\"\n*   Google LLC: \"Company holding the copyright for the YouTube content.\"\n*   YouTube: \"Platform where the video/content is hosted.\"\n\n**2. RELATIONSHIPS**\n\n*   YouTube -> OWNED_BY -> Google LLC\n*   Italian Property -> RELEVANT_TO -> 2025\n\n**3. THEMES**\n\n*   Italian Property Market: \"The core subject, focusing on costs, current situation, and potential issues like land fines.\"\n*   Copyright: \"Legal protection of the YouTube content\"\n",
+    "input_tokens": 499,
+    "output_tokens": 183,
+    "timestamp": "2026-01-23T00:00:04.266132"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=x727mb8MPaA",
+    "title": "How to Answer the 6 Hardest Job Interview Questions (With Examples)",
+    "extraction": "Given the extremely limited content in the provided article text, creating a robust knowledge graph is not possible. The article consists mostly of boilerplate text. However, I can extract some rudimentary entities and relationships based on the copyright information.\n\n**1. KEY ENTITIES**\n* GOOGLE LLC: \"Company listed in the copyright notice\"\n* YOUTUBE: \"Platform mentioned in the copyright section\"\n\n**2. RELATIONSHIPS**\n* YOUTUBE -> PART_OF -> GOOGLE LLC\n* GOOGLE LLC -> REPORTS_ON -> Terms\n* GOOGLE LLC -> REPORTS_ON -> Privacy Policy\n* GOOGLE LLC -> REPORTS_ON -> Safety\n* GOOGLE LLC -> REPORTS_ON -> Developers\n\n**3. THEMES**\n* Copyright: Pertains to the rights and legal aspects of the content.\n* Google Services: Services and features offered by Google LLC.\n",
+    "input_tokens": 495,
+    "output_tokens": 191,
+    "timestamp": "2026-01-23T00:00:04.617149"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=6Qux-BzIBt0",
+    "title": "La légende de Kaspar Hauser (VOST)",
+    "extraction": "Okay, I will analyze the provided article text and extract a knowledge graph based on your instructions.\n\n**1. KEY ENTITIES**\n\n*   YouTube: \"A video-sharing platform.\"\n*   Google LLC: \"Company owning YouTube.\"\n*   Kaspar Hauser: The title of the video suggesting a historical figure or legend.\n\n**2. RELATIONSHIPS**\n\n*   YouTube -> OWNED_BY -> Google LLC\n*   YouTube -> REPORTS_ON -> Kaspar Hauser\n\n**3. THEMES**\n\n*   Copyright: Refers to the copyright notice within the YouTube context.\n*   Content Creation: Refers to the creation and distribution of videos.\n*   Terms of Service: Refers to the legal agreements for using the platform.\n",
+    "input_tokens": 487,
+    "output_tokens": 159,
+    "timestamp": "2026-01-23T00:00:04.670187"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=q8RdsRYxgN8",
+    "title": "The War to Live in London: Regeneration Game (Part 3/3)",
+    "extraction": "Given the extremely limited content of the article (\"About Press Copyright...© 2026 Google LLC\"), a meaningful knowledge graph cannot be extracted. The provided text consists solely of boilerplate copyright and legal information.\n\nTherefore, the output is:\n\n**1. KEY ENTITIES**\n\n*   Google LLC: \"Copyright holder\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> REPORTS_ON -> \"Privacy Policy\"\n*   Google LLC -> REPORTS_ON -> \"Terms\"\n\n**3. THEMES**\n\n*   Copyright: \"Protection of intellectual property\"\n*   Privacy: \"User data management\"\n*   Terms of Service: \"Legal agreements for service usage\"\n",
+    "input_tokens": 492,
+    "output_tokens": 147,
+    "timestamp": "2026-01-23T00:00:04.883184"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=V-vFtiDYiIw",
+    "title": "Converting devices to USB Type-C",
+    "extraction": "Given the limited content of the provided article, the knowledge graph will be quite sparse.\n\n**1. KEY ENTITIES**\n* USB Type-C: \"A type of USB connector.\"\n* Google LLC: \"Organization listed at the end of the article.\"\n* YouTube: \"Mentioned as part of Google LLC services.\"\n\n**2. RELATIONSHIPS**\n* Google LLC -> MANAGES -> YouTube\n\n**3. THEMES**\n* Technology: Relates to the conversion of devices to USB Type-C.\n* Copyright: Noticed due to the presence of a copyright symbol.\n",
+    "input_tokens": 486,
+    "output_tokens": 118,
+    "timestamp": "2026-01-23T00:00:04.903005"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=vAV5WsRQpy4",
+    "title": "Makera Carvera Air In-Depth Review: Testing with wood, aluminum, brass, steel, sound & accuracy test",
+    "extraction": "Given the very limited content of the provided article text, a knowledge graph extraction will be quite constrained. I'll focus on extracting the most salient and unambiguous information.\n\n**1. KEY ENTITIES**\n\n*   Makera Carvera Air: \"A product being reviewed (presumably a CNC machine)\"\n*   YouTube: \"A video platform where the content originates\"\n*   Google LLC: \"Company owning YouTube\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> OWNS -> YouTube\n*   Makera Carvera Air -> TESTED_WITH -> Wood\n*   Makera Carvera Air -> TESTED_WITH -> Aluminum\n*   Makera Carvera Air -> TESTED_WITH -> Brass\n*   Makera Carvera Air -> TESTED_WITH -> Steel\n*   Makera Carvera Air -> SUBJECT_OF -> \"In-Depth Review\"\n\n**3. THEMES**\n\n*   Product Review: \"Assessment of a product (Makera Carvera Air).\"\n*   CNC Machining: \"Implied by the tested materials (wood, aluminum, brass, steel) and the nature of the product itself.\"\n",
+    "input_tokens": 503,
+    "output_tokens": 225,
+    "timestamp": "2026-01-23T00:00:05.084132"
+  },
+  {
+    "url": "https://www.anthropic.com/index/introducing-claude",
+    "title": "Introducing Claude",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": [\n    {\n      \"Claude\": \"Next-generation AI assistant by Anthropic, designed to be helpful, honest, and harmless.\"\n    },\n    {\n      \"Anthropic\": \"AI research company behind Claude.\"\n    },\n    {\n      \"Claude Instant\": \"Lighter, faster, and less expensive version of Claude.\"\n    },\n    {\n      \"Notion\": \"A workspace application integrating Claude to enhance productivity and writing skills with its AI assistant, Notion AI.\"\n    },\n    {\n      \"Quora\": \"Online platform using Claude through its AI Chat app, Poe, for conversational and detailed answers.\"\n    },\n    {\n      \"DuckDuckGo\": \"Search engine integrating Claude in DuckAssist to generate answers to search queries.\"\n    },\n    {\n      \"Robin AI\": \"Legal infrastructure business utilizing Claude to improve contract understanding and drafting.\"\n    },\n    {\n      \"AssemblyAI\": \"An innovative AI company partnering with Anthropic to help power its platform of APIs that transcribe and understand audio data at scale.\"\n    },\n    {\n      \"Poe\": \"Quora's AI Chat app that uses Claude\"\n    },\n    {\n      \"Juni Learning\": \"A leading provider of online education solutions, uses Anthropic to power their Discord Juni Tutor Bot\"\n    },\n    {\n      \"Juni Tutor Bot\": \"An online tutoring solution that help students achieve academic success\"\n    },\n    {\n      \"Notion AI\": \"AI assistant within Notion that leverages Claude.\"\n    },\n    {\n      \"DuckAssist\": \"The first Instant Answer in DuckDuckGo's search results to use natural language technology to generate answers to search queries using Wikipedia and other related sources\"\n    },\n    {\n      \"ChatGPT\": \"Competitor to Claude in the conversational AI space.\"\n    },\n    {\n      \"Autumn Besselman\": \"Head of People and Comms from Quora.\"\n    },\n    {\n      \"Vivian Shen\": \"CEO of Juni Learning\"\n    },\n    {\n      \"Akshay Kothari\": \"Co-Founder & COO of Notion\"\n    },\n    {\n      \"Steve Fischer\": \"Chief Business Officer at DuckDuckGo.\"\n    },\n    {\n      \"Richard Robinson\": \"CEO of Robin AI.\"\n    },\n    {\n      \"Dylan Fox\": \"Founder & CEO of AssemblyAI.\"\n    }\n  ],\n  \"RELATIONSHIPS\": [\n    {\n      \"SUBJECT\": \"Claude\",\n      \"PREDICATE\": \"AUTHORED\",\n      \"OBJECT\": \"Anthropic\"\n    },\n    {\n      \"SUBJECT\": \"Claude\",\n      \"PREDICATE\": \"IMPLEMENTS\",\n      \"OBJECT\": \"training helpful, honest, and harmless AI systems\"\n    },\n    {\n      \"SUBJECT\": \"Claude\",\n      \"PREDICATE\": \"INTERFACES_WITH\",\n      \"OBJECT\": \"chat interface\"\n    },\n    {\n      \"SUBJECT\": \"Claude\",\n      \"PREDICATE\": \"INTERFACES_WITH\",\n      \"OBJECT\": \"API\"\n    },\n    {\n      \"SUBJECT\": \"Claude\",\n      \"PREDICATE\": \"SUBSIDIZED\",\n      \"OBJECT\": \"Notion AI\"\n    },\n    {\n      \"SUBJECT\": \"Claude\",\n      \"PREDICATE\": \"SUBSIDIZED\",\n      \"OBJECT\": \"Poe\"\n    },\n    {\n      \"SUBJECT\": \"Claude\",\n      \"PREDICATE\": \"SUBSIDIZED\",\n      \"OBJECT\": \"DuckAssist\"\n    },\n    {\n      \"SUBJECT\": \"Claude\",\n      \"PREDICATE\": \"SUBSIDIZED\",\n      \"OBJECT\": \"Juni Tutor Bot\"\n    },\n    {\n      \"SUBJECT\": \"Quora\",\n      \"PREDICATE\": \"MANAGES\",\n      \"OBJECT\": \"Poe\"\n    },\n    {\n      \"SUBJECT\": \"DuckDuckGo\",\n      \"PREDICATE\": \"MANAGES\",\n      \"OBJECT\": \"DuckAssist\"\n    },\n     {\n      \"SUBJECT\": \"Vivian Shen\",\n      \"PREDICATE\": \"REPRESENTS\",\n      \"OBJECT\": \"Juni Learning\"\n    },\n     {\n      \"SUBJECT\": \"Akshay Kothari\",\n      \"PREDICATE\": \"REPRESENTS\",\n      \"OBJECT\": \"Notion\"\n    },\n    {\n      \"SUBJECT\": \"Steve Fischer\",\n      \"PREDICATE\": \"REPRESENTS\",\n      \"OBJECT\": \"DuckDuckGo\"\n    },\n    {\n      \"SUBJECT\": \"Richard Robinson\",\n      \"PREDICATE\": \"REPRESENTS\",\n      \"OBJECT\": \"Robin AI\"\n    },\n    {\n      \"SUBJECT\": \"Dylan Fox\",\n      \"PREDICATE\": \"REPRESENTS\",\n      \"OBJECT\": \"AssemblyAI\"\n    },\n    {\n      \"SUBJECT\": \"Juni Tutor Bot\",\n      \"PREDICATE\": \"IMPLEMENTS\",\n      \"OBJECT\": \"Claude\"\n    },\n    {\n      \"SUBJECT\": \"Notion AI\",\n      \"PREDICATE\": \"IMPLEMENTS\",\n      \"OBJECT\": \"Claude\"\n    },\n    {\n      \"SUBJECT\": \"DuckAssist\",\n      \"PREDICATE\": \"IMPLEMENTS\",\n      \"OBJECT\": \"Claude\"\n    },\n    {\n      \"SUBJECT\": \"Poe\",\n      \"PREDICATE\": \"IMPLEMENTS\",\n      \"OBJECT\": \"Claude\"\n    },\n    {\n      \"SUBJECT\": \"AssemblyAI\",\n      \"PREDICATE\": \"ALLIES_WITH\",\n      \"OBJECT\": \"Anthropic\"\n    },\n    {\n      \"SUBJECT\": \"AssemblyAI\",\n      \"PREDICATE\": \"USES_TOOL\",\n      \"OBJECT\": \"Anthropic\"\n    }\n  ],\n  \"THEMES\": [\n    {\n      \"AI Assistance\": \"The use of AI models like Claude to provide assistance in various tasks such as summarization, writing, and Q&A.\"\n    },\n    {\n      \"Productivity Enhancement\": \"How AI integrations, especially with Claude, are being used to improve productivity for individuals and businesses.\"\n    },\n    {\n      \"Natural Language Processing\": \"The application of natural language technology to generate human-like responses and understand complex text.\"\n    },\n    {\n      \"Ethical AI\": \"The focus on developing AI systems that are helpful, honest, and harmless.\"\n    }\n  ]\n}\n```",
+    "input_tokens": 2093,
+    "output_tokens": 1237,
+    "timestamp": "2026-01-23T00:00:05.370175"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=v7VTJhkJUUY",
+    "title": "What is Social Engineering in Cyber Security? Explained",
+    "extraction": "Given the limited content of the provided article (\"What is Social Engineering in Cyber Security? Explained\"), the knowledge graph will be quite sparse.\n\n**1. KEY ENTITIES**\n* Social Engineering: \"A cyber security concept discussed in the article\"\n* Cyber Security: \"The field to which Social Engineering belongs\"\n* Google LLC: \"Copyright holder of the content.\"\n\n**2. RELATIONSHIPS**\n* Social Engineering -> SUB_CONCEPT_OF -> Cyber Security\n* Google LLC -> AUTHORED -> \"Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC\"\n\n**3. THEMES**\n* Cyber Security: Protection of computer systems and networks from information disclosure, theft of or damage to their hardware, software, or electronic data, as well as from the disruption or misdirection of the services they provide.\n* Social Engineering (Cyber Security): Psychological manipulation of people into performing actions or divulging confidential information.\n",
+    "input_tokens": 492,
+    "output_tokens": 236,
+    "timestamp": "2026-01-23T00:00:05.468763"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=-BWzt5fXCZI",
+    "title": "- YouTube",
+    "extraction": "Okay, I can analyze this short snippet and extract a knowledge graph according to your instructions.\n\n**1. KEY ENTITIES**\n\n*   YOUTUBE: \"a video-sharing platform\"\n*   GOOGLE LLC: \"company owning YouTube\"\n\n**2. RELATIONSHIPS**\n\n*   GOOGLE LLC -> OWNS -> YOUTUBE\n\n**3. THEMES**\n\n*   Social Media Platforms: Platforms that enable users to create and share content, interact with others, and build online communities.\n*   Content Creation: The process of developing and sharing information or expression through various mediums, often for online distribution.\n",
+    "input_tokens": 480,
+    "output_tokens": 139,
+    "timestamp": "2026-01-23T00:00:06.170623"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=VQqRHNR6lOw",
+    "title": "Do You Actually Understand What 'Socialism' Is?",
+    "extraction": "This article is exceptionally short and lacks substantial content, consisting only of boilerplate YouTube information. Therefore, constructing a meaningful knowledge graph based on it is impossible.\n\nGiven the constraints, I can only represent the entities and relationships directly present (though of limited value):\n\n**1. KEY ENTITIES**\n* GOOGLE LLC: \"copyright holder as per the boilerplate\"\n* YOUTUBE: \"platform hosting the content\"\n\n**2. RELATIONSHIPS**\n* GOOGLE LLC -> MANAGES -> YOUTUBE\n\n**3. THEMES**\n* Copyright: \"Presence of a copyright notice indicating content protection.\"\n",
+    "input_tokens": 490,
+    "output_tokens": 146,
+    "timestamp": "2026-01-23T00:00:06.215813"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=kN1Czs0m1SU",
+    "title": "Build an Electron App in Under 60 Minutes",
+    "extraction": "Okay, I understand. Here's the knowledge graph extracted from the provided text, adhering to your specified rules:\n\n**1. KEY ENTITIES**\n\n*   **Electron:** \"Implied to be a framework or tool used for building applications.\"\n*   **Google LLC:** \"Company that holds copyright.\"\n*   **YouTube:** \"Referenced in the copyright notice.\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> MANAGES -> YouTube\n*   Google LLC -> HOLDS_COPYRIGHT -> YouTube\n*   Electron -> CONTRIBUTED_TO -> App (Implied application being built)\n\n**3. THEMES**\n\n*   Software Development: \"The article discusses building an application.\"\n*   Copyright: \"Mentioned in the copyright notice.\"\n",
+    "input_tokens": 488,
+    "output_tokens": 162,
+    "timestamp": "2026-01-23T00:00:06.587857"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=j14jwhwMWYs",
+    "title": "How To: Install Kazam Screencaster In Ubuntu 11.04 (Desktop Recorder)",
+    "extraction": "Okay, I will extract a knowledge graph from the provided article based on your instructions.\n\n**1. KEY ENTITIES**\n\n*   Kazam Screencaster: \"Desktop Recorder software mentioned in the title\"\n*   Ubuntu 11.04: \"Operating system version Kazam Screencaster is being installed on\"\n*   Google LLC: \"Company holding copyright for YouTube-related content\"\n\n**2. RELATIONSHIPS**\n\n*   Kazam Screencaster -> INSTALLED_ON -> Ubuntu 11.04\n*   Google LLC -> AUTHORED -> YouTube\n*   YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n\n*   Software Installation: \"The process of installing software on an operating system.\"\n*   Desktop Recording: \"The act of recording activity on a computer desktop.\"\n*   Copyright: \"Legal rights protecting creative works.\"\n",
+    "input_tokens": 495,
+    "output_tokens": 185,
+    "timestamp": "2026-01-23T00:00:06.724679"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=VzGeH4hYo_w",
+    "title": "The Greatest Films You Don't Know",
+    "extraction": "Okay, I will create a knowledge graph based on the provided article, following your instructions.\n\n**1. KEY ENTITIES**\n\n*   **YouTube**: \"Platform where the described content is presumably found.\"\n*   **Google LLC**: \"Company identified as owning YouTube.\"\n\n**2. RELATIONSHIPS**\n\n*   `YouTube` -> `PART_OF` -> `Google LLC`\n*   `Google LLC` -> `REPORTS_ON` -> `Terms`\n*   `Google LLC` -> `REPORTS_ON` -> `Privacy Policy`\n*   `Google LLC` -> `REPORTS_ON` -> `Safety`\n\n**3. THEMES**\n\n*   **Copyright**: \"Refers to the legal protection of creative works, as indicated by the 'Copyright' section.\"\n*   **YouTube Content Creation**: \"The article implicitly discusses content creation due to the mention of 'Creator', 'Advertise', and 'Developers'.\"\n*   **Terms of Service**: \"Indicates rules and regulations for using the YouTube platform ('Terms').\"\n*   **Privacy**: \"Refers to the handling of user data ('Privacy Policy').\"\n*   **Safety**: \"Implies guidelines and measures for user safety on the platform ('Safety').\"\n",
+    "input_tokens": 486,
+    "output_tokens": 253,
+    "timestamp": "2026-01-23T00:00:06.980211"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=H5YPIu4DeTs",
+    "title": "Drifta - DSO tailgate kitchen",
+    "extraction": "Given the limited text provided, the knowledge graph will be very basic.\n\n**1. KEY ENTITIES**\n* Drifta: \"DSO tailgate kitchen, the apparent subject of the article (title)\"\n* Google LLC: \"Listed copyright holder\"\n\n**2. RELATIONSHIPS**\n* Google LLC -> CHRONICLES -> Drifta\n* Google LLC -> REPORTS_ON -> \"Terms\"\n* Google LLC -> REPORTS_ON -> \"Privacy Policy\"\n* Google LLC -> REPORTS_ON -> \"Safety\"\n* Google LLC -> REPORTS_ON -> \"Copyright\"\n\n**3. THEMES**\n* Copyright: \"Legal protection of intellectual property\"\n* Privacy: \"Handling of personal data\"\n* Terms of Service: \"Rules for using a service\"\n* Safety: \"Measures to avoid harm\"\n",
+    "input_tokens": 485,
+    "output_tokens": 157,
+    "timestamp": "2026-01-23T00:00:07.082658"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=qY_NoCWW8gU",
+    "title": "Chances Are, Labour Will Never Be In Power Again | Jolyon Maugham QC",
+    "extraction": "Given the article text provided, it's almost impossible to extract any meaningful information. The text is limited to standard boilerplate often found at the bottom of a YouTube video page. However, I will attempt to create a knowledge graph based on the *title* of the article. Please note this is highly speculative and assumes the article content aligns with the title.\n\n**1. KEY ENTITIES**\n\n* Labour: \"Referring to the Labour Party, a political party often associated with social democracy and trade unionism.\"\n* Jolyon Maugham QC: \"Presumably the author of the article, likely providing commentary on the Labour Party.\"\n\n**2. RELATIONSHIPS**\n\n* Jolyon Maugham QC -> REPORTS_ON -> Labour\n* Jolyon Maugham QC -> CLAIMS -> Labour\n\n**3. THEMES**\n\n* Political Commentary: \"Analysis and opinion regarding political entities and their prospects.\"\n* Labour Party Prospects: \"Focuses on the future chances and challenges faced by the Labour Party.\"\n",
+    "input_tokens": 495,
+    "output_tokens": 236,
+    "timestamp": "2026-01-23T00:00:07.298667"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=lelmXaSibrc&feature=player_embedded",
+    "title": "No Digital Facelifts: Thinking the Unthinkable About Open Educational Experiences",
+    "extraction": "Okay, I will analyze the provided article text and extract a knowledge graph according to your specifications.\n\n**1. KEY ENTITIES**\n\n*   GOOGLE LLC: \"Company holding copyright of YouTube, according to the provided text\"\n*   YOUTUBE: \"Platform governed by the terms listed in the text\"\n\n**2. RELATIONSHIPS**\n\n*   GOOGLE LLC -> HAS_STANCE -> \"Privacy Policy & Safety\"\n*   YOUTUBE -> RUNS_ON -> GOOGLE LLC\n*   GOOGLE LLC -> HAS_STANCE -> \"Terms\"\n*   GOOGLE LLC -> HAS_STANCE -> \"Copyright\"\n*   GOOGLE LLC -> HAS_STANCE -> \"Contact us\"\n*   GOOGLE LLC -> HAS_STANCE -> \"Creator\"\n*   GOOGLE LLC -> HAS_STANCE -> \"Advertise\"\n*   GOOGLE LLC -> HAS_STANCE -> \"Developers\"\n*   YOUTUBE -> USES_TOOL -> \"Test new features\"\n\n**3. THEMES**\n\n*   Terms of Service: \"Legal and usage guidelines for a digital platform.\"\n*   Copyright: \"Legal protection of intellectual property.\"\n*   Privacy: \"Practices regarding data collection and user information.\"\n*   Platform Governance: \"Rules and policies that guide a digital platform's operation.\"\n",
+    "input_tokens": 498,
+    "output_tokens": 256,
+    "timestamp": "2026-01-23T00:00:07.487016"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=BBqsVKMYz1I",
+    "title": "- YouTube",
+    "extraction": "Okay, I will analyze the provided text and extract a knowledge graph according to your specifications.\n\n**1. KEY ENTITIES**\n\n*   YOUTUBE: \"A video-sharing platform.\"\n*   GOOGLE LLC: \"The company that owns YouTube.\"\n\n**2. RELATIONSHIPS**\n\n*   YOUTUBE -> OWNED_BY -> GOOGLE LLC\n\n**3. THEMES**\n\n*   Video Sharing: Platform enabling users to upload, view, and share videos.\n*   Copyright: Legal protection for original works of authorship.\n*   Privacy: Policies concerning user data and information.\n*   Terms of Service: Rules and guidelines users must adhere to when using the platform.\n",
+    "input_tokens": 480,
+    "output_tokens": 146,
+    "timestamp": "2026-01-23T00:00:07.615898"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=xF1ZIHt4KzU",
+    "title": "Update & Wood Fibre",
+    "extraction": "Okay, I will create a knowledge graph based on the provided article text, adhering to the specified extraction rules and format.\n\n**1. KEY ENTITIES**\n\n*   YouTube: \"A video-sharing platform.\"\n*   Google LLC: \"The company that owns YouTube.\"\n\n**2. RELATIONSHIPS**\n\n*   YouTube -> OWNED_BY -> Google LLC\n*   Google LLC -> COPYRIGHT -> Google LLC\n\n**3. THEMES**\n\n*   Copyright: \"The legal right granted to the creator of original works.\"\n*   Terms of Service: \"Rules and guidelines that users must agree to in order to use a service.\"\n*   Privacy Policy: \"A document that outlines how a company collects, uses, and protects personal information.\"\n",
+    "input_tokens": 483,
+    "output_tokens": 161,
+    "timestamp": "2026-01-23T00:00:08.019117"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ud_x8W5L8cA&t=53s",
+    "title": "Top 10 Best Knipex Tools!",
+    "extraction": "Okay, I will generate a knowledge graph based on the provided article and adhering to your strict guidelines.\n\n**1. KEY ENTITIES**\n\n*   Knipex: \"Brand of tools featured in the article's title\"\n*   Google LLC: \"Copyright holder listed at the end of the article\"\n*   YouTube: \"Platform referenced in the copyright information\"\n\n**2. RELATIONSHIPS**\n\n*   YouTube -> PART_OF -> Google LLC\n*   YouTube -> REPORTS_ON -> Knipex\n*   Google LLC -> AUTHORED -> Privacy Policy\n*   Google LLC -> AUTHORED -> Safety\n*   Google LLC -> AUTHORED -> Terms\n*   Google LLC -> AUTHORED -> Developers\n*   Google LLC -> AUTHORED -> Advertise\n*   Google LLC -> AUTHORED -> Creator\n*   Google LLC -> AUTHORED -> Contact\n*   Google LLC -> AUTHORED -> Copyright\n\n**3. THEMES**\n\n*   Tools: Centered around the discussion of Knipex tools.\n*   Copyright: Mentioned in the article footer, indicating legal ownership.\n*   Digital Platform: The context of YouTube and Google's services.\n",
+    "input_tokens": 484,
+    "output_tokens": 238,
+    "timestamp": "2026-01-23T00:00:08.442009"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=traOvK4lJ_M",
+    "title": "Figma for Edu: Figma Design 101",
+    "extraction": "Okay, I will analyze the provided article text and extract a knowledge graph based on the given rules and taxonomy.\n\n**1. KEY ENTITIES**\n\n*   FIGMA: \"Design tool mentioned in the title, implying its educational application.\"\n*   FIGMA DESIGN 101: \"The specific educational course or guide focused on Figma.\"\n*   GOOGLE LLC: \"Copyright holder of YouTube, implying its relevance to the platform hosting the information.\"\n\n**2. RELATIONSHIPS**\n\n*   FIGMA DESIGN 101 -> SUB_CONCEPT_OF -> FIGMA\n*   GOOGLE LLC -> AUTHORED -> \"Terms\"\n*   GOOGLE LLC -> AUTHORED -> \"Privacy Policy\"\n*   GOOGLE LLC -> AUTHORED -> \"Safety\"\n*   GOOGLE LLC -> AUTHORED -> \"Copyright\"\n\n**3. THEMES**\n\n*   DESIGN EDUCATION: The use of Figma in an educational context.\n*   INTELLECTUAL PROPERTY: Copyright ownership and associated legal terms.\n*   PLATFORM POLICIES: Terms of service, privacy policies, and safety guidelines of YouTube.\n",
+    "input_tokens": 486,
+    "output_tokens": 226,
+    "timestamp": "2026-01-23T00:00:08.747448"
+  }
+]

@@ -1,0 +1,7 @@
+# Don't let AI read secrets
+.env
+.env.*
+
+# Don't process large data files
+extraction.log
+*.checkpoint.json

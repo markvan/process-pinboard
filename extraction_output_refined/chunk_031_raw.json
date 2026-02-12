@@ -1,0 +1,402 @@
+[
+  {
+    "url": "http://www.youtube.com/watch?v=QNjG92wUMD0&feature=related",
+    "title": "- YouTube",
+    "extraction": "Okay, I will analyze the provided text and create a knowledge graph according to the specified rules.\n\n**1. KEY ENTITIES**\n\n*   YouTube: \"A video-sharing platform\"\n*   Google LLC: \"Company identified as the copyright holder\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> AUTHORED -> YouTube\n\n**3. THEMES**\n\n*   Copyright: \"Ownership and legal rights associated with content creation\"\n*   Terms of Service: \"Legal agreement governing the use of a service\"\n*   Privacy Policy: \"Document outlining how user data is collected and used\"\n*   Safety: \"Measures taken to protect users\"\n",
+    "input_tokens": 480,
+    "output_tokens": 143,
+    "timestamp": "2026-01-23T00:00:08.970909"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=XPeeCyJReZw",
+    "title": "Why mRNA Vaccines Were Insanely Difficult to Make (it took 50 years!)",
+    "extraction": "Given the extremely limited content of the provided article (essentially just YouTube boilerplate), extracting a meaningful knowledge graph is impossible. The article contains almost no substantive information. However, if we were to *assume* the article contains information relevant to the title, here's what a minimal KG *could* look like, acknowledging the extreme limitations:\n\n**1. KEY ENTITIES**\n\n* mRNA Vaccines: \"Vaccines utilizing messenger RNA to stimulate an immune response\"\n\n**2. RELATIONSHIPS**\n\n* mRNA Vaccines -> RESULTED_IN -> 50 years (development time - an inferred relationship based on the title)\n\n**3. THEMES**\n\n* Vaccine Development: The process and challenges involved in creating new vaccines.\n* mRNA Technology: The application of messenger RNA in medical and other fields.\n\n**Caveats:**\n\n* This is heavily inferred based on the title. The actual article text provides no evidence to support these relationships or entities.\n* The lack of content makes it impossible to apply the extraction rules effectively. The relationships and entities are highly generic due to the lack of specifics.\n\nIf more actual article text is provided, I can create a much more detailed and accurate knowledge graph.\n",
+    "input_tokens": 495,
+    "output_tokens": 305,
+    "timestamp": "2026-01-23T00:00:09.080305"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=gReF5xOBrzI",
+    "title": "For mRNA Vaccines, COVID Was Just the Beginning",
+    "extraction": "This article is extremely short and consists primarily of boilerplate. Based on the title alone, here's the best I can do following the rules:\n\n**1. KEY ENTITIES**\n* mRNA Vaccines: \"vaccines that use messenger RNA to create an immune response\"\n* COVID: \"the disease caused by the SARS-CoV-2 virus\"\n\n**2. RELATIONSHIPS**\n* mRNA Vaccines -> REPORTS_ON -> COVID\n\n**3. THEMES**\n* Vaccines: Development and use of vaccines for disease prevention.\n* Biotechnology: Application of biological processes for technological advancements.\n",
+    "input_tokens": 490,
+    "output_tokens": 131,
+    "timestamp": "2026-01-23T00:00:09.242116"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=8Pf-4-kMcQ0&feature=player_embedded",
+    "title": "San Francisco Agile User Group presents \"Retrospectives\" by Chris Sims and Steve Bockman",
+    "extraction": "Given the extremely limited content of the provided article, I will generate a minimal knowledge graph adhering to the instructions:\n\n**1. KEY ENTITIES**\n\n*   San Francisco Agile User Group: \"The organization presenting the event\"\n*   Chris Sims: \"One of the presenters of the 'Retrospectives' event\"\n*   Steve Bockman: \"One of the presenters of the 'Retrospectives' event\"\n*   Retrospectives: \"The topic of the presentation by Chris Sims and Steve Bockman\"\n*   Google LLC: \"Claims copyright over the provided text in 2026\"\n*   YouTube: \"Platform where the provided boilerplate text seems to originate from\"\n\n**2. RELATIONSHIPS**\n\n*   San Francisco Agile User Group -> PRESENTS -> Retrospectives\n*   Chris Sims -> PARTICIPATED_IN -> Retrospectives\n*   Steve Bockman -> PARTICIPATED_IN -> Retrospectives\n*   Google LLC -> CLAIMS -> Copyright\n*   YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n\n*   Agile Software Development: The user group's focus implies relevance to this theme.\n*   Presentations: The article refers to a presentation by specific people.\n*   Copyright: Indicated by the \"Copyright\" notice.\n",
+    "input_tokens": 500,
+    "output_tokens": 277,
+    "timestamp": "2026-01-23T00:00:09.416632"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=IBgVVJMBCgY",
+    "title": "Licensing a House - Part 1 (You Want the Truth?!)",
+    "extraction": "Given the extremely limited content of the article (basically copyright boilerplate), creating a substantial knowledge graph adhering to the extraction rules is impossible. However, I can extract the few available entities and relationships.\n\n**1. KEY ENTITIES**\n* GOOGLE_LLC: \"company identified as the copyright holder\"\n* YOUTUBE: \"platform mentioned in the context of usage terms\"\n\n**2. RELATIONSHIPS**\n* GOOGLE_LLC -> AUTHORED -> \"Privacy Policy\"\n* GOOGLE_LLC -> AUTHORED -> \"Terms\"\n* GOOGLE_LLC -> AUTHORED -> \"Copyright\"\n* YOUTUBE -> PART_OF -> GOOGLE_LLC\n* YOUTUBE -> IMPLEMENTS -> \"Terms\"\n* YOUTUBE -> IMPLEMENTS -> \"Privacy Policy\"\n\n**3. THEMES**\n* COPYRIGHT: \"legal protection of creative works\"\n* PRIVACY: \"management of personal information\"\n* TERMS_OF_SERVICE: \"rules and guidelines for platform usage\"\n",
+    "input_tokens": 490,
+    "output_tokens": 204,
+    "timestamp": "2026-01-23T00:00:09.715038"
+  },
+  {
+    "url": "https://www.vitling.xyz/",
+    "title": "vitling",
+    "extraction": "```json\n{\n  \"ENTITIES\": [\n    {\n      \"Crypt 2\": \"Hyper-unison synthesizer plugin for cold and spacious synth sounds.\"\n    },\n    {\n      \"It Takes A Forest\": \"Generative audio-visual installation at WHOLE Festival.\"\n    },\n    {\n      \"WHOLE Festival\": \"Location of the 'It Takes A Forest' installation.\"\n    },\n    {\n      \"WS2815\": \"Component of 'It Takes A Forest' installation.\"\n    },\n    {\n      \"Arduino\": \"Component of 'It Takes A Forest' installation.\"\n    },\n    {\n      \"Raspberry Pi\": \"Component of 'It Takes A Forest' and 'I Need To Grow Away From These Roots'.\"\n    },\n    {\n      \"C++\": \"Programming language used for 'It Takes A Forest' and 'I Need To Grow Away From These Roots'.\"\n    },\n    {\n      \"Silly Little Rave\": \"Party series at Zur Klappe, Berlin.\"\n    },\n    {\n      \"Zur Klappe\": \"Location of 'Silly Little Rave' party series.\"\n    },\n    {\n      \"80HDJ\": \"Collaborator for 'Silly Little Rave'.\"\n    },\n    {\n      \"Robot Girlfriend\": \"Collaborator for 'Silly Little Rave'.\"\n    },\n    {\n      \"Heath Swedger\": \"Collaborator (music, organisation) for 'Silly Little Rave'.\"\n    },\n    {\n      \"Santo Cielo\": \"Collaborator (graphic design) for 'Silly Little Rave'.\"\n    },\n    {\n      \"I Need To Grow Away From These Roots\": \"Generative audio-visual ambient light sculpture.\"\n    },\n    {\n      \"WS2812B\": \"Component of 'I Need To Grow Away From These Roots'.\"\n    },\n    {\n      \"Silly Little Edits for Silly Little Raves\": \"5-track remix EP.\"\n    },\n    {\n      \"jude.grolfe\": \"Artist for 'Silly Little Edits for Silly Little Raves' cover art.\"\n    },\n    {\n      \"Spaceport Lounge Music EP\": \"4-track EP with 3d-animated music video.\"\n    },\n    {\n      \"Edge Network\": \"Berlin-based label that released Spaceport Lounge Music EP.\"\n    },\n    {\n      \"The Endless Acid Banger\": \"Interactive human-algorithm collaborative jam experience.\"\n    },\n    {\n      \"Typescript\": \"Programming language used for 'The Endless Acid Banger' and 'Autotracker'.\"\n    },\n    {\n      \"WebAudio\": \"Technology used for 'The Endless Acid Banger', 'Autotracker', and 'Triple Saw'.\"\n    },\n    {\n      \"Particles\": \"Experimental particle-collision simulation synthesizer.\"\n    },\n    {\n      \"Gas\": \"Plugin instrument related to 'Particles'.\"\n    },\n    {\n      \"VST3\": \"Plugin format for 'Particles' and 'Crypt'.\"\n    },\n    {\n      \"AU\": \"Plugin format for 'Particles' and 'Crypt'.\"\n    },\n    {\n      \"C++\": \"Programming language used for 'Particles' and 'Crypt'.\"\n    },\n    {\n      \"GPL3\": \"Open source license for 'Particles' and 'Crypt'.\"\n    },\n    {\n      \"Long Walks and Tough Talks\": \"3-track EP.\"\n    },\n    {\n      \"Crypt\": \"Hyper-unison synthesizer plugin.\"\n    },\n    {\n      \"Autotracker\": \"Infinite algorithmic tracker-style chiptune composition.\"\n    },\n    {\n      \"Triple Saw\": \"Infinite generative pattern-based audiovisual composition.\"\n    },\n    {\n      \"The Spirits In This Forest Are Older Than Your Gods\": \"7-track album, part of the 'Bow Church' music project.\"\n    },\n    {\n      \"Bow Church\": \"Music project related to 'The Spirits In This Forest Are Older Than Your Gods'.\"\n    },\n    {\n      \"Humanoids\": \"3d animation, Blender + Makehuman, originally club visuals for Sunday Club.\"\n    },\n    {\n      \"Blender\": \"Software used for 'Humanoids' animation.\"\n    },\n    {\n      \"Makehuman\": \"Software used for 'Humanoids' animation.\"\n    },\n    {\n      \"Sunday Club\": \"Event for which 'Humanoids' were originally created.\"\n    },\n    {\n      \"United We Stream #30: BRENN. X Kake\": \"Event where 'Humanoids' were exhibited.\"\n    },\n    {\n      \"Cosmic Cosmetic Microcosm\": \"2-track single.\"\n    },\n    {\n      \"Dimensional Transport Apparatus\": \"Interactive installation exhibited during Sunday Club.\"\n    },\n    {\n      \"Leon Worden\": \"Collaborator for 'Dimensional Transport Apparatus'.\"\n    },\n    {\n      \"We Meet At The Singularity\": \"Interactive installation at 'Through Whose Eyes' exhibition at KAKE, Berlin.\"\n    },\n    {\n      \"Reinartz\": \"Collaborator for 'We Meet At The Singularity'.\"\n    },\n    {\n      \"Dusk\": \"3-track EP.\"\n    }\n  ],\n  \"RELATIONSHIPS\": [\n    \"It Takes A Forest -> INSTALLED_AT -> WHOLE Festival\",\n    \"It Takes A Forest -> CONSTRUCTED_WITH -> WS2815\",\n    \"It Takes A Forest -> CONSTRUCTED_WITH -> Arduino\",\n    \"It Takes A Forest -> CONSTRUCTED_WITH -> Raspberry Pi\",\n    \"It Takes A Forest -> CONSTRUCTED_WITH -> C++\",\n    \"Silly Little Rave -> PART_OF -> Zur Klappe\",\n    \"Silly Little Rave -> COLLABORATION_WITH -> 80HDJ\",\n    \"Silly Little Rave -> COLLABORATION_WITH -> Robot Girlfriend\",\n    \"Silly Little Rave -> COLLABORATION_WITH -> Heath Swedger\",\n    \"Silly Little Rave -> COLLABORATION_WITH -> Santo Cielo\",\n    \"I Need To Grow Away From These Roots -> CONSTRUCTED_WITH -> WS2812B\",\n    \"I Need To Grow Away From These Roots -> CONSTRUCTED_WITH -> Arduino\",\n    \"I Need To Grow Away From These Roots -> CONSTRUCTED_WITH -> Raspberry Pi\",\n    \"I Need To Grow Away From These Roots -> CONSTRUCTED_WITH -> C++\",\n    \"Silly Little Edits for Silly Little Raves -> AUTHORED -> jude.grolfe\",\n    \"Spaceport Lounge Music EP -> RELEASED_BY -> Edge Network\",\n    \"The Endless Acid Banger -> IMPLEMENTS -> Typescript\",\n    \"The Endless Acid Banger -> IMPLEMENTS -> WebAudio\",\n    \"Particles -> IMPLEMENTS -> VST3\",\n    \"Particles -> IMPLEMENTS -> AU\",\n    \"Particles -> IMPLEMENTS -> C++\",\n    \"Particles -> SUB_CONCEPT_OF -> Gas\",\n    \"Particles -> LICENSE -> GPL3\",\n    \"Crypt -> IMPLEMENTS -> VST3\",\n    \"Crypt -> IMPLEMENTS -> AU\",\n    \"Crypt -> IMPLEMENTS -> C++\",\n    \"Crypt -> LICENSE -> GPL3\",\n    \"Autotracker -> IMPLEMENTS -> Typescript\",\n    \"Autotracker -> IMPLEMENTS -> WebAudio\",\n    \"Triple Saw -> IMPLEMENTS -> WebAudio\",\n    \"The Spirits In This Forest Are Older Than Your Gods -> PART_OF -> Bow Church\",\n    \"Humanoids -> FABRICATED_FROM -> Blender\",\n    \"Humanoids -> FABRICATED_FROM -> Makehuman\",\n    \"Humanoids -> PARTICIPATED_IN -> Sunday Club\",\n    \"Humanoids -> PARTICIPATED_IN -> United We Stream #30: BRENN. X Kake\",\n    \"Dimensional Transport Apparatus -> COLLABORATION_WITH -> Leon Worden\",\n    \"We Meet At The Singularity -> PARTICIPATED_IN -> KAKE\",\n    \"We Meet At The Singularity -> COLLABORATION_WITH -> Reinartz\"\n  ],\n  \"THEMES\": [\n    {\n      \"Generative Art\": \"Creation of artworks using autonomous systems or algorithms.\"\n    },\n    {\n      \"Audio-Visual Installation\": \"Artistic installations combining audio and visual elements.\"\n    },\n    {\n      \"Synthesizer Plugins\": \"Software instruments that emulate synthesizers.\"\n    },\n    {\n      \"Interactive Art\": \"Art that involves audience participation.\"\n    },\n    {\n      \"Open Source Software\": \"Software with source code that is freely available and can be modified and distributed.\"\n    }\n  ]\n}\n```",
+    "input_tokens": 1276,
+    "output_tokens": 1690,
+    "timestamp": "2026-01-23T00:00:09.715830"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=hIXhnWUmMvw",
+    "title": "Shoshana Zuboff on surveillance capitalism | VPRO Documentary",
+    "extraction": "**KEY ENTITIES**\n\n* Shoshana Zuboff: \"Subject of the documentary\"\n* Google LLC: \"Copyright holder\"\n* YouTube: \"Platform for documentary\"\n\n**RELATIONSHIPS**\n\n* YouTube -> MANAGED_BY -> Google LLC\n\n**THEMES**\n\n* Surveillance Capitalism: A potential theme inferred from the title, although not explicitly discussed in the provided text. The documentary likely addresses this concept.\n",
+    "input_tokens": 493,
+    "output_tokens": 95,
+    "timestamp": "2026-01-23T00:00:09.791441"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=Xt6c6r4fbBs",
+    "title": "Ruby Conf 2011 The Well-Grounded Nuby by David A. Black",
+    "extraction": "Okay, I understand. Based on the extremely limited content provided in the article (\"Ruby Conf 2011 The Well-Grounded Nuby by David A. Black About Press Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC\"), here's a knowledge graph extracted according to your rules:\n\n**1. KEY ENTITIES**\n\n*   Ruby Conf 2011: \"A Ruby programming language conference held in 2011.\"\n*   David A. Black: \"Author of 'The Well-Grounded Nuby' presentation at Ruby Conf 2011.\"\n*   The Well-Grounded Nuby: \"Name of a presentation given by David A. Black at Ruby Conf 2011.\"\n*   Google LLC: \"The company that owns YouTube.\"\n\n**2. RELATIONSHIPS**\n\n*   David A. Black -> AUTHORED -> The Well-Grounded Nuby\n*   The Well-Grounded Nuby -> PARTICIPATED_IN -> Ruby Conf 2011\n*   Google LLC -> REPORTS_ON -> YouTube\n\n**3. THEMES**\n\n*   Software Development Conferences: Gatherings focused on specific programming languages or technologies.\n*   Copyright: Legal rights protecting intellectual property.\n",
+    "input_tokens": 492,
+    "output_tokens": 262,
+    "timestamp": "2026-01-23T00:00:10.082455"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=IEfJdtdtEoc",
+    "title": "REVEALED: Trump & Elon Musk's BRUTAL Secret",
+    "extraction": "Given the article's extreme brevity and lack of substantial content, extracting a meaningful knowledge graph is impossible. The provided text is essentially YouTube boilerplate.\n\n**1. KEY ENTITIES**\n*   (None applicable)\n\n**2. RELATIONSHIPS**\n*   (None applicable)\n\n**3. THEMES**\n*   (None applicable)\n\nI am unable to create a knowledge graph from the given text because the content is insufficient. If you provide a different, more substantive article, I can apply the extraction rules and create a high-quality knowledge graph.\n",
+    "input_tokens": 489,
+    "output_tokens": 132,
+    "timestamp": "2026-01-23T00:00:10.219248"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=HOVVoKN5sms&t=331s",
+    "title": "Silent Pump for Diesel Heaters - test / review",
+    "extraction": "Okay, I will analyze the provided article text and generate a knowledge graph according to your specifications.\n\n**1. KEY ENTITIES**\n\n*   Google LLC: \"Entity holding copyright and associated with YouTube platform.\"\n*   YouTube: \"Online video platform where the content is hosted.\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> AUTHORED -> \"Privacy Policy\"\n*   Google LLC -> AUTHORED -> \"Terms\"\n*   Google LLC -> AUTHORED -> \"Safety\"\n*   YouTube -> RUNS_ON -> Google LLC\n\n**3. THEMES**\n\n*   Copyright: A legal right granted to the creator of original works.\n*   Terms of Service: Rules and guidelines that users must agree to in order to use a service.\n*   Privacy: Pertaining to the handling of personal data on an online platform.\n*   Safety: Measures implemented to ensure user wellbeing on the platform.\n",
+    "input_tokens": 490,
+    "output_tokens": 200,
+    "timestamp": "2026-01-23T00:00:10.610587"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_LxkSar_f88&feature=share",
+    "title": "School Bus Converted into Full Time Tiny House - Amazing custom RV!",
+    "extraction": "Okay, I will analyze the provided article and extract a knowledge graph based on your rules.\n\n**1. KEY ENTITIES**\n* YouTube: \"Platform where the video about the school bus conversion is likely hosted.\"\n* Google LLC: \"Entity claiming copyright (© 2026) at the end of the content.\"\n\n**2. RELATIONSHIPS**\n* YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n* Copyright: \"Assertion of ownership of the content, claimed by Google LLC\"\n* User Generated Content: \"Refers to content produced by users, as the video is likely hosted on YouTube\"\n",
+    "input_tokens": 495,
+    "output_tokens": 133,
+    "timestamp": "2026-01-23T00:00:10.637092"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=d4g3cdgoU78&feature=related",
+    "title": "How To Build a Multitouch Table - Part 1",
+    "extraction": "Okay, I will create a knowledge graph based on the provided article and adhering to the specified rules.\n\n**1. KEY ENTITIES**\n\n*   Google LLC: \"Company holding copyright as of 2026\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> HAS_STANCE -> \"Terms\"\n*   Google LLC -> HAS_STANCE -> \"Privacy Policy\"\n*   Google LLC -> HAS_STANCE -> \"Safety\"\n\n**3. THEMES**\n\n*   Copyright: \"Legal protection of intellectual property\"\n*   Terms of Service: \"Rules and guidelines for using a service\"\n*   Privacy: \"Data collection and usage policies\"\n",
+    "input_tokens": 488,
+    "output_tokens": 131,
+    "timestamp": "2026-01-23T00:00:10.822071"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=qoPwPJhESA8&t=66s",
+    "title": "Eptaora",
+    "extraction": "**1. KEY ENTITIES**\n* YouTube: \"a video-sharing service mentioned in the copyright notice\"\n* Google LLC: \"entity holding the copyright, as of 2026\"\n\n**2. RELATIONSHIPS**\n* Google LLC -> AUTHORED -> YouTube\n\n**3. THEMES**\n* Copyright: \"The article pertains to standard copyright legal boilerplate\"\n* Video Sharing: \"the general topic/activity associated with the platform\"\n",
+    "input_tokens": 480,
+    "output_tokens": 93,
+    "timestamp": "2026-01-23T00:00:11.099121"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=zwbs4ej0gpc",
+    "title": "The Web, one huge database ...",
+    "extraction": "Okay, I will analyze the provided article text and extract a knowledge graph according to the given rules.\n\n**1. KEY ENTITIES**\n\n*   Google LLC: \"Owner of YouTube mentioned in the copyright notice.\"\n\n**2. RELATIONSHIPS**\n\n*   YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n\n*   Copyright: \"Legal protection asserted by Google LLC regarding YouTube content.\"\n",
+    "input_tokens": 486,
+    "output_tokens": 89,
+    "timestamp": "2026-01-23T00:00:11.521772"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=6s1n3eTl-0g&feature=channel",
+    "title": "Intel Core i5-655K & Core i7-875K Overclocking Guide (NCIX Tech Tips #70)",
+    "extraction": "This article is too short to create a meaningful knowledge graph. It contains almost no information beyond boilerplate. However, based on the title, here's a minimal extraction:\n\n1. **KEY ENTITIES**\n   * Intel Core i5-655K: \"Intel CPU model discussed in the overclocking guide\"\n   * Intel Core i7-875K: \"Intel CPU model discussed in the overclocking guide\"\n   * Overclocking: \"Technique for increasing CPU clock speed\"\n   * NCIX Tech Tips #70: \"Video series or content series providing tech advice\"\n\n2. **RELATIONSHIPS**\n   * Intel Core i5-655K -> SUB_CONCEPT_OF -> Overclocking\n   * Intel Core i7-875K -> SUB_CONCEPT_OF -> Overclocking\n   * NCIX Tech Tips #70 -> REPORTS_ON -> Intel Core i5-655K\n   * NCIX Tech Tips #70 -> REPORTS_ON -> Intel Core i7-875K\n3. **THEMES**\n   * CPU Overclocking: \"The process of increasing the clock rate of a central processing unit (CPU) in order to make it run faster than its base clock speed.\"\n",
+    "input_tokens": 496,
+    "output_tokens": 232,
+    "timestamp": "2026-01-23T00:00:11.570849"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=1A4pYu7oCNM",
+    "title": "Mercedes SLK R170 front upper control arm and lower balljoints..replacement",
+    "extraction": "Given the very limited content of the provided \"article,\" the knowledge graph will be extremely basic.\n\n**1. KEY ENTITIES**\n* Mercedes SLK R170: \"Car model mentioned in the title as the subject of replacement of front upper control arm and lower balljoints\"\n* Front Upper Control Arm: \"Car part being replaced\"\n* Lower Balljoints: \"Car part being replaced\"\n* YouTube: \"Platform where the content is hosted, implied.\"\n* Google LLC: \"Company that owns YouTube, mentioned in the copyright notice.\"\n\n**2. RELATIONSHIPS**\n* Mercedes SLK R170 -> PART_OF -> Front Upper Control Arm\n* Mercedes SLK R170 -> PART_OF -> Lower Balljoints\n* YouTube -> OWNED_BY -> Google LLC\n\n**3. THEMES**\n* Automotive Repair: \"The article appears to be about replacing parts in a car.\"\n",
+    "input_tokens": 497,
+    "output_tokens": 189,
+    "timestamp": "2026-01-23T00:00:12.121496"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=qoPwPJhESA8",
+    "title": "Eptaora",
+    "extraction": "Given the limited content of the article, a comprehensive knowledge graph cannot be extracted. However, I can extract some basic information based on the provided text and apply the rules outlined.\n\n**1. KEY ENTITIES**\n\n*   GOOGLE_LLC: \"A company indicated as holding copyright, likely related to YouTube.\"\n*   YOUTUBE: \"A platform where the functionality 'How YouTube works' is mentioned.\"\n\n**2. RELATIONSHIPS**\n\n*   GOOGLE_LLC -> REPORTS_ON -> YOUTUBE\n*   GOOGLE_LLC -> CHRONICLES -> \"Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety\"\n\n**3. THEMES**\n\n*   COPYRIGHT: \"Legal protection of intellectual property, indicated by the 'Copyright' notice.\"\n*   PRIVACY: \"The state or condition of being free from being observed or disturbed by other people, indicated by the 'Privacy Policy' notice.\"\n",
+    "input_tokens": 480,
+    "output_tokens": 206,
+    "timestamp": "2026-01-23T00:00:12.123340"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=kI4YIYInou0&feature=player_embedded",
+    "title": "Facebook Edgerank Algorithm Explained",
+    "extraction": "Okay, I will analyze the provided article and extract a knowledge graph following your specifications.\n\n**1. KEY ENTITIES**\n\n*   Facebook Edgerank Algorithm: \"Algorithm used by Facebook to determine what content users see in their news feeds.\"\n*   Google LLC: \"Owner of Youtube\"\n\n**2. RELATIONSHIPS**\n\n*   YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n\n*   Search Engine Optimization: Techniques around content creation and algorithmic ranking\n*   Social Media: Interaction on social networking platforms.\n",
+    "input_tokens": 487,
+    "output_tokens": 127,
+    "timestamp": "2026-01-23T00:00:12.124625"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=mWHdxN86n0Q",
+    "title": "Ruby on Rails + Cygwin + Windows Vista",
+    "extraction": "Given the extremely limited content of the article (\"About Press Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC\"), extracting a meaningful knowledge graph is challenging. The text consists mostly of boilerplate and copyright information. However, based on the title and limited content, I can construct a very basic graph.\n\n**1. KEY ENTITIES**\n* Ruby on Rails: \"A web application framework\"\n* Cygwin: \"A Unix-like environment and command-line interface for Windows\"\n* Windows Vista: \"An operating system developed by Microsoft\"\n* Google LLC: \"Organization that owns YouTube\"\n* YouTube: \"A video sharing platform\"\n\n**2. RELATIONSHIPS**\n* Google LLC -> MANAGES -> YouTube\n\n**3. THEMES**\n* Software Development: Web application development tools and environments.\n* Operating Systems: Microsoft Windows Vista.\n* Copyright:  Indicated by the presence of \"Copyright\" and \"© 2026\".\n",
+    "input_tokens": 488,
+    "output_tokens": 240,
+    "timestamp": "2026-01-23T00:00:12.171797"
+  },
+  {
+    "url": "https://www.youtube.com/watch?time_continue=1&v=-W77154J0-w",
+    "title": "Danny Dyer calls David Cameron 'a twat' over Brexit",
+    "extraction": "Okay, I will analyze the provided article extract and create a knowledge graph based on the specified rules.\n\n**1. KEY ENTITIES**\n* Danny Dyer: \"Called David Cameron a twat\"\n* David Cameron: \"Criticized by Danny Dyer\"\n* Brexit: \"Topic of Danny Dyer's criticism of David Cameron\"\n\n**2. RELATIONSHIPS**\n* Danny Dyer -> CRITICIZES -> David Cameron\n* Danny Dyer -> REPORTS_ON -> Brexit\n\n**3. THEMES**\n* Political Criticism: Expression of disapproval towards political figures and events.\n* Brexit: The United Kingdom's withdrawal from the European Union.\n",
+    "input_tokens": 491,
+    "output_tokens": 137,
+    "timestamp": "2026-01-23T00:00:12.272402"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2NLRoeq-0k0",
+    "title": "Makita Guide Rail Tips: Trimming Splinter-guard & Bonus Tip",
+    "extraction": "Okay, I understand the instructions. Based on the provided article text, here's the extracted knowledge graph:\n\n**1. KEY ENTITIES**\n\n*   Makita: \"Mentioned in the title as part of a guide rail system\"\n*   Guide Rail: \"Mentioned in the title, a component for guiding tools.\"\n*   Splinter-guard: \"Mentioned in the title, a feature being trimmed\"\n*   YouTube: \"Where the video is hosted\"\n*   Google LLC: \"Copyright holder of the YouTube platform.\"\n\n**2. RELATIONSHIPS**\n\n*   Makita -> PART_OF -> Guide Rail\n*   Guide Rail -> HAS_PART -> Splinter-guard\n*   YouTube -> OWNED_BY -> Google LLC\n*   YouTube -> REPORTS_ON -> Makita Guide Rail Tips\n\n**3. THEMES**\n\n*   Tool Usage: \"Techniques and tips for using a tool guide rail system.\"\n*   Video Content: \"Content shared on a platform related to DIY tools\"\n*   Copyright: \"Legal protection of intellectual property\"\n",
+    "input_tokens": 493,
+    "output_tokens": 214,
+    "timestamp": "2026-01-23T00:00:12.767304"
+  },
+  {
+    "url": "https://www.youtube.com/shorts/l-RFJHgtmTk",
+    "title": "Before you continue to YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"A video-sharing platform.\",\n    \"Google\": \"The company that owns and operates YouTube.\",\n    \"Cookies\": \"Small text files used to track and store information about user activity.\",\n    \"Data\": \"Information collected about users and their activities on YouTube.\",\n    \"Ad\": \"Advertisements shown on YouTube.\",\n    \"g.co/privacytools\": \"A Google web address for managing privacy settings.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"YouTube -> PART_OF -> Google\",\n    \"Google -> USES_TOOL -> Cookies\",\n    \"Google -> USES_TOOL -> Data\",\n    \"Google -> REPORTS_ON -> YouTube\",\n    \"Cookies -> USED_FOR -> Delivering and maintaining Google services\",\n    \"Cookies -> USED_FOR -> Tracking outages and protect against spam, fraud and abuse\",\n    \"Cookies -> USED_FOR -> Measuring audience engagement and site statistics\",\n    \"Google -> USES_TOOL -> Cookies\",\n    \"Google -> USES_TOOL -> Data\",\n    \"Google -> REPORTS_ON -> YouTube\",\n    \"Cookies -> USED_FOR -> Developing and improve new services\",\n    \"Cookies -> USED_FOR -> Deliver and measure the effectiveness of Ads\",\n    \"Cookies -> USED_FOR -> Show personalised content\",\n    \"Cookies -> USED_FOR -> Show personalised ads\"\n  ],\n  \"THEMES\": {\n    \"Data Privacy\": \"Concerns about the collection and use of personal information by online platforms.\",\n    \"Personalized Advertising\": \"The practice of targeting ads to users based on their browsing history and other data.\",\n    \"Cookies and Tracking\": \"The use of cookies and other technologies to monitor user activity online.\",\n    \"User Experience Customization\": \"Adjusting the user's experience based on collected data.\"\n  }\n}\n```",
+    "input_tokens": 1247,
+    "output_tokens": 417,
+    "timestamp": "2026-01-23T00:00:13.097868"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=5w25oJ67C1I",
+    "title": "I Maybe Found a Unicorn Sharpening Stone - Sharpal Diamond Sharpening Stone Review",
+    "extraction": "Okay, I will analyze the article and extract a knowledge graph according to the provided rules.\n\n**1. KEY ENTITIES**\n\n*   Sharpal Diamond Sharpening Stone: \"The product being reviewed in the article.\"\n*   Google LLC: \"Copyright holder of the YouTube content.\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> COPYRIGHT -> YouTube\n\n**3. THEMES**\n\n*   Product Review: Assessment of a specific product's quality and functionality.\n*   Copyright: Legal protection of intellectual property.\n",
+    "input_tokens": 499,
+    "output_tokens": 119,
+    "timestamp": "2026-01-23T00:00:13.550540"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=DmvHZ4omB2A",
+    "title": "Why The Prime Meridian Isn't At 0º",
+    "extraction": "Okay, I can analyze the provided article and extract a knowledge graph according to your specifications.\n\n**1. KEY ENTITIES**\n\n*   **Prime Meridian**: \"Central meridian of the earth, historically used as the 0° line of longitude.\"\n*   **0º**: \"Zero degrees longitude, ideally the Prime Meridian location.\"\n*   **Google LLC**: \"Company holding copyright.\"\n*   **YouTube**: \"A video sharing platform\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> COPYRIGHT -> YouTube\n*   YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n\n*   **Copyright**: Protection of intellectual property rights.\n*   **Longitude**: Geographical coordinate specifying the east–west position of a point on the Earth's surface.\n*   **Geodesy**: Science concerned with the measurement and representation of the Earth.\n",
+    "input_tokens": 487,
+    "output_tokens": 194,
+    "timestamp": "2026-01-23T00:00:13.587215"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=N8C9tw2ompo",
+    "title": "Drifta - camper kitchen setup, and new DOT factory",
+    "extraction": "Okay, I've analyzed the provided article. Given its limited content, the resulting knowledge graph will be quite small.\n\n**1. KEY ENTITIES**\n* Drifta: \"Mentioned in the title, suggesting it's a camper kitchen setup brand or product.\"\n* DOT factory: \"Mentioned in the title alongside Drifta, indicating a potential new factory related to Drifta or the camper kitchen setup.\"\n* Google LLC: \"Listed as the copyright holder at the end of the text.\"\n* YouTube: \"Mentioned in the boilerplate as part of YouTube works/features\"\n**2. RELATIONSHIPS**\n* Drifta -> PART_OF -> camper kitchen setup\n* Google LLC -> AUTHORED -> \"Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026\"\n\n**3. THEMES**\n* Camper Kitchen Setup: The main product category or subject of the article, seemingly related to Drifta.\n* Manufacturing: Implied by the mention of a \"DOT factory\".\n* Copyright: Related to copyright notice at the bottom of the page\n",
+    "input_tokens": 491,
+    "output_tokens": 246,
+    "timestamp": "2026-01-23T00:00:13.596247"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=sajo00L4xyg",
+    "title": "June Reveals The Secret Behind Homemade Chili Oil | Delish",
+    "extraction": "Okay, I will analyze the provided \"Delish\" article and extract a knowledge graph based on your instructions.\n\n**1. KEY ENTITIES**\n\n*   **Homemade Chili Oil**: \"The central product/topic discussed in the article.\"\n\n**2. RELATIONSHIPS**\n\n*   (None applicable based on the limited content of the provided article.)\n\n**3. THEMES**\n\n*   **Cooking**: The theme of food preparation is implied by the title.\n*   **Recipes**: The implication of a recipe or instructions for creating \"Homemade Chili Oil\".\n",
+    "input_tokens": 493,
+    "output_tokens": 124,
+    "timestamp": "2026-01-23T00:00:13.617048"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=nOEw9iiopwI&feature=player_embedded#!",
+    "title": "Google Chrome Developer Tools: 12 Tricks to Develop Quicker",
+    "extraction": "Okay, I will analyze the provided article text, focusing on extracting a knowledge graph according to your specifications.\n\n**1. KEY ENTITIES**\n\n*   Google Chrome Developer Tools: \"A suite of web development and debugging tools.\"\n*   Google LLC: \"Copyright holder as of 2026.\"\n*   YouTube: \"Platform mentioned in the boilerplate footer\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> AUTHORED -> Google Chrome Developer Tools\n*   Google LLC -> OWNS -> YouTube\n\n**3. THEMES**\n\n*   Web Development: The article's focus, hinted at by the mention of Google Chrome Developer Tools\n*   Copyright: Mentioned because of copyright notice.\n",
+    "input_tokens": 493,
+    "output_tokens": 156,
+    "timestamp": "2026-01-23T00:00:13.735348"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2Qef1m1N9r0",
+    "title": "Make Your Mercedes Ride, Handle & Feel Brand New For Super Cheap. Game Changing Miracle Tool!",
+    "extraction": "Okay, I will analyze the provided article text based on your guidelines and create a knowledge graph.\n\n**1. KEY ENTITIES**\n\n*   Mercedes: \"Implied, the brand of car the article focuses on improving.\"\n*   Google LLC: \"Company stated in the copyright notice.\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> COPYRIGHT -> Article\n\n**3. THEMES**\n\n*   Automotive Maintenance: Improvement and potential restoration of Mercedes vehicles.\n*   Advertising: The article is likely an advertisement or marketing material (inferred from the title) for a tool or product.\n*   Copyright: Protection of intellectual property.\n",
+    "input_tokens": 501,
+    "output_tokens": 150,
+    "timestamp": "2026-01-23T00:00:13.951516"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=gcdX6pZc1mo",
+    "title": "First steps with LinuxCNC",
+    "extraction": "This article is too short and contains only boilerplate content. It's impossible to extract a meaningful knowledge graph.\n",
+    "input_tokens": 484,
+    "output_tokens": 30,
+    "timestamp": "2026-01-23T00:00:14.328492"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=tjHOLtouElA",
+    "title": "Start Using CSS Grid Layouts Today – Rachel Andrew | Render 2017",
+    "extraction": "Given the extremely limited content of the provided article text, the resulting knowledge graph will be sparse. It primarily consists of copyright and contact information.\n\n**1. KEY ENTITIES**\n\n* Google LLC: \"Owner of YouTube and presumably responsible for the copyright of the YouTube content.\"\n* Rachel Andrew: \"Presenter/Speaker at Render 2017, presumably the author who advocates using CSS Grid Layouts.\"\n* CSS Grid Layouts: \"The topic of Rachel Andrew's presentation at Render 2017.\"\n* Render 2017: \"A conference where Rachel Andrew presented on CSS Grid Layouts.\"\n* YouTube: \"Platform hosting the article content and relevant links.\"\n\n**2. RELATIONSHIPS**\n\n* Google LLC -> OWNS -> YouTube\n* Rachel Andrew -> AUTHORED -> CSS Grid Layouts (Implied: Presentation on CSS Grid Layouts)\n* Rachel Andrew -> PARTICIPATED_IN -> Render 2017\n* CSS Grid Layouts -> SUB_CONCEPT_OF -> CSS (Implied)\n* YouTube -> USES_TOOL -> CSS (Implied)\n\n**3. THEMES**\n\n* Web Development: Practices, tutorials, and techniques for building web applications. (Implied)\n* CSS: Technology to style web pages and improve UI and UX of web applications. (Implied)\n* Copyright: Regulations that protect owner's expression of ideas.\n",
+    "input_tokens": 494,
+    "output_tokens": 300,
+    "timestamp": "2026-01-23T00:00:14.380454"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=5-fc4Tlgmro&list=PLVEEucA9MYhOu89CX8H3MBZqayTbcCTMr",
+    "title": "LangChain Crash Course - All You Need to Know to Build Powerful Apps with LLMs",
+    "extraction": "Given the extremely limited content in the provided \"article,\" the extraction will be minimal and somewhat speculative, based on typical interpretations of the elements present.\n\n1. **KEY ENTITIES**\n   * LangChain: \"A tool for building applications with LLMs.\"\n   * LLMs: \"Large Language Models, the type of AI LangChain is designed to work with.\"\n   * Google LLC: \"Copyright holder of YouTube as indicated at the end.\"\n\n2. **RELATIONSHIPS**\n   * LangChain -> USES_TOOL -> LLMs\n   * YouTube -> PART_OF -> Google LLC\n\n3. **THEMES**\n   * LLM Application Development: Building software using Large Language Models.\n   * Copyright: Legal protection of intellectual property.\n",
+    "input_tokens": 498,
+    "output_tokens": 167,
+    "timestamp": "2026-01-23T00:00:14.763687"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=7A3z7E45lqQ",
+    "title": "Painless 3-Way Wiring",
+    "extraction": "Given the extremely limited and boilerplate-heavy content of the provided article, generating a meaningful knowledge graph adhering to the strict extraction rules is impossible. The article essentially consists of copyright and legal information from YouTube and Google. No relevant entities or relationships can be extracted.\n\n1.  **KEY ENTITIES**\n\n    *   None\n2.  **RELATIONSHIPS**\n\n    *   None\n3.  **THEMES**\n\n    *   Copyright: \"Legal protection of intellectual property.\"\n    *   Privacy: \"Policies regarding user data.\"\n    *   Terms of Service: \"Rules and regulations governing the use of a service.\"\n",
+    "input_tokens": 483,
+    "output_tokens": 152,
+    "timestamp": "2026-01-23T00:00:14.766169"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_pvZFrOYNyY",
+    "title": "Driving The Best New Work Truck That Toyota Won’t Sell You",
+    "extraction": "Okay, I will analyze the provided article excerpt and extract a knowledge graph according to the specified rules.\n\n**1. KEY ENTITIES**\n\n*   Toyota: \"Mentioned as a truck manufacturer.\"\n*   Google LLC: \"Listed at the bottom in relation to copyright.\"\n*   YouTube: \"Platform where the 'About Press Copyright' notice is present.\"\n\n**2. RELATIONSHIPS**\n\n*   YouTube -> MANAGED_BY -> Google LLC\n*   Google LLC -> CLAIMS -> \"© 2026\"\n\n**3. THEMES**\n\n*   Copyright: Pertaining to intellectual property and usage rights.\n*   Automotive Industry: Focusing on truck manufacturing (specifically Toyota).\n",
+    "input_tokens": 493,
+    "output_tokens": 148,
+    "timestamp": "2026-01-23T00:00:15.226292"
+  },
+  {
+    "url": "https://www.youtube.com/@mastermechanicaldesign",
+    "title": "Before you continue to YouTube",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"YouTube\": \"Video-sharing platform that uses cookies and data.\",\n    \"Google\": \"The company that delivers and maintains services related to YouTube.\",\n    \"Cookies\": \"Small text files used to track user activity and preferences on YouTube.\",\n    \"Data\": \"Information collected about users' activity on YouTube, used for various purposes.\",\n    \"Personalised Content\": \"YouTube content tailored to user preferences, settings and past activity.\",\n    \"Personalised Ads\": \"Advertisements displayed on YouTube that are tailored to user preferences, settings and past activity.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"YouTube -> USES_TOOL -> Cookies\",\n    \"YouTube -> USES_TOOL -> Data\",\n    \"Google -> MANAGES -> YouTube\",\n    \"YouTube -> DEPENDS_ON -> Cookies\",\n    \"YouTube -> DEPENDS_ON -> Data\",\n    \"YouTube -> USES -> Data\",\n    \"YouTube -> USES -> Cookies\"\n  ],\n  \"THEMES\": {\n    \"Data Privacy\": \"The use of user data and cookies by YouTube and Google, and options for managing privacy settings.\",\n    \"Personalization\": \"The tailoring of content and ads based on user data and preferences on YouTube.\",\n    \"Advertising\": \"The use of cookies and data to deliver and measure the effectiveness of ads on YouTube.\"\n  }\n}\n```",
+    "input_tokens": 1247,
+    "output_tokens": 312,
+    "timestamp": "2026-01-23T00:00:15.293729"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=QxvbYraUDeM",
+    "title": "Solar Pv on a Slate Roof",
+    "extraction": "Given the extremely limited content of the article, it's challenging to extract a meaningful knowledge graph. The text primarily consists of boilerplate copyright and legal information. However, I can infer a minimal graph based on the title.\n\n**1. KEY ENTITIES**\n\n* SOLAR PV: \"Solar Photovoltaic technology for generating electricity\"\n* SLATE ROOF: \"A roof constructed using slate tiles\"\n\n**2. RELATIONSHIPS**\n\n* SOLAR PV -> MOUNTS_TO -> SLATE ROOF\n\n**3. THEMES**\n\n* Renewable Energy: \"The use of sustainable energy sources like solar power.\"\n* Roofing Technology: \"Materials and techniques involved in constructing and maintaining roofs.\"\n",
+    "input_tokens": 484,
+    "output_tokens": 160,
+    "timestamp": "2026-01-23T00:00:15.347679"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=GhABWQC3YDs",
+    "title": "DNA and RNA - Overview of DNA and RNA",
+    "extraction": "This is an extremely short article. Given the constraints, I will provide a knowledge graph based on the available information.\n\n**1. KEY ENTITIES:**\n\n* DNA: \"Deoxyribonucleic acid, a molecule that carries genetic instructions.\" (Implicit based on title)\n* RNA: \"Ribonucleic acid, a molecule important in coding, decoding, regulation and expression of genes.\" (Implicit based on title)\n* Google LLC: \"Company that owns YouTube.\" (Based on copyright notice)\n\n**2. RELATIONSHIPS:**\n\n* Google LLC -> AUTHORED -> YouTube\n* DNA -> SUB_CONCEPT_OF -> Nucleic Acid (Inferred)\n* RNA -> SUB_CONCEPT_OF -> Nucleic Acid (Inferred)\n\n**3. THEMES:**\n\n* Genetics: \"The study of heredity and the variation of inherited characteristics.\"\n* Molecular Biology: \"Branch of biology that deals with the molecular basis of biological activity.\"\n* Copyright: \"Legal protection of intellectual property.\"\n",
+    "input_tokens": 487,
+    "output_tokens": 219,
+    "timestamp": "2026-01-23T00:00:15.786540"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=TQYsbhfrNj8&t=67s",
+    "title": "Tuef Mix 23 Teknivals NIQUE LES FLICS Low 2",
+    "extraction": "Given the extremely limited and boilerplate-heavy content of the provided article, the extraction of a meaningful knowledge graph is severely constrained. However, adhering to the provided rules, here's the best possible extraction:\n\n**1. KEY ENTITIES**\n* Google LLC: \"Company claiming copyright in 2026\"\n* Tuef Mix 23 Teknivals NIQUE LES FLICS Low 2: \"Title of the content\"\n* YouTube: \"Platform hosting the content\"\n\n**2. RELATIONSHIPS**\n* Google LLC -> CLAIMS -> \"Copyright\"\n* YouTube -> HOSTS -> \"Tuef Mix 23 Teknivals NIQUE LES FLICS Low 2\"\n\n**3. THEMES**\n* Copyright: \"Legal protection of intellectual property\"\n* Online Video Platforms: \"Platforms for sharing videos online\"\n",
+    "input_tokens": 489,
+    "output_tokens": 170,
+    "timestamp": "2026-01-23T00:00:15.961605"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=f_A9t5RFxMY&feature=player_embedded#at=64",
+    "title": "Event Eye",
+    "extraction": "Okay, I will analyze the provided article text and construct a knowledge graph according to your specifications.\n\n**1. KEY ENTITIES**\n*   GOOGLE_LLC: \"The company mentioned as holding the copyright in 2026.\"\n\n**2. RELATIONSHIPS**\n*   GOOGLE_LLC -> REPORTS_ON -> \"YouTube works\"\n*   GOOGLE_LLC -> REPORTS_ON -> \"Test new features\"\n*   GOOGLE_LLC -> REPORTS_ON -> \"Privacy Policy\"\n*   GOOGLE_LLC -> REPORTS_ON -> \"Terms\"\n*   GOOGLE_LLC -> REPORTS_ON -> \"Developers\"\n*   GOOGLE_LLC -> REPORTS_ON -> \"Advertise\"\n*   GOOGLE_LLC -> REPORTS_ON -> \"Creator\"\n*   GOOGLE_LLC -> REPORTS_ON -> \"Contact us\"\n*   GOOGLE_LLC -> REPORTS_ON -> \"Copyright\"\n*   GOOGLE_LLC -> REPORTS_ON -> \"Safety\"\n\n**3. THEMES**\n*   Copyright: \"Intellectual property protection.\"\n*   Privacy: \"Data Protection and User rights\"\n*   Terms of Service: \"Agreements of service usage.\"\n*   Advertising: \"Promoting content or products.\"\n*   Content Creation: \"Developing new youtube content\"\n*   Software Development: \"Building and improving YouTube platform\"\n",
+    "input_tokens": 480,
+    "output_tokens": 254,
+    "timestamp": "2026-01-23T00:00:16.056752"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=eA5BM7CE5-8",
+    "title": "- YouTube",
+    "extraction": "Okay, I will analyze the provided article text and extract a knowledge graph based on your instructions.\n\n**1. KEY ENTITIES**\n\n*   YouTube: \"A video-sharing platform.\"\n*   Google LLC: \"The company that owns YouTube.\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> OWNS -> YouTube\n\n**3. THEMES**\n\n*   Video Sharing: Platforms and tools for sharing video content.\n*   Copyright: Legal protection for creators' original works.\n*   Terms of Service: Agreements that define the rules for using a service.\n*   Privacy Policy: Document outlining how user data is handled.\n",
+    "input_tokens": 480,
+    "output_tokens": 139,
+    "timestamp": "2026-01-23T00:00:16.731344"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=qiADDG6MeCc",
+    "title": "- YouTube",
+    "extraction": "Okay, I've analyzed the provided text according to your specifications. Here's the extracted knowledge graph:\n\n**1. KEY ENTITIES**\n\n*   YouTube: \"Video-sharing platform mentioned in the title.\"\n*   Google LLC: \"Company that owns YouTube; listed in the copyright notice.\"\n\n**2. RELATIONSHIPS**\n\n*   Google LLC -> OWNS -> YouTube\n\n**3. THEMES**\n\n*   Copyright: The notice indicates copyright protection of YouTube's content.\n*   Terms of Service: Mentioned in the navigation; implies a contractual agreement for users.\n*   Privacy: Mentioned in the navigation; relates to user data handling.\n",
+    "input_tokens": 480,
+    "output_tokens": 147,
+    "timestamp": "2026-01-23T00:00:16.823972"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=NftbLZi8-CE",
+    "title": "Install Snow Leopard Mac OS X on a PC with iBoot & MultiBeast - Part II",
+    "extraction": "Okay, I will analyze the provided article text and extract a knowledge graph based on the given rules.\n\n**1. KEY ENTITIES**\n\n*   Snow Leopard: \"Mac OS X operating system\"\n*   Mac OS X: \"Operating System by Apple\"\n*   PC: \"Personal Computer\"\n*   iBoot: \"Tool used in the installation process\"\n*   MultiBeast: \"Tool used in the installation process\"\n*   Google LLC: \"Company holding copyright for YouTube content\"\n*   YouTube: \"Platform where the content is hosted\"\n\n**2. RELATIONSHIPS**\n\n*   Snow Leopard -> PART_OF -> Mac OS X\n*   Snow Leopard -> IMPLEMENTS -> Mac OS X\n*   Snow Leopard -> USES_TOOL -> iBoot\n*   Snow Leopard -> USES_TOOL -> MultiBeast\n*   YouTube -> MANAGES -> Google LLC\n\n**3. THEMES**\n\n*   Operating System Installation: Installing an OS on specific hardware.\n*   Software Tools: Use of utilities for specific processes (installation)\n*   Copyright: Google LLC holds copyright for YouTube content.\n",
+    "input_tokens": 496,
+    "output_tokens": 229,
+    "timestamp": "2026-01-23T00:00:17.579560"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=GFdEO2VYENs&feature=relmfu",
+    "title": "Boost Your Wireless Using An Old Router",
+    "extraction": "Given the extremely limited content of the provided article (essentially a copyright notice), constructing a substantial and meaningful knowledge graph is impossible. However, I can extract the few entities present and suggest some potential relationships based on reasonable assumptions.\n\n**1. KEY ENTITIES**\n\n*   YouTube: \"A video-sharing platform\"\n*   Google LLC: \"A technology company, presumably the owner of YouTube\"\n\n**2. RELATIONSHIPS**\n\n*   YouTube -> PART_OF -> Google LLC (Based on the copyright notice, it's highly likely YouTube is a property of Google LLC)\n*   Google LLC -> MANAGES -> YouTube (Assuming Google LLC is responsible for the operation of YouTube)\n\n**3. THEMES**\n\n*   Copyright: \"The legal protection of intellectual property, indicated by the copyright notice.\"\n*   Terms of Service: \"Agreements that users must adhere to, implied by the presence of 'Terms' in the copyright section.\"\n*   Privacy: \"The handling of user data, implied by the presence of 'Privacy Policy' in the copyright section.\"\n",
+    "input_tokens": 488,
+    "output_tokens": 256,
+    "timestamp": "2026-01-23T00:00:17.680190"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=yG6dSiQcFj4",
+    "title": "Permissions in Portugal vs Cabins, Yurts & Wooden Houses (English)",
+    "extraction": "Okay, I will analyze the provided article and extract a knowledge graph based on the given rules and format.\n\n**1. KEY ENTITIES**\n* YouTube: \"Platform mentioned in the boilerplate copyright section, representing a video-sharing service.\"\n* Google LLC: \"Company holding the copyright, signifying ownership of YouTube.\"\n\n**2. RELATIONSHIPS**\n* Google LLC -> OWNS -> YouTube\n\n**3. THEMES**\n* Copyright: \"Indicates the legal protection of intellectual property within the context of the article's boilerplate.\"\n* Terms of Service: \"Indicates the rules and guidelines that govern the use of YouTube.\"\n* Privacy Policy: \"Indicates the document that outlines how user data is collected, used, and protected by YouTube.\"\n",
+    "input_tokens": 495,
+    "output_tokens": 178,
+    "timestamp": "2026-01-23T00:00:17.694715"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=bNJn0q3po6Q",
+    "title": "How to make Lao Gan Ma Chili Crisp AT HOME | My Homemade CHILI CRISP Oil Recipe! | Marion's Kitchen",
+    "extraction": "Okay, I will analyze the article according to the provided extraction rules and output the knowledge graph in the specified format.\n\n**1. KEY ENTITIES**\n* Lao Gan Ma Chili Crisp: \"A brand of chili sauce, used as a central ingredient for homemade chili crisp\"\n* Chili Crisp Oil: \"The product being replicated in the homemade recipe\"\n* Marion's Kitchen: \"The name of the YouTube channel where the recipe is presented\"\n* Google LLC: \"Company owning Youtube. The copyright of the youtube video belongs to them.\"\n\n**2. RELATIONSHIPS**\n* Marion's Kitchen -> AUTHORED -> How to make Lao Gan Ma Chili Crisp AT HOME | My Homemade CHILI CRISP Oil Recipe!\n* How to make Lao Gan Ma Chili Crisp AT HOME | My Homemade CHILI CRISP Oil Recipe! -> REPORTS_ON -> Lao Gan Ma Chili Crisp\n* How to make Lao Gan Ma Chili Crisp AT HOME | My Homemade CHILI CRISP Oil Recipe! -> REPORTS_ON -> Chili Crisp Oil\n* Google LLC -> COPYRIGHT -> How to make Lao Gan Ma Chili Crisp AT HOME | My Homemade CHILI CRISP Oil Recipe!\n\n**3. THEMES**\n* Cooking: A set of instruction to fabricate a food item.\n* Replication: Emulating a food product at home.\n* Copyright: Intellectual property laws applied to content.\n",
+    "input_tokens": 503,
+    "output_tokens": 294,
+    "timestamp": "2026-01-23T00:00:17.706895"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=zqZu6fnLES4&feature=related",
+    "title": "IPSOTEK - Tag and Track",
+    "extraction": "**1. KEY ENTITIES**\n* IPSOTEK: \"Article Title\"\n* Google LLC: \"Copyright holder\"\n* YouTube: \"Service mentioned in copyright notice\"\n\n**2. RELATIONSHIPS**\n* YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n* Copyright: Mentioned in the context of a copyright notice, suggesting ownership and rights.\n* Technology: The article title suggests that IPSOTEK is a technology related to tagging and tracking.\n",
+    "input_tokens": 484,
+    "output_tokens": 100,
+    "timestamp": "2026-01-23T00:00:18.077771"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=7EmboKQH8lM&list=PLUxszVpqZTNShoypLQW9a4dEcffsoZT4k&index=2&t=2625s",
+    "title": "Clean Code - Uncle Bob / Lesson 1",
+    "extraction": "Okay, I will analyze the provided article text and extract a knowledge graph following your instructions.\n\n**1. KEY ENTITIES**\n\n*   **Clean Code**: \"The central topic, presumably referring to software development practices promoting code readability and maintainability.\"\n*   **Uncle Bob**: \"Nickname, presumably for Robert C. Martin, a well-known figure in software development, often associated with the concept of Clean Code.\"\n*   **Google LLC**: \"The company that owns YouTube, mentioned in the copyright notice.\"\n*   **YouTube**: \"The platform hosting the content. Mentioned under the terms of service\"\n\n**2. RELATIONSHIPS**\n\n*   Uncle Bob -> ADVOCATES -> Clean Code (Implied, based on common association)\n*   YouTube -> PART_OF -> Google LLC\n\n**3. THEMES**\n\n*   **Software Development**: The implied general area of discussion.\n*   **Code Quality**: The main aspect of software development addressed.\n",
+    "input_tokens": 486,
+    "output_tokens": 226,
+    "timestamp": "2026-01-23T00:00:18.570132"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=yqedu_lxcv4",
+    "title": "Kazam Review - Linux Free Screen Recorder",
+    "extraction": "Given the extremely limited text provided, it's difficult to create a robust knowledge graph. However, I will follow the instructions and extract what's possible.\n\n**1. KEY ENTITIES**\n\n*   Kazam: \"Linux Free Screen Recorder, the subject of the review\"\n*   Linux: \"Operating System Kazam runs on\"\n*   Google LLC: \"Copyright holder in 2026\"\n*   YouTube: \"Mentioned in the context of copyright and terms of service\"\n\n**2. RELATIONSHIPS**\n\n*   Kazam -> RUNS_ON -> Linux\n*   Google LLC -> REPORTS_ON -> YouTube\n*   Google LLC -> AUTHORED -> \"Privacy Policy\"\n*   Google LLC -> AUTHORED -> \"Terms\"\n\n**3. THEMES**\n\n*   Screen Recording: \"The general concept associated with Kazam\"\n*   Software Review: \"The overall nature of the provided text implies a review\"\n*   Copyright: \"Legal protection associated with Google LLC's property\"\n",
+    "input_tokens": 488,
+    "output_tokens": 206,
+    "timestamp": "2026-01-23T00:00:18.570779"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=jvLnt-upfzQ&feature=related",
+    "title": "- YouTube",
+    "extraction": "Okay, I will analyze the provided article and extract a knowledge graph according to your instructions.\n\n**1. KEY ENTITIES**\n*   YouTube: \"A video-sharing platform.\"\n*   Google LLC: \"The owner of YouTube\"\n\n**2. RELATIONSHIPS**\n*   YouTube -> OWNED_BY -> Google LLC\n\n**3. THEMES**\n*   Online Video Platform: A website enabling the sharing and consumption of video content.\n*   Copyright: Legal rights protecting creators' original works.\n*   Terms of Service: Rules governing use of a service.\n*   Privacy Policy: Document outlining how user data is handled.\n*   Advertising: Promotion of products/services.\n",
+    "input_tokens": 480,
+    "output_tokens": 151,
+    "timestamp": "2026-01-23T00:00:18.571328"
+  },
+  {
+    "url": "https://www.youtube.com/user/LehnerChristoph/videos",
+    "title": "Before you continue to YouTube",
+    "extraction": "```json\n{\n  \"KEY ENTITIES\": {\n    \"YouTube\": \"A video-sharing platform owned by Google.\",\n    \"Google\": \"Technology company that owns YouTube\",\n    \"Cookies\": \"Small text files stored on a user's computer to track their activity.\",\n    \"Data\": \"Information collected about user behavior and preferences.\",\n    \"Ads\": \"Advertisements displayed to users on YouTube.\",\n    \"Non-personalised content\": \"Content that is not customized to an individual user's preferences.\",\n    \"Personalised content\": \"Content customized based on a user's past activity and preferences.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"YouTube -> RUNS_ON -> Cookies\",\n    \"YouTube -> RUNS_ON -> Data\",\n    \"Google -> MANAGES -> YouTube\",\n    \"YouTube -> USES_TOOL -> Cookies\",\n    \"YouTube -> USES_TOOL -> Data\",\n    \"Ads -> PART_OF -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Data Privacy\": \"Concerns the proper handling and security of user data.\",\n    \"Personalized Advertising\": \"Displaying advertisements tailored to individual user interests and behaviors.\",\n    \"Cookies and Tracking\": \"The use of cookies to track user activity for various purposes, including personalization and advertising.\"\n  }\n}\n```",
+    "input_tokens": 1247,
+    "output_tokens": 291,
+    "timestamp": "2026-01-23T00:00:18.834082"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=UOXiq7DAZwQ",
+    "title": "Hieronymus Bosch Art Documentary with Brian Sewell",
+    "extraction": "Okay, I will analyze the provided article and extract a knowledge graph based on your instructions.\n\n**1. KEY ENTITIES**\n\n*   Hieronymus Bosch: \"Subject of the art documentary\"\n*   Brian Sewell: \"Presenter of the art documentary\"\n\n**2. RELATIONSHIPS**\n\n*   Brian Sewell -> REPORTS_ON -> Hieronymus Bosch\n\n**3. THEMES**\n\n*   Art Documentary: A documentary film focused on art.\n",
+    "input_tokens": 491,
+    "output_tokens": 94,
+    "timestamp": "2026-01-23T00:00:19.142790"
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "url": "http://www.youtube.com/watch?v=zqZu6fnLES4&feature=related",
+    "title": "IPSOTEK - Tag and Track - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"IPSOTEK\": \"Tag and Track technology\",\n    \"UK\": \"Location of tracking\",\n    \"YouTube\": \"Platform for video\"\n  },\n  \"RELATIONSHIPS\": [\n    \"IPSOTEK -> TRACKS -> UK citizens\",\n    \"YouTube -> AUTHORED -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Surveillance Technology\": \"Use of technology to track individuals, raising privacy concerns.\",\n    \"Privacy Concerns\": \"The potential for misuse of personal information obtained through tracking technologies.\"\n  }\n}\n```",
+    "input_tokens": 561,
+    "output_tokens": 123,
+    "timestamp": "2026-01-24T01:47:19.199120"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=UOXiq7DAZwQ",
+    "title": "Hieronymus Bosch Art Documentary with Brian Sewell - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Hieronymus Bosch\": \"Early Netherlandish painter known for fantastic imagery...\",\n    \"Brian Sewell\": \"Art documentary host...\",\n    \"Google LLC\": \"Owner of YouTube...\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Brian Sewell -> AUTHORED -> Hieronymus Bosch Art Documentary\",\n    \"Google LLC -> MANAGES -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Early Netherlandish Painting\": \"Art movement and style associated with Hieronymus Bosch.\"\n  }\n}\n```",
+    "input_tokens": 568,
+    "output_tokens": 114,
+    "timestamp": "2026-01-24T01:47:19.300333"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=GsyhGHUEt-k",
+    "title": "Emojli: Behind the Scenes and Why You Should Never Build An App - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Emojli\": \"emoji-only messenger\",\n    \"Matt Gray\": \"Gave a talk about Emojli\",\n    \"Electromagnetic Field\": \"UK hacker camp\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Matt Gray -> PRESENTED_AT -> Electromagnetic Field\",\n    \"Matt Gray -> AUTHORED -> Emojli\"\n  ],\n  \"THEMES\": {\n    \"Mobile App Development\": \"Building and launching of emoji-only messenger\",\n    \"Emoji Communication\": \"Using emojis for messaging\"\n  }\n}\n```",
+    "input_tokens": 571,
+    "output_tokens": 111,
+    "timestamp": "2026-01-24T01:47:19.324331"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=6uSnF6IuWIw",
+    "title": "JUnit 5 Tutorial - Crash Course - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"JUnit 5\": \"comprehensive intro to JUnit 5...\",\n    \"Marco Codes\": \"brand-new episode of Marco Codes...\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {\n    \"Software Testing\": \"The content focuses on JUnit 5, a popular framework for unit testing in Java.\"\n  }\n}\n```",
+    "input_tokens": 566,
+    "output_tokens": 73,
+    "timestamp": "2026-01-24T01:47:19.340323"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ndFFgJhrUhQ",
+    "title": "Textinator and Building macOS Apps with Python - Talk Python to Me Ep.383 - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Python\": \"amazing powers...\",\n    \"macOS\": \"Building macOS Apps...\",\n    \"Textinator\": \"Talk Python to Me Ep.383\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Textinator -> PART_OF -> Talk Python to Me\",\n    \"macOS -> USES_TOOL -> Python\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"macOS App Development\": \"Creating applications for macOS using Python\",\n    \"Python Packaging\": \"Deploying Python applications with native OS capabilities\"\n  }\n}\n```",
+    "input_tokens": 575,
+    "output_tokens": 132,
+    "timestamp": "2026-01-24T01:47:19.613229"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=7EmboKQH8lM&list=PLUxszVpqZTNShoypLQW9a4dEcffsoZT4k&index=2&t=2625s",
+    "title": "Clean Code - Uncle Bob / Lesson 1 - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Uncle Bob\": \"famous software developer\",\n    \"Robert Cecil Martin\": \"also known as Uncle Bob\",\n    \"Google LLC\": \"company mentioned in the copyright notice\",\n    \"YouTube\": \"platform hosting the video\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Robert Cecil Martin -> AUTHORED -> Clean Code\",\n    \"Robert Cecil Martin -> ALIAS_OF -> Uncle Bob\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Clean Code\": \"Practices for writing maintainable and readable code.\",\n    \"Software Development\": \"The process of creating and maintaining software applications.\",\n    \"Programming\": \"The process of designing, writing, testing, and maintaining the source code of computer programs.\"\n  }\n}\n```",
+    "input_tokens": 566,
+    "output_tokens": 180,
+    "timestamp": "2026-01-24T01:47:19.616449"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=YJPu_TNedTs&t=3342s",
+    "title": "Technical Neglect: Kelvin Henney - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Kelvin Henney\": \"Software developer and speaker on technical debt.\",\n    \"YouTube\": \"Video-sharing platform.\",\n    \"Google LLC\": \"Owns YouTube.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Kelvin Henney -> AUTHORED -> Unmanaged technical debt weighs down many codebases\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Technical Debt\": \"Unmanaged technical debt weighs down many codebases, exerting drag on their schedules.\",\n    \"Software Development\": \"Related to the process of creating and maintaining codebases.\"\n  }\n}\n```",
+    "input_tokens": 564,
+    "output_tokens": 141,
+    "timestamp": "2026-01-24T01:47:19.791734"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=7fwytA5r2Mw",
+    "title": "How To Make &quot;Proto-Putty&quot; (Modified Oogoo) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Proto-Putty\": \"\\\"Modified Oogoo\\\"\",\n    \"YouTube\": \"Video platform hosting the tutorial\",\n    \"Google LLC\": \"Owner of YouTube\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Proto-Putty -> SUB_CONCEPT_OF -> Oogoo\",\n    \"YouTube -> AUTHORED -> Proto-Putty\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"DIY\": \"Creating objects using accessible materials and techniques.\",\n    \"Tutorial\": \"Instructional video demonstrating how to create something.\",\n    \"Materials Science\": \"Properties and application of a substance that can be molded and hardened.\"\n  }\n}\n```",
+    "input_tokens": 569,
+    "output_tokens": 149,
+    "timestamp": "2026-01-24T01:47:19.940959"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=cGUf34IB3V8",
+    "title": "How to Install Adobe Flash Player on ANY Android Device! - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Adobe Flash Player\": \"software for viewing multimedia, executing rich Internet applications, and streaming video and audio.\",\n    \"Android\": \"mobile operating system.\",\n    \"Jelly Bean\": \"version of the Android operating system.\",\n    \"Ice Cream Sandwich\": \"version of the Android operating system.\",\n    \"Google LLC\": \"owns YouTube\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Jelly Bean -> PART_OF -> Android\",\n    \"Ice Cream Sandwich -> PART_OF -> Android\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Software Installation\": \"process of installing software on a device\",\n    \"Mobile Operating Systems\": \"operating systems for mobile devices such as smartphones and tablets\"\n  }\n}\n```",
+    "input_tokens": 571,
+    "output_tokens": 182,
+    "timestamp": "2026-01-24T01:47:20.380852"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=h8fNZ1NmBEQ",
+    "title": "Making Classic Chinese Stir Fried Sticky Rice - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Melissa King\": \"Chef making Chinese sticky rice\",\n    \"Chinese Sticky Rice\": \"Popular dish for the holidays\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Melissa King -> AUTHORED -> Chinese Sticky Rice\"\n  ],\n  \"THEMES\": {\n    \"Cooking\": \"Preparation of food\",\n    \"Chinese Cuisine\": \"Culinary traditions originating from China\"\n  }\n}\n```",
+    "input_tokens": 567,
+    "output_tokens": 89,
+    "timestamp": "2026-01-24T01:47:20.978995"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ih0EqxsTBq8",
+    "title": "The Schiit Modi 3 DAC is a $99 bargain - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Schiit Modi 3 DAC\": \"A $99 D/A converter...\",\n    \"Schiit Audio\": \"Californian hi-fi manufacturer\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Schiit Modi 3 DAC -> PART_OF -> Schiit Audio\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Audio Technology\": \"Focus on D/A converters and hi-fi equipment.\"\n  }\n}\n```",
+    "input_tokens": 566,
+    "output_tokens": 97,
+    "timestamp": "2026-01-24T01:47:21.044560"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=6UsHHOCH4q8",
+    "title": "Tobacco: Last Week Tonight with John Oliver (HBO) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"John Oliver\": \"Host of Last Week Tonight\",\n    \"Tobacco industry\": \"Subject of regulations and marketing restrictions\",\n    \"US\": \"Country where smoking rates have dropped\"\n  },\n  \"RELATIONSHIPS\": [\n    \"John Oliver -> AUTHORED -> \\\"Tobacco: Last Week Tonight with John Oliver (HBO)\\\"\",\n    \"Tobacco industry -> PART_OF -> US\"\n  ],\n  \"THEMES\": {\n    \"Tobacco Regulation\": \"Efforts to control the tobacco industry through regulations and marketing restrictions.\",\n    \"Smoking Rates\": \"The prevalence of smoking in a population, and trends in its increase or decrease.\"\n  }\n}\n```",
+    "input_tokens": 568,
+    "output_tokens": 153,
+    "timestamp": "2026-01-24T01:47:21.673941"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=wmSgv9A_ZqM",
+    "title": "- YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"videos and music that you love, upload original content and share it all with friends, family and the world\"\n  },\n  \"RELATIONSHIPS\": [\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Video Sharing\": \"Platform for uploading, sharing and viewing videos.\",\n    \"Content Creation\": \"Enables users to create and publish original content.\"\n  }\n}\n```",
+    "input_tokens": 548,
+    "output_tokens": 101,
+    "timestamp": "2026-01-24T01:47:21.893663"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=AZVsL1SSuGs",
+    "title": "An Intro to Video Editing with Kdenlive Part 1: Installing Kdenlive and Walkthrough - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Kdenlive\": \"layout of Kdenlive\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {\n    \"Video Editing\": \"Using Kdenlive for video editing.\"\n  }\n}\n```",
+    "input_tokens": 577,
+    "output_tokens": 43,
+    "timestamp": "2026-01-24T01:47:21.998005"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=1Fs4SfVSsLk",
+    "title": "How to Make a Battery Protection Circuit (over-discharge protection) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Lithium Battery\": \"battery protection circuit\",\n    \"YouTube\": \"How YouTube works\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Lithium Battery -> PART_OF -> Battery Protection Circuit\"\n  ],\n  \"THEMES\": {\n    \"Electronics\": \"Building circuits for battery protection.\"\n  }\n}\n```",
+    "input_tokens": 573,
+    "output_tokens": 74,
+    "timestamp": "2026-01-24T01:47:22.111074"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=OuOdkjMLFKA",
+    "title": "How to connect flexible tap connectors 2019 | flexi tap tails - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"YouTube works\",\n    \"Google LLC\": \"© 2026 Google LLC\",\n    \"flexible tap connectors\": \"Flexible tap connectors are not always simple to connect to pipes\",\n    \"½ BSP male or female threaded end\": \"they often come with a ½ BSP male or female threaded end\"\n  },\n  \"RELATIONSHIPS\": [\n    \"flexible tap connectors -> PART_OF -> pipes\",\n    \"Google LLC -> PART_OF -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Plumbing\": \"Connecting flexible tap connectors to pipes.\",\n    \"Instructional Video\": \"How to connect flexible tap connectors\"\n  }\n}\n```",
+    "input_tokens": 571,
+    "output_tokens": 144,
+    "timestamp": "2026-01-24T01:47:22.126374"
+  },
+  {
+    "url": "https://www.youtube.com/watch?t=400&v=F2Hj_fyKwhc",
+    "title": "- YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"videos and music that you love...\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {}\n}\n```",
+    "input_tokens": 548,
+    "output_tokens": 42,
+    "timestamp": "2026-01-24T01:47:22.400149"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=MrZRxjWY_ms",
+    "title": "Battery Tool Experiments:  Converting 120V Tools to Battery Power / NiCd to Lithium - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"Platform hosting the video.\",\n    \"Google LLC\": \"Company owning YouTube.\",\n    \"MAKITA 18V\": \"Specific battery connector mentioned\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Google LLC -> OWNS -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Battery Conversion\": \"The process of converting power tools to run on battery power.\",\n    \"Power Tools\": \"Tools powered by an external source, often electricity or batteries.\"\n  }\n}\n```",
+    "input_tokens": 576,
+    "output_tokens": 112,
+    "timestamp": "2026-01-24T01:47:22.407071"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=7EmboKQH8lM&t=2628s",
+    "title": "Clean Code - Uncle Bob / Lesson 1 - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Uncle Bob\": \"famous...\",\n    \"Robert Cecil Martin\": \"Uncle Bob...\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Robert Cecil Martin -> ALIAS_OF -> Uncle Bob\",\n    \"Google LLC -> MANAGES -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Clean Code\": \"Coding better world together\",\n    \"Software Development\": \"Master lessons\"\n  }\n}\n```",
+    "input_tokens": 566,
+    "output_tokens": 95,
+    "timestamp": "2026-01-24T01:47:22.467168"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=y0zHvzSEE-w&feature=youtu.be",
+    "title": "All you need to know about getting residency in Portugal - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Portugal\": \"country in Europe\",\n    \"Tig James\": \"person who works with British In Portugal\",\n    \"British In Portugal\": \"organization assisting British citizens moving to Portugal\",\n    \"Google LLC\": \"company mentioned in the YouTube footer\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Tig James -> REPRESENTS -> British In Portugal\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Residency in Portugal\": \"Information about obtaining residency in Portugal, specifically for people looking to move to and live in Portugal.\",\n    \"Moving to Portugal\": \"The process of relocating to Portugal as a British citizen\"\n  }\n}\n```",
+    "input_tokens": 570,
+    "output_tokens": 165,
+    "timestamp": "2026-01-24T01:47:22.528578"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=FFKvaLEPfCM&feature=related",
+    "title": "На краю земли (Full HD) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"Platform for video content.\",\n    \"Google LLC\": \"Organization stated in the footer.\",\n    \"На краю земли\": \"Известнейший мульт про мытарства небольшого семейства на горной пограничной заставе\"\n  },\n  \"RELATIONSHIPS\": [\n    \"На краю земли -> PART_OF -> YouTube\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Animation\": \"The content is an animated cartoon (мульт).\",\n    \"Border Life\": \"The animation depicts the struggles of a small family at a mountain border outpost (горной пограничной заставе).\"\n  }\n}\n```",
+    "input_tokens": 548,
+    "output_tokens": 143,
+    "timestamp": "2026-01-24T01:47:22.644319"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=dXxQ0LR-3Hg&t=332s",
+    "title": "Chat with Multiple PDFs | LangChain App Tutorial in Python (Free LLMs and Embeddings) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"LangChain App\": \"App for chatting with multiple PDFs\",\n    \"Python\": \"Programming language used in the tutorial\",\n    \"ChatGPT API\": \"API used in the LangChain App\",\n    \"Huggingface Language Models\": \"Language models used in the LangChain App\",\n    \"YouTube\": \"Platform hosting the tutorial\",\n    \"Google LLC\": \"Copyright holder\"\n  },\n  \"RELATIONSHIPS\": [\n    \"LangChain App -> USES_TOOL -> ChatGPT API\",\n    \"LangChain App -> USES_TOOL -> Huggingface Language Models\"\n  ],\n  \"THEMES\": {\n    \"PDF Processing\": \"The LangChain App allows interaction with multiple PDF files\",\n    \"Language Models\": \"The tutorial leverages language models for chat functionality.\",\n    \"Software Development\": \"Building a LangChain App using Python.\",\n    \"Tutorial\": \"Educational content for creating a LangChain application\"\n  }\n}\n```",
+    "input_tokens": 577,
+    "output_tokens": 213,
+    "timestamp": "2026-01-24T01:47:22.814348"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=QR8qsygs1Kw",
+    "title": "Adjustable switch mode power supply tutorial - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Adjustable switch mode power supply\": \"A power supply that can be adjusted.\",\n    \"DC-DC converters\": \"Converters that convert DC voltage from one level to another.\",\n    \"LM2678\": \"A specific component used in building a high current adjustable power supply.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Adjustable switch mode power supply -> USES_TOOL -> LM2678\",\n    \"Adjustable switch mode power supply -> PART_OF -> DC-DC converters\"\n  ],\n  \"THEMES\": {\n    \"Power Supplies\": \"Devices that supply electrical power to an electrical load.\",\n    \"Electronics\": \"The branch of physics and technology concerned with the design of circuits using transistors and microchips, and with the behavior and movement of electrons in a semiconductor.\"\n  }\n}\n```",
+    "input_tokens": 567,
+    "output_tokens": 193,
+    "timestamp": "2026-01-24T01:47:22.882228"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=hnHjrz_inQU",
+    "title": "Measuring the flatness of a surface with a laser and a webcam to microns over large surfaces. - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Laser\": \"Used to measure surface flatness.\",\n    \"Webcam\": \"Used in conjunction with a laser to measure surface flatness with micron-level accuracy.\",\n    \"Google LLC\": \"Copyright holder.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Webcam -> USES_TOOL -> Laser\"\n  ],\n  \"THEMES\": {\n    \"Surface Flatness Measurement\": \"Using a laser and webcam to measure surface flatness with micron-level accuracy.\",\n    \"Image Sensor Technology\": \"Leveraging image sensor technology for accurate measurement devices.\"\n  }\n}\n```",
+    "input_tokens": 579,
+    "output_tokens": 133,
+    "timestamp": "2026-01-24T01:47:23.026255"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=zX6F_l_KreM",
+    "title": "The £60 Aldi Espresso Machine - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Aldi Espresso Machine\": \"cheap espresso machine\",\n    \"YouTube\": \"video platform\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Aldi Espresso Machine -> PART_OF -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Coffee Machines\": \"Espresso machines and their functionality.\",\n    \"Consumer Goods\": \"Affordable and inexpensive products.\"\n  }\n}\n```",
+    "input_tokens": 563,
+    "output_tokens": 87,
+    "timestamp": "2026-01-24T01:47:23.064244"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=PQhVTzPnPo4",
+    "title": "Man at Arms - Illegal Techno Mix #1 - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Man at Arms\": \"DJ from Germany\",\n    \"Mad Club Soest\": \"Club in Germany\",\n    \"Google LLC\": \"Company mentioned in the footer\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Man at Arms -> LOCATED_IN -> Germany\",\n    \"Man at Arms -> PERFORMED_AT -> Mad Club Soest\"\n  ],\n  \"THEMES\": {\n    \"Techno Music\": \"Illegal Techno Mix\",\n    \"DJ Mix\": \"Live recording of a DJ set\"\n  }\n}\n```",
+    "input_tokens": 558,
+    "output_tokens": 99,
+    "timestamp": "2026-01-24T01:47:24.094165"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=6mhj-j0z-fk&desktop_uri=%2Fwatch%3Fv%3D6mhj-j0z-fk&app=desktop",
+    "title": "Noam Chomsky (2014) &quot;How to Ruin an Economy; Some Simple Ways&quot; - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Noam Chomsky\": \"spoke at Third Boston Symposium on...\",\n    \"Leigha Cohen Video Production\": \"©2014 Leigha Cohen Video Production http://www.leighacohenvideo.com/\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Noam Chomsky -> AUTHORED -> \\\"How to Ruin an Economy; Some Simple Ways\\\"\"\n  ],\n  \"THEMES\": {}\n}\n```",
+    "input_tokens": 574,
+    "output_tokens": 82,
+    "timestamp": "2026-01-24T01:47:24.279859"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=HcCgV0dSoAM",
+    "title": "Holocaust Survivor DEMOLISHES Israel&#39;s Final Solution - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Holocaust Survivor\": \"Survivor making claims about Gaza\",\n    \"Gaza\": \"Location of alleged Holocaust\",\n    \"Israel\": \"Country accused of designing a Final Solution\",\n    \"Final Solution\": \"Term used to describe Israel's actions\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Holocaust Survivor -> CRITICIZES -> Israel\",\n    \"Holocaust Survivor -> HAS_STANCE ->  \\\"What’s happening in Gaza is a Holocaust & what’s being designed by Israel is the Final Solution\\\"\",\n    \"Israel -> DESIGNED -> Final Solution\",\n    \"Gaza -> IS_SUBJECT_OF -> \\\"Holocaust\\\"\"\n  ],\n  \"THEMES\": {\n    \"Holocaust Comparison\": \"Drawing parallels between the Holocaust and the situation in Gaza.\",\n    \"Political Criticism\": \"Criticism of Israel's policies and actions.\"\n  }\n}\n```",
+    "input_tokens": 571,
+    "output_tokens": 193,
+    "timestamp": "2026-01-24T01:47:24.471397"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=1b7RN3Nryis&feature=player_embedded",
+    "title": "Je Deviens DJ en 3 Jours - Blip Festival Tokyo 2011 - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Blip Festival Tokyo 2011\": \"Music festival held in Tokyo in 2011.\",\n    \"YouTube\": \"Video sharing platform.\",\n    \"Google LLC\": \"Technology company that owns YouTube.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Blip Festival Tokyo 2011 -> PART_OF -> Tokyo\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Music Festivals\": \"Organized events featuring live musical performances.\",\n    \"Copyright\": \"Legal right granted to the creator of original works.\",\n    \"Privacy Policy\": \"Document outlining how personal data is handled.\",\n    \"Terms of Service\": \"Rules that one must agree to in order to use a service.\"\n  }\n}\n```",
+    "input_tokens": 568,
+    "output_tokens": 164,
+    "timestamp": "2026-01-24T01:47:25.118177"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=xz2Cwnoey2U",
+    "title": "6x CNC Controller for FluidNC Firmware - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"FluidNC\": \"Firmware for CNC controllers.\",\n    \"CNC controller\": \"A device used to control Computer Numerical Control machines.\",\n    \"YouTube\": \"Video sharing platform.\",\n    \"Google LLC\": \"Owns YouTube\"\n  },\n  \"RELATIONSHIPS\": [\n    \"CNC controller -> USES_TOOL -> FluidNC\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"CNC Technology\": \"The use of computers to control machine tools.\"\n  }\n}\n```",
+    "input_tokens": 565,
+    "output_tokens": 112,
+    "timestamp": "2026-01-24T01:47:25.162668"
+  },
+  {
+    "url": "https://www.youtube.com/results?search_query=janja+garnbret",
+    "title": "Untitled",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"How YouTube works\",\n    \"Google LLC\": \"© 2026 Google LLC\"\n  },\n  \"RELATIONSHIPS\": [],\n  \"THEMES\": {}\n}\n```",
+    "input_tokens": 518,
+    "output_tokens": 38,
+    "timestamp": "2026-01-24T01:47:25.171216"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=50HsOJuvaKY&list=RDkWNHvIt9ryk&index=3",
+    "title": "Vitalic - Stamina (Official Video) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Vitalic\": \"Musician and artist\",\n    \"Stamina\": \"Song by Vitalic\",\n    \"Rave Age\": \"Forthcoming album by Vitalic\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Stamina -> PART_OF -> Rave Age\",\n    \"Vitalic -> AUTHORED -> Stamina\",\n    \"Vitalic -> AUTHORED -> Rave Age\"\n  ],\n  \"THEMES\": {\n    \"Music Video\": \"A visual representation of a musical work.\",\n    \"Electronic Music\": \"A genre of music commonly associated with Vitalic's work.\"\n  }\n}\n```",
+    "input_tokens": 565,
+    "output_tokens": 116,
+    "timestamp": "2026-01-24T01:47:25.366875"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=c7azCNlbY4s&NR=1&feature=fvwp",
+    "title": "Soul Train Line You Plus Me Undisputed Truth.mpg - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Soul Train\": \"Line dance show.\",\n    \"You Plus Me\": \"Song title.\",\n    \"Undisputed Truth\": \"Artist.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"You Plus Me -> PERFORMED_BY -> Undisputed Truth\",\n    \"You Plus Me -> FEATURED_IN -> Soul Train\"\n  ],\n  \"THEMES\": {\n    \"Line Dance\": \"A choreographed dance with a repeated sequence of steps.\",\n    \"Disco\": \"A genre of dance music popular in the 1970s.\"\n  }\n}\n```",
+    "input_tokens": 541,
+    "output_tokens": 107,
+    "timestamp": "2026-01-24T01:47:25.598543"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=-CyBJn3jsRE&feature=related",
+    "title": "A Taste Of Honey - Do It Good (1979) - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"A Taste of Honey\": \"Musical group\",\n    \"Do It Good\": \"Song by A Taste of Honey\",\n    \"1979\": \"Year of the song's release\",\n    \"YouTube\": \"Video sharing platform\",\n    \"Google LLC\": \"Company that owns YouTube\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Do It Good -> AUTHORED -> A Taste of Honey\",\n    \"Do It Good -> PART_OF -> 1979\",\n    \"YouTube -> PART_OF -> Google LLC\"\n  ],\n  \"THEMES\": {\n    \"Music\": \"Audio art and form\"\n  }\n}\n```",
+    "input_tokens": 534,
+    "output_tokens": 115,
+    "timestamp": "2026-01-24T01:47:25.757564"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_JOWlyYdn6Q",
+    "title": "Meet London&#39;s One-Legged Rib Man - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Mark Gevaux\": \"London's One-Legged Rib Man\",\n    \"London\": \"City where Mark Gevaux makes pork ribs\",\n    \"Google LLC\": \"Copyright holder\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Mark Gevaux -> FABRICATED_FROM -> Pork Ribs\",\n    \"Mark Gevaux -> LOCATED_IN -> London\"\n  ],\n  \"THEMES\": {\n    \"Food\": \"Focus on the creation and location of pork ribs.\",\n    \"Personal Circumstances\": \"Reference to Mark Gevaux's accident and career change.\"\n  }\n}\n```",
+    "input_tokens": 565,
+    "output_tokens": 117,
+    "timestamp": "2026-01-24T01:47:26.308578"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=Aewr_RbBhVQ",
+    "title": "Cheap and Easy Teleprompter for Videobloggers - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"Press Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC\",\n    \"Google LLC\": \"© 2026 Google LLC\",\n    \"Teleprompter\": \"make a quick and cheap teleprompter system for videoblogging using a CD case, some black paper, and either a smartphone...\",\n    \"Smartphone\": \"make a quick and cheap teleprompter system for videoblogging using a CD case, some black paper, and either a smartphone...\",\n    \"CD case\": \"using a CD case, some black paper, and either a smartphone...\",\n    \"Black paper\": \"using a CD case, some black paper, and either a smartphone...\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Teleprompter -> CONSTRUCTED_WITH -> CD case\",\n    \"Teleprompter -> CONSTRUCTED_WITH -> Black paper\",\n    \"Teleprompter -> CONSTRUCTED_WITH -> Smartphone\"\n  ],\n  \"THEMES\": {\n    \"Videoblogging\": \"How to make a quick and cheap teleprompter system for videoblogging\"\n  }\n}\n```",
+    "input_tokens": 567,
+    "output_tokens": 246,
+    "timestamp": "2026-01-24T01:47:26.499985"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=dK9TPs_yUz8&feature=feedf",
+    "title": "SOMEONE_SHOULD_TELL_THIS_GIRL_THAT_THIS_CAN&#39;T_BE_DONE.wmv - YouTube",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"YouTube\": \"SOMEONE_SHOULD_TELL_THIS_GIRL_THAT_THIS_CAN'T_BE_DONE.wmv - YouTube\",\n    \"Google LLC\": \"© 2026 Google LLC\",\n    \"Wolfteam hack\": \"whoever sells wolfteam hack give me his number plz (in dubai)\",\n    \"Dubai\": \"in dubai\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Google LLC -> MANAGES -> YouTube\"\n  ],\n  \"THEMES\": {\n    \"Copyright\": \"Implied focus on copyright terms.\",\n    \"Privacy\": \"Implied discussion of user privacy.\",\n    \"Online Gaming\": \"The mention of 'Wolfteam hack' suggests a connection to online gaming and potential cheating.\"\n  }\n}\n```",
+    "input_tokens": 546,
+    "output_tokens": 145,
+    "timestamp": "2026-01-24T01:47:26.698647"
+  },
+  {
+    "url": "http://www.chavetejo.com/properties/large-farm-with-ruin-to-restore-unique-natural-pond-2-wells-greenhouse-and-rural-barn-has-temporary-accommodation-near-ferreira-do-zezere/",
+    "title": "Untitled",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Chavetejo - Imobiliária\": \"Founded in 2007, with the main intention of providing an excellent and personalized service.\",\n    \"BoopIT\": \"Powered Chavetejo - Imobiliária in 2024.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Chavetejo - Imobiliária -> FOUNDED -> 2007\",\n    \"Chavetejo - Imobiliária -> SUBSIDIZED -> BoopIT\"\n  ],\n  \"THEMES\": {\n    \"Real Estate\": \"Company providing excellent and personalized service in the foreign market.\"\n  }\n}\n```",
+    "input_tokens": 547,
+    "output_tokens": 117,
+    "timestamp": "2026-01-24T01:47:28.656103"
+  },
+  {
+    "url": "https://www.mitol.si/applications/industrial/assembly-and-others/sandwich-panel-manufacture/",
+    "title": "Sandwich panel manufacture - Mitol",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Sandwich Panel\": \"Subject of manufacture\",\n    \"Mitol\": \"Company associated with sandwich panel manufacture\",\n    \"One Component Polyurethane Adhesives\": \"Adhesives used in the process\",\n    \"MITOPUR E15\": \"Fast curing adhesive\",\n    \"MITOPUR E20\": \"Universal type of adhesive\",\n    \"MITOPUR E35\": \"Slow curing adhesive\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Sandwich Panel -> PART_OF -> Mitol\",\n    \"Sandwich Panel -> CONSTRUCTED_WITH -> One Component Polyurethane Adhesives\",\n    \"MITOPUR E15 -> PART_OF -> One Component Polyurethane Adhesives\",\n    \"MITOPUR E20 -> PART_OF -> One Component Polyurethane Adhesives\",\n    \"MITOPUR E35 -> PART_OF -> One Component Polyurethane Adhesives\"\n  ],\n  \"THEMES\": {\n    \"Adhesive Bonding\": \"Use of adhesives in manufacturing processes\",\n    \"Polyurethane Chemistry\": \"Application of polyurethane materials\"\n  }\n}\n```",
+    "input_tokens": 676,
+    "output_tokens": 221,
+    "timestamp": "2026-01-24T01:47:28.866914"
+  },
+  {
+    "url": "http://www.jaywolfe.co.uk/marine-metalwork-northampton.php",
+    "title": "Marine Metalwork | Jay Wolfe",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Jay Wolfe\": \"Marine metalwork specialist.\",\n    \"316 marine grade stainless steel\": \"Material used for producing marine parts due to corrosion resistance.\",\n    \"RIB backrest\": \"Standard stainless steel item kept in stock.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Marine Metalwork -> FABRICATED_FROM -> 316 marine grade stainless steel\",\n    \"Marine parts -> FABRICATED_FROM -> 316 marine grade stainless steel\"\n  ],\n  \"THEMES\": {\n    \"Marine Metalwork\": \"Custom and standard metalwork for boats, made from corrosion-resistant materials.\",\n    \"Corrosion Resistance\": \"The ability of a material to withstand deterioration in a marine environment.\"\n  }\n}\n```",
+    "input_tokens": 859,
+    "output_tokens": 170,
+    "timestamp": "2026-01-24T01:47:28.921334"
+  },
+  {
+    "url": "http://maketecheasier.com/install-mac-os-x-snow-leopard-in-virtualbox-on-windows/2011/05/27",
+    "title": "How to Install macOS in VirtualBox - Make Tech Easier",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"macOS\": \"Apple operating system.\",\n    \"VirtualBox\": \"Oracle VM VirtualBox, a virtualization software.\",\n    \"Apple\": \"Technology company.\",\n    \"Monterey\": \"Specific version of macOS.\",\n    \"Windows\": \"Microsoft operating system.\",\n    \"Intel 10th Gen chipset\": \"Specific series of Intel processor.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"macOS -> USES_TOOL -> VirtualBox\",\n    \"Monterey -> SUB_CONCEPT_OF -> macOS\"\n  ],\n  \"THEMES\": {\n    \"Virtualization\": \"Creating and running virtual machines.\",\n    \"Operating Systems\": \"Software that manages computer hardware and software resources.\",\n    \"Hardware Compatibility\": \"Ensuring software functions correctly on different hardware configurations.\"\n  }\n}\n```",
+    "input_tokens": 2249,
+    "output_tokens": 184,
+    "timestamp": "2026-01-24T01:47:29.033542"
+  },
+  {
+    "url": "http://maketecheasier.com/airdroid-connect-android-phone-to-linux/2012/02/10",
+    "title": "Airdroid: Connect Your Android Phone to A Linux Computer",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Airdroid\": \"application that lets you transfer files, send SMS messages and control your phone through your PC.\",\n    \"Google Play store\": \"available within the Google Play store.\",\n    \"iOS App Store\": \"available within the iOS App Store.\",\n    \"Linux\": \"connecting to a Linux PC, in this case Ubuntu 18.04.\",\n    \"Ubuntu 18.04\": \"Linux PC, in this case Ubuntu 18.04.\",\n    \"Wileyfox Swift\": \"device details - in my case my Wileyfox Swift.\",\n    \"APK Mirror\": \"verifiable sites like APK Mirror.\",\n    \"F-Droid\": \"alternative, free, open-source software app store.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Airdroid -> PART_OF -> Google Play store\",\n    \"Airdroid -> PART_OF -> iOS App Store\",\n    \"Airdroid -> USES_TOOL -> Linux\",\n    \"Airdroid -> USES_TOOL -> Ubuntu 18.04\"\n  ],\n  \"THEMES\": {\n    \"Android Device Management\": \"managing and controlling Android devices from a computer\",\n    \"File Transfer\": \"transferring files between an Android device and a computer\",\n    \"Remote Access\": \"controlling an Android device remotely from a computer\"\n  }\n}\n```",
+    "input_tokens": 1357,
+    "output_tokens": 271,
+    "timestamp": "2026-01-24T01:47:29.682754"
+  },
+  {
+    "url": "https://www.engelbert-strauss.co.uk/#!start/slide1",
+    "title": "STRAUSS High Performance Workwear | Strauss.com",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"STRAUSS\": \"STRAUSS High Performance Workwear\",\n    \"Direct embroidery\": \"Easy- transfer Direct embroidery\"\n  },\n  \"RELATIONSHIPS\": [\n    \"STRAUSS -> USES_TOOL -> Direct embroidery\"\n  ],\n  \"THEMES\": {\n    \"Workwear\": \"High performance clothing designed for work environments.\",\n    \"Custom Design\": \"Ability to design clothing online using motifs or uploaded designs.\"\n  }\n}\n```",
+    "input_tokens": 562,
+    "output_tokens": 103,
+    "timestamp": "2026-01-24T01:47:29.714118"
+  },
+  {
+    "url": "http://net.tutsplus.com/tutorials/ruby/ruby-for-newbies-regular-expressions/",
+    "title": "Ruby for Newbies: Regular Expressions | Envato Tuts+",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Ruby\": \"a popular language used on the web\",\n    \"Regexp\": \"Ruby class for regular expressions\",\n    \"Joe Schmo\": \"Example name for matching using regular expressions\",\n    \"Stephen Harper\": \"Example name for matching using regular expressions\",\n    \"Andrew Burgess\": \"Example name for matching using regular expressions\",\n    \"MatchData\": \"Ruby object returned when a regular expression matches a string\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Regexp -> PART_OF -> Ruby\",\n    \"MatchData -> PART_OF -> Ruby\",\n    \"Ruby -> USES_TOOL -> Regexp\"\n  ],\n  \"THEMES\": {\n    \"Regular Expressions\": \"Patterns used to match character combinations in strings\",\n    \"String Manipulation\": \"Using regular expressions for substitution and other modifications\"\n  }\n}\n```",
+    "input_tokens": 2340,
+    "output_tokens": 195,
+    "timestamp": "2026-01-24T01:47:29.775930"
+  },
+  {
+    "url": "http://www.sunnyskyz.com/blog/1073/31-Magical-Photos-Of-Mushrooms-That-Will-Leave-You-In-Awe",
+    "title": "31 Magical Photos Of Mushrooms That Will Leave You In Awe",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Steve Axford\": \"photographer of New South Wales who covers everything from micro fungi to volcanoes.\",\n    \"Amanita muscaria\": \"Mushroom species.\",\n    \"Clathrus ruber\": \"Mushroom species.\",\n    \"Clathrus archeri\": \"Mushroom species.\",\n    \"Morchella esculenta\": \"Mushroom species.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Steve Axford -> RESEARCHES -> Fungi\",\n    \"Amanita muscaria -> PART_OF -> Mushrooms\",\n    \"Clathrus ruber -> PART_OF -> Mushrooms\",\n    \"Clathrus archeri -> PART_OF -> Mushrooms\",\n    \"Morchella esculenta -> PART_OF -> Mushrooms\"\n  ],\n  \"THEMES\": {\n    \"Mushrooms\": \"A diverse group of fungi, showcasing a wide array of forms and colors, many of which are captured in photographs.\"\n  }\n}\n```",
+    "input_tokens": 926,
+    "output_tokens": 185,
+    "timestamp": "2026-01-24T01:47:29.779102"
+  },
+  {
+    "url": "https://nomadlist.io/",
+    "title": "Nomads.com - Best Places to Live for Digital Nomads (formerly Nomad List)",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Nomads.com\": \"formerly Nomad List\",\n    \"Digital Nomads\": \"location independent remote worker\",\n    \"Remote Workers\": \"for startups that work remotely and remote workers\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Nomads.com -> FOR -> Digital Nomads\",\n    \"Nomads.com -> FOR -> Remote Workers\"\n  ],\n  \"THEMES\": {\n    \"Digital Nomadism\": \"Lifestyle of working remotely and traveling\",\n    \"Remote Work\": \"Working outside of a traditional office environment\",\n    \"Cost of Living\": \"Expenses associated with living in a particular location\",\n    \"Internet Speed\": \"The rate at which data can be transferred over an internet connection\",\n    \"Safety\": \"The state of being protected from harm or danger\"\n  }\n}\n```",
+    "input_tokens": 632,
+    "output_tokens": 183,
+    "timestamp": "2026-01-24T01:47:30.207932"
+  },
+  {
+    "url": "https://www.cybrary.it/",
+    "title": "Cybersecurity Courses &amp; Cyber Security Training Online | Cybrary",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Cybrary\": \"Provides hands-on cybersecurity training courses.\",\n    \"CanIPhish\": \"Used for phishing simulations.\",\n    \"NIST CSF\": \"A framework for understanding defensive security.\",\n    \"CompTIA Security+\": \"A globally recognized certification that equips IT professionals with cybersecurity principles and security best practices.\",\n    \"Kali Linux\": \"Industry-standard tool for penetration and security testing.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Cybrary -> USES_TOOL -> CanIPhish\",\n    \"Cybrary -> ADVOCATES -> Employee Cybersecurity Training Program\",\n    \"CompTIA Security+ -> PART_OF -> Cybersecurity\",\n    \"Kali Linux -> PART_OF -> Penetration Testing\",\n    \"Kali Linux -> PART_OF -> Security Testing\"\n  ],\n  \"THEMES\": {\n    \"Cybersecurity Training\": \"Hands-on training to empower professionals to actively defend against cyber threats.\",\n    \"AI and Cybersecurity\": \"The intersection of AI and cybersecurity requires specialized training for secure deployment and utilization.\",\n    \"Phishing Simulations\": \"Used in security awareness training to build a cyber-ready workforce.\",\n    \"Defensive Security\": \"Basic principles and strategies for understanding and dealing with cyber risk.\",\n    \"Risk Management\": \"Foundational concepts such as calculating risk and strategies for dealing with risk.\"\n  }\n}\n```",
+    "input_tokens": 1224,
+    "output_tokens": 337,
+    "timestamp": "2026-01-24T01:47:30.290699"
+  },
+  {
+    "url": "http://electrodacus.com/",
+    "title": "ElectroDacus",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"ElectroDacus\": \"Company specializing in solar battery management systems and related products.\",\n    \"Solar BMS\": \"Solar Battery Management System, a solar charge controller.\",\n    \"Lead Acid\": \"Type of battery technology.\",\n    \"Lithium cells\": \"Type of battery cells used in Solar BMS.\",\n    \"SBMS0\": \"Model of Solar BMS, successor to other models.\",\n    \"DSSR50\": \"Component used with SBMS0, supports up to 20kW of solar PV.\",\n    \"SBMS40\": \"Model of Solar BMS, being replaced by SBMS0 and DSSR50.\",\n    \"SBMS120\": \"Model of Solar BMS, being replaced by SBMS0 and DSSR50.\",\n    \"DSSR20\": \"Component being replaced by DSSR50.\",\n    \"DEXT\": \"Component with variants for tripping circuit breakers or contactors.\",\n    \"Wyse 3040\": \"Device used with ElectroDacus app for SBMS monitoring and data logging.\",\n    \"DMPPT\": \"Digital Maximum Power Point Tracking system designed for heating.\",\n    \"SBMS60\": \"Model of Solar BMS, being replaced by SBMS40 and SBMS120.\",\n    \"SBMS100\": \"Model of Solar BMS, being replaced by SBMS40 and SBMS120.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Solar BMS -> SUB_CONCEPT_OF -> solar charge controller\",\n    \"SBMS0 -> USES_TOOL -> DSSR50\",\n    \"SBMS0 -> REPLACES -> SBMS40\",\n    \"SBMS0 -> REPLACES -> SBMS120\",\n    \"DSSR50 -> REPLACES -> DSSR20\",\n    \"DMPPT -> DESIGNED_FOR -> heating\",\n    \"SBMS60 -> REPLACED_BY -> SBMS40\",\n    \"SBMS60 -> REPLACED_BY -> SBMS120\",\n    \"SBMS100 -> REPLACED_BY -> SBMS40\",\n    \"SBMS100 -> REPLACED_BY -> SBMS120\"\n  ],\n  \"THEMES\": {\n    \"Solar Power\": \"Utilization of solar energy for power generation.\",\n    \"Battery Management Systems\": \"Systems for monitoring and controlling rechargeable batteries.\",\n    \"Off-Grid Power\": \"Power systems not connected to a main electrical grid.\"\n  }\n}\n```",
+    "input_tokens": 902,
+    "output_tokens": 445,
+    "timestamp": "2026-01-24T01:47:31.231528"
+  },
+  {
+    "url": "http://code.tutsplus.com/tutorials/solid-part-1-the-single-responsibility-principle--net-36074",
+    "title": "SOLID: Part 1 - The Single Responsibility Principle | Envato Tuts+",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"Robert C. Martin\": \"Defined the Single Responsibility Principle in 'Agile Software Development, Principles, Patterns, and Practices'.\",\n    \"Book\": \"Class used in examples to demonstrate SRP violations and solutions.\",\n    \"BookLocator\": \"Class introduced to handle book location responsibilities, adhering to SRP.\",\n    \"PlainTextPrinter\": \"Example class implementing the Printer interface to print pages in plain text.\",\n    \"HtmlPrinter\": \"Example class implementing the Printer interface to print pages in HTML.\"\n  },\n  \"RELATIONSHIPS\": [\n    \"Robert C. Martin -> AUTHORED -> Agile Software Development, Principles, Patterns, and Practices\",\n    \"PlainTextPrinter -> PART_OF -> Printer\",\n    \"HtmlPrinter -> PART_OF -> Printer\"\n  ],\n  \"THEMES\": {\n    \"Single Responsibility Principle (SRP)\": \"A class should have only one reason to change, guided by actors and their needs.\",\n    \"Actors\": \"Represent roles or users that interact with the application, driving changes and defining responsibilities.\",\n    \"Responsibilities\": \"A family of functions that serve a particular actor, acting as the single source of change for that actor.\",\n    \"Software Design\": \"The act of considering requirements, ease of change, and SRP to create maintainable and extensible software.\",\n    \"Business Logic\": \"Separating business logic from presentation and persistence increases flexibility.\"\n  }\n}\n```",
+    "input_tokens": 3770,
+    "output_tokens": 356,
+    "timestamp": "2026-01-24T01:47:31.395976"
+  },
+  {
+    "url": "http://www.ukmotorhomes.net/uk-stopovers/uk-stopover-listings",
+    "title": "UK Motorhome Stopover Listing",
+    "extraction": "```json\n{\n  \"KEY_ENTITIES\": {\n    \"UK\": \"United Kingdom\",\n    \"Ireland\": \"Island in Europe.\",\n    \"England\": \"Country that is part of the United Kingdom.\",\n    \"Scotland\": \"Country that is part of the United Kingdom.\",\n    \"Wales\": \"Country that is part of the United Kingdom.\",\n    \"Northern Ireland\": \"Country that is part of the United Kingdom.\",\n    \"Isle of Man\": \"A self-governing British Crown dependency in the Irish Sea, between England and Ireland\",\n    \"Republic of Ireland\": \"Country in Europe\",\n    \"CAMpRA\": \"Sites sourced by CAMpRA. These sites have been assisted by CAMpRA to obtain Exemption Certificates. CAMpRA has designated them as Aires.\",\n    \"The Motor Caravanners' Club\": \"UK club for Motor Caravanners\",\n    \"Practical Motorhome magazine\": \"Magazine about Motorhomes\",\n    \"Google Maps\": \"Web mapping platform and consumer application offered by Google\"\n  },\n  \"RELATIONSHIPS\": [\n    \"England -> PART_OF -> UK\",\n    \"Scotland -> PART_OF -> UK\",\n    \"Wales -> PART_OF -> UK\",\n    \"Northern Ireland -> PART_OF -> UK\",\n    \"Nightstop Scheme -> PART_OF -> The Motor Caravanners' Club\",\n    \"Nightstop Scheme -> PART_OF -> Practical Motorhome magazine\"\n  ],\n  \"THEMES\": {\n    \"Motorhome Stopover\": \"Officially sanctioned 'non-campsite' overnight parking stopovers for campervans and motorhomes.\",\n    \"Motorhome Service Points\": \"Locations offering CDP (toilet or 'black' waste disposal), and/or 'grey' waste water disposal and fresh water supply for motorhomes.\",\n    \"Aires\": \"Motorhome stopover locations, often found in mainland Europe, which the UK stopovers are compared to.\",\n    \"Exemption Certificate\": \"A certificate issued by an approved organization, allowing the stationing of up to 5 units without the need for a site licence or planning permission.\"\n  }\n}\n```",
+    "input_tokens": 4371,
+    "output_tokens": 448,
+    "timestamp": "2026-01-24T01:47:31.398113"
+  }
+]
